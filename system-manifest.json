@@ -110,7 +110,7 @@
     {
       "source": "skills/code-development/SKILL.md",
       "target": "skills/code-development/SKILL.md",
-      "sha256": "965a541b1fc9d09f4597180706d89ee114cf1e91cbdd22d295094cd347400597",
+      "sha256": "a776413f2ff9c717d440bc87ca096d32d61a7dd5d444811d4acaf96f107bf810",
       "render_codex_home": false
     },
     {
@@ -176,7 +176,7 @@
     {
       "source": "skills/code-development/references/project-docs.md",
       "target": "skills/code-development/references/project-docs.md",
-      "sha256": "a3bd503ffe638755172c38faea09ee0486f61d8756ffc83eb88bc11201b5bd15",
+      "sha256": "bd3f5e722993e0d6b0fe3cd057941138e0c4f3c1246e327fd5a82ac7e4771ee3",
       "render_codex_home": false
     },
     {
@@ -590,13 +590,13 @@
     {
       "source": "skills/project-file-maintenance/SKILL.md",
       "target": "skills/project-file-maintenance/SKILL.md",
-      "sha256": "9fad49519eec2fc67e006c75d6a58cabdb2e02b725e2e498cbeda9b59d8cef6a",
+      "sha256": "c23dc5b04e05722b760186adc3c0db71ec0dc9cb26a7a5cd17225b0a54bab086",
       "render_codex_home": false
     },
     {
       "source": "skills/project-file-maintenance/references/methods-and-tools.md",
       "target": "skills/project-file-maintenance/references/methods-and-tools.md",
-      "sha256": "ee0b1ef9356a7193e33c0b0b2b900ce71404df0c065365c3906d19927eabce44",
+      "sha256": "327de4c415d39aa07badba2258e13774774e252aeb4acb0b5321f73e9e5d322a",
       "render_codex_home": false
     },
     {
@@ -686,13 +686,13 @@
     {
       "source": "skills/workflow-state-distiller/SKILL.md",
       "target": "skills/workflow-state-distiller/SKILL.md",
-      "sha256": "b4d18b4a92784291f5232d1edcacce5dc861c981dc7de595418d8eedc7c881d9",
+      "sha256": "f78bf11d14ea7555b3767b8f37f86da6f6d048bc11d9d7295d976c4dcfd3db2b",
       "render_codex_home": false
     },
     {
       "source": "skills/workflow-state-distiller/agents/openai.yaml",
       "target": "skills/workflow-state-distiller/agents/openai.yaml",
-      "sha256": "7e279dfbeccc6f523f351191db55f01515229fe129d0d48b57ade711afad2a56",
+      "sha256": "0d982c88a844b28828139e6c2277aae3acd61618e2f9ee256cbd03591be92c5f",
       "render_codex_home": false
     },
     {
@@ -704,19 +704,19 @@
     {
       "source": "skills/workflow-state-distiller/references/inquiry-methods.md",
       "target": "skills/workflow-state-distiller/references/inquiry-methods.md",
-      "sha256": "735af78aadfabcb969c5ee0be937524533b8eada2712638e2c0145ddbcc1997a",
+      "sha256": "dc81158bcaee9e3d4ae1be830f11ed8306a6207108a31bbc12abe51cfc0b894b",
       "render_codex_home": false
     },
     {
       "source": "skills/workflow-state-distiller/references/project-context-and-understanding.md",
       "target": "skills/workflow-state-distiller/references/project-context-and-understanding.md",
-      "sha256": "169890b509bc35f2d64b0c479c99f4c3815c1261eb92023d0e34cb7dabd0ad67",
+      "sha256": "2e5c0b63453c58ad46eb14b9ef19452e5e12739ff44b3cabbcca11c264606b8f",
       "render_codex_home": false
     },
     {
       "source": "skills/xy-axis-thinking/SKILL.md",
       "target": "skills/xy-axis-thinking/SKILL.md",
-      "sha256": "6bbd8a9e4e5f0e8ee4cab5680dcc5674700bfdbd4704f0427c53e0445d019a44",
+      "sha256": "e4a3df06ae7e0b4b583213bf6c5b9b8a1f03354aae178db2ff7c07920e2bf488",
       "render_codex_home": false
     },
     {
