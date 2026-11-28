@@ -1,5 +1,4 @@
 interface:
-  display_name: "探索路线图"
-  short_description: "建立项目共同入口，连接稳定节点、路线关系、材料和当前状态"
-  default_prompt: "使用 $workflow-route-mapper 建立或接续项目路线记录，沿用已有资料和编号，把已核对的目标、决定、证据、尝试、结果与未完成事项通过明确关系连接起来，并保持人读视图和 AI 记录同源。"
-
+  display_name: "设计与决定关联图"
+  short_description: "串起重要需要、设计和发现，保留理由与隐含前提"
+  default_prompt: "使用 $workflow-route-mapper 从当前问题找到有关的需要、设计、发现或决定，写清它们为何相连、依赖什么前提、改变后影响哪里。"

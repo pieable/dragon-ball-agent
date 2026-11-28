@@ -1,6 +1,6 @@
 # 测试、flaky 与 CI 证据
 
-候选修改测试、fixture、skip/xfail、重试、CI 分配/缓存，或者用测试结果证明交付时，核对实际收集、执行和观察到的行为。必要的具体复现方法见[测试方法](../../../code-development/references/testing-methods.md)与[构建发布](../../../code-development/references/build-and-release.md)。
+候选修改测试、fixture、skip/xfail、重试、CI 分配/缓存，或用测试结果证明交付时，核对实际收集、执行和观察到的行为；具体复现方法见[测试方法](../../../code-development/references/testing-methods.md)与[构建发布](../../../code-development/references/build-and-release.md)。
 
 | 当前证据可能遗漏什么 | 审查动作与实际材料 | 判断依据 |
 |---|---|---|
@@ -13,6 +13,8 @@
 | CI 更快但覆盖或工作量减少 | 对照收集/断言、平台/feature、缓存命中、重试、错误、setup/网络及关键路径 | 相同交付结果下的耗时与资源变化才支持收益；有效测试被删或关键连接被替身替代时另查覆盖 |
 | artifact 或缓存属于另一候选 | 检查提交、依赖 key、restore fallback、matrix 名称和最终发布者下载的包 | 安装/加载/验证的是同一候选，缓存旧输出与本轮执行状态可区分 |
 
-缺陷报告指出漏检的具体输入/状态、为何现有断言仍通过、实际错误和相应生产合同。没有触及本次风险的测试形式偏好不阻塞交付。既定门槛、只读边界和候选新鲜度按 Skill 入口执行。
+缺陷报告指出漏检的具体输入/状态、为何现有断言仍通过、实际错误和相应生产合同。
+
+没有触及本次风险的测试形式偏好不阻塞交付；既定门槛、只读边界和候选新鲜度按 Skill 入口执行。
 
 依据：[Google review Tests](https://google.github.io/eng-practices/review/reviewer/looking-for.html#tests)、[pytest flaky tests](https://docs.pytest.org/en/stable/explanation/flaky.html)、[Bazel remote cache](https://bazel.build/remote/caching)与所链接工程参考的一手来源。

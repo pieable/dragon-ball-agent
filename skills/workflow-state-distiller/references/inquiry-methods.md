@@ -75,4 +75,4 @@
 - [Daya Krishna，Discussion and Debate in Indian Philosophy](https://www.dayakrishna.org/_files/ugd/5a30d4_4908db60f6b1409e9ee4f4426936edd9.pdf)
 - [Conklin与Begeman，gIBIS](https://csis.pace.edu/~marchese/CS835/Readings/p303-conklin_gibis.pdf)
 
-详细调查、其他候选、原著读取范围及反证保存在项目现有研究记录中。不同传统的方法不必合成单一程序；需要深入比较方法时使用 deep-research 回查原始论证和案例。
+不同传统的方法不必合成单一程序；需要深入比较方法时使用 deep-research 回查上列原著、论证和案例。

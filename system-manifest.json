@@ -5,76 +5,76 @@
     {
       "source": "core/work-principles.md",
       "target": "AGENTS.md",
-      "sha256": "588f576a3577c4929c1b8ef36f3b3dbe46a6de9c58007dc536d42ed82ac6c20e",
+      "sha256": "62f1609fc9cae4e6b7e607b8c93409df02d86921ab93697440fc2c709521e048",
       "render_codex_home": false,
       "render_policy": true,
       "policy_fragment": "adapters/codex/local-file-inspection.md",
-      "policy_fragment_sha256": "bbbafcc2dffc460b64940d5a0824040cd004551033c5f71f6d3502378f740e13"
+      "policy_fragment_sha256": "394c53761e71dc0c21904b574d12b0df7c27d0060af8fb79b5aaced9a049113f"
     },
     {
       "source": "adapters/codex/agents/astra-specialist.toml",
       "target": "agents/astra-specialist.toml",
-      "sha256": "afec7f2339c0cc33009b48cad976272e059378e51caf21e43bd7c784205b35b2",
+      "sha256": "715ca5e6f94adb68a7d44aac6293b965b61ef4bcad0625a4d41536b4d27026e3",
       "render_codex_home": true
     },
     {
       "source": "adapters/codex/agents/code-executor.toml",
       "target": "agents/code-executor.toml",
-      "sha256": "0c93a0badcedd489e9e3f008597ce82f79d048c95b1d45cb8b38f80b0a59eb14",
+      "sha256": "981d825cbf5c8a8f515f992ebc5ad38b209df9690cdf0c4cf4ee0acc9c1a0980",
       "render_codex_home": true
     },
     {
       "source": "adapters/codex/agents/content-designer.toml",
       "target": "agents/content-designer.toml",
-      "sha256": "24eac6effdb5e61055ac9850a8ea2d0f39cc505134e72ac900668ad6bf86f5ff",
+      "sha256": "af44e5a76374510c1a089b34cc33c1d98725198a293a046035656fff79450055",
       "render_codex_home": true
     },
     {
       "source": "adapters/codex/agents/default.toml",
       "target": "agents/default.toml",
-      "sha256": "0c725a5968dba5efe3ca05af3012b41bed44e0a34d7f920d673fd0580f21f6c4",
+      "sha256": "a6fdbd9052d0f4dfd546e5ecb8790deab9a97d74571686276f26db68d8557358",
       "render_codex_home": true
     },
     {
       "source": "adapters/codex/agents/explorer.toml",
       "target": "agents/explorer.toml",
-      "sha256": "82ef0242740997dfa173e505aca89726decbfa9e8c6c19f8a61f037f043586e3",
+      "sha256": "adb09d800500e3ed783844db1e5b2edc9c55e99183c936c9a8b6b4d5ab9bf658",
       "render_codex_home": true
     },
     {
       "source": "adapters/codex/agents/operator.toml",
       "target": "agents/operator.toml",
-      "sha256": "74955db15831589f65fb4a8c0e4a585cde54d585c34ab907b0fc2022680575c3",
+      "sha256": "b3b849ce0878973ecfe7217a28ec0757a52a6c09baa1b67e5e6df57893eeb783",
       "render_codex_home": true
     },
     {
       "source": "adapters/codex/agents/research-lead.toml",
       "target": "agents/research-lead.toml",
-      "sha256": "fa710e346ad00b25a03dbcf857c9de9a3eafd56b53736b660ffbdbedcf377825",
+      "sha256": "a2a829fbecec429e10c0517d1dd9ea8a850b62b882bdf6d3e56e29143817f7ee",
       "render_codex_home": true
     },
     {
       "source": "adapters/codex/agents/reviewer.toml",
       "target": "agents/reviewer.toml",
-      "sha256": "f213633661d759b057937efada7450bb33599fdede0b3f78036cf99a675cb428",
+      "sha256": "14a331c7f665d7e1023670086112c74755558d855babe25e1001f03537d8a34e",
       "render_codex_home": true
     },
     {
       "source": "adapters/codex/agents/visual-usability-tester.toml",
       "target": "agents/visual-usability-tester.toml",
-      "sha256": "4e38cc3c398d9324878473d672a76df7159903a616398d17b889e71aaa85ddcc",
+      "sha256": "1e59ac3a05cb47a9fa425d6b492168762bfaf1bb78a4cb9c7e5a37cd63901dbb",
       "render_codex_home": true
     },
     {
       "source": "adapters/codex/agents/web-researcher.toml",
       "target": "agents/web-researcher.toml",
-      "sha256": "8e768eca35a572dc733d4cf349082f8e52adea4241769ff6d91e82d028c6d81c",
+      "sha256": "80a412539e6b7a07c4df669f21fc239d917b6a6b0c571f7fad6819a6931dd682",
       "render_codex_home": true
     },
     {
       "source": "adapters/codex/agents/worker.toml",
       "target": "agents/worker.toml",
-      "sha256": "ae7c03632385f42c773f8869115e85f6b7cfff7ab7cf56d54cc04ee7816b5eed",
+      "sha256": "aa789b2d43bb0b770385f4a200515e901c2f6755a92ea2b6d20f31b8fbf24206",
       "render_codex_home": true
     },
     {
@@ -128,49 +128,49 @@
     {
       "source": "skills/code-development/references/acceptance-design.md",
       "target": "skills/code-development/references/acceptance-design.md",
-      "sha256": "97a8c115729d37f43f551f3684715bc1c64d45985106ec75536e7ac7dbda83f7",
+      "sha256": "29648823b30597c09e62d999a1377c3b32db4138462880af608175bb8dde7b00",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/build-and-release.md",
       "target": "skills/code-development/references/build-and-release.md",
-      "sha256": "780ad47204948a31c7d722e22e80263d0e9a2beb2ebe922090f28fe7db5b9db5",
+      "sha256": "2c7cc5ecb9f27da24d49c6ea1ae5706c765764deafe6e4f31a11c223b3e921ce",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/change-lifecycle.md",
       "target": "skills/code-development/references/change-lifecycle.md",
-      "sha256": "4bc54ce4a5ce17b8e8dbd5686a859c1bc73b0aad4413ff42ae6bf2a0578a8ef7",
+      "sha256": "45e8b39a9690a3ce4ecb69aed7f972be2828e53f72bd2f4348829fdb088f8834",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/contracts-and-data-evolution.md",
       "target": "skills/code-development/references/contracts-and-data-evolution.md",
-      "sha256": "929742c7c02ab62544af8f0c453dfb06c453759181e45d1bff28aea1c352a0d9",
+      "sha256": "dfd17ad3a3c9a2cb66817e03dc59984c4903e3e05869d6251fed20dd496196cd",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/debugging-and-change.md",
       "target": "skills/code-development/references/debugging-and-change.md",
-      "sha256": "9b6f563b40dff1684fe68441a37634f286f0c45333c2c9de8976e129e66c5ee6",
+      "sha256": "6c0b718322539d2db3b9c5c2c94fa006d6a431fbdbaa2351edbcec2d9e5891f2",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/dependency-discovery-and-retirement.md",
       "target": "skills/code-development/references/dependency-discovery-and-retirement.md",
-      "sha256": "df9f85ff8609db2833cd42fc7c43e29d91c9890e473edddf7d29ec20e1bb9db5",
+      "sha256": "7a8302c19fee757e75f46a1c30f5d51c7425d12014c61f86a2e447cec9918c2b",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/emergency-development.md",
       "target": "skills/code-development/references/emergency-development.md",
-      "sha256": "c395d2f4d552e04bfaa3cb5e71f7433430fe90c4c9c9315f8277cfad220f91af",
+      "sha256": "0c09dd6eaa7c69cb987645bca2e2fad99b1cd83d655db5a24ad9d03bf4a148d7",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/experiments.md",
       "target": "skills/code-development/references/experiments.md",
-      "sha256": "4de1d4a549ada9b4f7b045ba5e92646c6a69b3593ff235065b86b13fe2da5036",
+      "sha256": "abfd5cb9514d5a074a6a1fd78cd0a10c7a8df0c7fd747889d8a7df074eed1dc0",
       "render_codex_home": false
     },
     {
@@ -182,49 +182,49 @@
     {
       "source": "skills/code-development/references/project-verification.md",
       "target": "skills/code-development/references/project-verification.md",
-      "sha256": "fe517d4eda72494c43f233d13e298a10fa3ce03bcec797e1f09297a4cbc2480a",
+      "sha256": "77d7f5e5ceee23c8e8261aa300ab3a0bf03e7141deda4729f82bb3441cc47813",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/requirements-and-design.md",
       "target": "skills/code-development/references/requirements-and-design.md",
-      "sha256": "7fd05ae2e809627180a66b69981875811235854dec83dee4b6d47bf7ad188b5b",
+      "sha256": "63c73e6ae3d3ddffcc90b821f65cea069eb8831cf2639ac592c41f71a086b68d",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/state-and-reliability.md",
       "target": "skills/code-development/references/state-and-reliability.md",
-      "sha256": "c5ebc5075502ca024d283c48eee18c9413f5d9770ff72516200b6ce4c99b1abd",
+      "sha256": "4abc640f18d64b14acdeb77281f364c2fdc98256e9558dd2a7d6582795103ee0",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/statechart-verification.md",
       "target": "skills/code-development/references/statechart-verification.md",
-      "sha256": "fc65a256a229075c3f222685ee11d7fbc9bbc39ece5ca67a2839d89fb0d9eb0b",
+      "sha256": "cc4752476754562e52e7a95e3a19d1528f77026b72ae381fdabed81f14cc0771",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/test-driven-work.md",
       "target": "skills/code-development/references/test-driven-work.md",
-      "sha256": "51d40e0eb4862cba3f91369b7961c3c8ed6e3b3c821292c5ab12f80d0b044f94",
+      "sha256": "ce7ec0385a5e963bf4deb5f281aa46dd5255ef7d3e4b28534a791f5610101657",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/testing-methods.md",
       "target": "skills/code-development/references/testing-methods.md",
-      "sha256": "1b8895119308e75c89708c4cc8c0e96a6245f53246436e026ca1c05ec399dfa0",
+      "sha256": "b0f75283875acae8d7f8f0b6213586e71a9c4305bee3887e0f59ffa902e9e5a2",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/trust-boundaries.md",
       "target": "skills/code-development/references/trust-boundaries.md",
-      "sha256": "9246f45a380a8def4fff6098e7d8ec687578008c569d77f7871a72a73dde9355",
+      "sha256": "51ac3a6dc22e9277425037d4cd2b5adaa17fc42be48b4e8f548b6e89dfa022b5",
       "render_codex_home": false
     },
     {
       "source": "skills/code-review/SKILL.md",
       "target": "skills/code-review/SKILL.md",
-      "sha256": "92c5653ed1f8067a34e6786edcd29cc4aebad50a4bcacc3d399838789b64a269",
+      "sha256": "c97a69fbb8bad13015b10634c03de3ebfcfe1410043cf6e192a94141261e4440",
       "render_codex_home": false
     },
     {
@@ -242,13 +242,13 @@
     {
       "source": "skills/code-review/references/review-orchestration.md",
       "target": "skills/code-review/references/review-orchestration.md",
-      "sha256": "dc33d9aa44e528d2eb64550ad87b24068a79bf9bc654a026a106a0192041d9fa",
+      "sha256": "55b7401ae2de869f7b68421065cc60997b14f825b82db4b55a0915074c569c14",
       "render_codex_home": false
     },
     {
       "source": "skills/code-review/references/risk-index.md",
       "target": "skills/code-review/references/risk-index.md",
-      "sha256": "6306e32bbefc856784e3ebab38267597fd55609a3a804729bb31634dea3b21c4",
+      "sha256": "a3d8b1c038af380fdc5e52f0898788b0fa6b91ef76b5c0421d3b9e0ef7595ed8",
       "render_codex_home": false
     },
     {
@@ -302,67 +302,67 @@
     {
       "source": "skills/code-review/references/risks/async-state-and-lifecycle.md",
       "target": "skills/code-review/references/risks/async-state-and-lifecycle.md",
-      "sha256": "0aedad3daed1cc38929e8e54f3ef2c741f0f1d7dddf0397ba2f7e1d047612da6",
+      "sha256": "9badc53c67399aac563e409bae33a62bfa28a5db324a1ac0e2631428474a4be7",
       "render_codex_home": false
     },
     {
       "source": "skills/code-review/references/risks/budgets-and-complexity.md",
       "target": "skills/code-review/references/risks/budgets-and-complexity.md",
-      "sha256": "0b7cc10f02447e32e8d24f283abde8caf207426ffb447ad615605da675a1e156",
+      "sha256": "229b3dfe12c5d2de3c58b1d167cec073e4737875d9cfc193e7683b40f760ac3e",
       "render_codex_home": false
     },
     {
       "source": "skills/code-review/references/risks/dependency-and-retirement.md",
       "target": "skills/code-review/references/risks/dependency-and-retirement.md",
-      "sha256": "bb22a07557bafaf962a03010154bac31c3d6225dc7b702e705313246be88b2af",
+      "sha256": "ca2fdd7b43d93891c1c4b9798bfe23a994fd9783f22091a85429c24b9e09c093",
       "render_codex_home": false
     },
     {
       "source": "skills/code-review/references/risks/documents-and-product-semantics.md",
       "target": "skills/code-review/references/risks/documents-and-product-semantics.md",
-      "sha256": "b44d1472c1c5e65137cac93f331753cdc9f23f331c7102f0e95d792e398ba7bd",
+      "sha256": "dc17923f9ac5bf195ab20c016e1a1550c50f218b44e861668e728074b4c672c6",
       "render_codex_home": false
     },
     {
       "source": "skills/code-review/references/risks/input-and-representation.md",
       "target": "skills/code-review/references/risks/input-and-representation.md",
-      "sha256": "c5ea4c93c4b021d55a3b6503844695bd992e54c24b7d23935db084da09e8b88d",
+      "sha256": "431e4874c560b6146fb19d8011bfbdb2f258ce199d5beef2d3f8a623f056ce87",
       "render_codex_home": false
     },
     {
       "source": "skills/code-review/references/risks/interfaces-and-integration.md",
       "target": "skills/code-review/references/risks/interfaces-and-integration.md",
-      "sha256": "f040aece48f71572b209e37399ae4595c70f809b78c6f4c9f6c936c1bfc93aa1",
+      "sha256": "644d8d46efc2e7536f26d39f444c11fd56d51e121dee6421baef2c50ede887a1",
       "render_codex_home": false
     },
     {
       "source": "skills/code-review/references/risks/model-protocol.md",
       "target": "skills/code-review/references/risks/model-protocol.md",
-      "sha256": "6a8a5e6372fe0e37d740c334c524a79ca67088c3e0959db8d4a3b03dcc3a3e12",
+      "sha256": "261ada426e88d06789e81f0a637e2244823928b40abbf0cc2809b26a98ed72c5",
       "render_codex_home": false
     },
     {
       "source": "skills/code-review/references/risks/persistence-and-recovery.md",
       "target": "skills/code-review/references/risks/persistence-and-recovery.md",
-      "sha256": "4f424ccb704587d00b848f7b506de9ea4bc2a07b16a6eb1ca7e867db466a7741",
+      "sha256": "b2fc5e3bc1bf234b1e1837174596f8ab2e65c4b5d8dd25be2c1426befb5dab84",
       "render_codex_home": false
     },
     {
       "source": "skills/code-review/references/risks/scope-and-complexity.md",
       "target": "skills/code-review/references/risks/scope-and-complexity.md",
-      "sha256": "08db83a4c421562e484a17248615f755fe0d1bfbe3f3793c42d644f1e42b7a9e",
+      "sha256": "f4161bf3182a9cdfbf33ab3e6da7e399c5bc31f8700bdef918d7936af3c7c3b0",
       "render_codex_home": false
     },
     {
       "source": "skills/code-review/references/risks/test-evidence-and-ci.md",
       "target": "skills/code-review/references/risks/test-evidence-and-ci.md",
-      "sha256": "b7c67b19558d83adc764a8d1b1c9cfa7ad2fdab3f88a484b62a01d8c1448ed69",
+      "sha256": "6b400e3a9a8838c12a78aa50489ac5abf69d26f39b086aaa7749e8723875beaf",
       "render_codex_home": false
     },
     {
       "source": "skills/company-research-brief/SKILL.md",
       "target": "skills/company-research-brief/SKILL.md",
-      "sha256": "b469085bbdeb8f772f40130fb572d9aa0dfb64cf24295cdea7c0c2b4f0f84330",
+      "sha256": "1da24b8e59302548ec5b4b40f65267c382874af614cada017465ee30e6af6d47",
       "render_codex_home": false
     },
     {
@@ -380,79 +380,79 @@
     {
       "source": "skills/company-research-brief/references/industry-analysis-framework.md",
       "target": "skills/company-research-brief/references/industry-analysis-framework.md",
-      "sha256": "7ef36adaa17d47e48733d254e9adedf37296a90d71e1fb31f05a87e36b7061f0",
+      "sha256": "645933d317ba629f8b6e23150c60bfa582c785f1ae41dd0d5018351dd3e7423b",
       "render_codex_home": false
     },
     {
       "source": "skills/company-research-brief/references/investment-judgment-framework.md",
       "target": "skills/company-research-brief/references/investment-judgment-framework.md",
-      "sha256": "210e697934cae2bc86a055819a76867fb9fec7a6ceb4397b02551aa462fe6c5f",
+      "sha256": "2f09d9f1038ee5a695a70398b1f567cac74df60116ec4c20b538dd9cec3c4ea5",
       "render_codex_home": false
     },
     {
       "source": "skills/company-research-brief/references/market-sizing-guide.md",
       "target": "skills/company-research-brief/references/market-sizing-guide.md",
-      "sha256": "79725e5101014621afebf716db77dbdde29923c99a4b487d0644ffb6f20810fb",
+      "sha256": "d1bd8f3502da4ebb7a1afdd89eeb43271788acf39e3631e83f7b8bef2c7cb1f2",
       "render_codex_home": false
     },
     {
       "source": "skills/company-research-brief/references/operating-evidence-analysis.md",
       "target": "skills/company-research-brief/references/operating-evidence-analysis.md",
-      "sha256": "014e9f8c672e9208bab18535a38906449d7a2ca1d1ae53b4d2f9450227294f9e",
+      "sha256": "4c6d1e42baf0b7da89f7eceb7c47e0ccd3c98d3a3bf55f8e7c9f14df0b9f5d80",
       "render_codex_home": false
     },
     {
       "source": "skills/company-research-brief/references/source-policy.md",
       "target": "skills/company-research-brief/references/source-policy.md",
-      "sha256": "85c09769c622f437389ed907d1d825db144faa39e1a56bd15c7dab18bdff483e",
+      "sha256": "e43ecfe32315bf0874181e176d46052cf50c56608abe7eb3aed435198a8a0e13",
       "render_codex_home": false
     },
     {
       "source": "skills/image-art-direction/SKILL.md",
       "target": "skills/image-art-direction/SKILL.md",
-      "sha256": "9d08bd6fb018f6204ca794c30681de0a051eeed1d6b6aebf05595aad36848558",
+      "sha256": "17338eb652a670415a1bcde75c260391857ef985a73ef81afb3d57474d79e4fd",
       "render_codex_home": false
     },
     {
       "source": "skills/image-art-direction/references/briefs-and-evidence.md",
       "target": "skills/image-art-direction/references/briefs-and-evidence.md",
-      "sha256": "6dca411d1b7955b91685d8f2e0822eb1d0b2336508fbd9c53eb310710c42ef1f",
+      "sha256": "487db02e7471af5ccf2c73d6cbc759465184eb9214d495fef8ca34b3c3ba995e",
       "render_codex_home": false
     },
     {
       "source": "skills/image-art-direction/references/image-to-web.md",
       "target": "skills/image-art-direction/references/image-to-web.md",
-      "sha256": "302aa1e68d364e7d16730d100cca787d21e2501e162da76ea4cdc5216752424f",
+      "sha256": "acf2a885b7367208adf3a3d39d6810dec5c86cec3bdbae92202d7668b000fbf5",
       "render_codex_home": false
     },
     {
       "source": "skills/image-art-direction/references/methods-and-tools.md",
       "target": "skills/image-art-direction/references/methods-and-tools.md",
-      "sha256": "4add0c756dade03c1d47fbd4882e8fbda48d8ee8aecf1b659dd72d6b0585a9bb",
+      "sha256": "de227fc74ec4415a4146c0a4b2e5cadb4a2cae435700be80e01970b91b4b3c63",
       "render_codex_home": false
     },
     {
       "source": "skills/livestream-video-editing/SKILL.md",
       "target": "skills/livestream-video-editing/SKILL.md",
-      "sha256": "f0ea94bc72bdb55422f87103fbfcb30baffc9f26f57c68d05dab6e46ef8cf6b1",
+      "sha256": "9ed75af4ef0755cbfb717c9650acf1bc299337d0fc75aeec0c0168ec067e868b",
       "render_codex_home": false
     },
     {
       "source": "skills/livestream-video-editing/references/content-editing.md",
       "target": "skills/livestream-video-editing/references/content-editing.md",
-      "sha256": "9ce005018d1d9d8c18202f5f8e91a423feeeadd3a6e5d10e33ff33f124595243",
+      "sha256": "ab0efac78f0b0e4da878c6797fa8aee7d189d01aae10f31d347bb1eb66e6786d",
       "render_codex_home": false
     },
     {
       "source": "skills/livestream-video-editing/references/resolve-free.md",
       "target": "skills/livestream-video-editing/references/resolve-free.md",
-      "sha256": "3366c7f83642276af76172f081f4226f8ffe9a010520acdf9777491bb526dcc0",
+      "sha256": "cf5fc6eb2042754ee97a554b0bc6dafeff8c7e4525ed96cd88279cc1262c040a",
       "render_codex_home": false
     },
     {
       "source": "skills/product-development/SKILL.md",
       "target": "skills/product-development/SKILL.md",
-      "sha256": "635c8e95019a38871ccd7d00a8d0245e01f884f0c1f0ff62a213e66603e8a1c4",
+      "sha256": "997a003c588d19a933568dc5065960c730bd50bd3a0076a6f96f2f5aa5ca2c80",
       "render_codex_home": false
     },
     {
@@ -464,133 +464,133 @@
     {
       "source": "skills/product-development/references/toolbox.md",
       "target": "skills/product-development/references/toolbox.md",
-      "sha256": "b75fffbe3c349be10fae031f7ac85dac48e3a8c1bcd7f385c1cd571e4678304c",
+      "sha256": "8abef2de1ab391dc4124839c46fde84f0ab464087f56ddbcbcc23458406602a7",
       "render_codex_home": false
     },
     {
       "source": "skills/product-development/references/define/evidence-synthesis.md",
       "target": "skills/product-development/references/define/evidence-synthesis.md",
-      "sha256": "d5bb042b879f75875060e7323d9cd2d1c852e8393b70e6f733c25def3458f9f5",
+      "sha256": "0213502187bad6cceed6efcf76c9b6d55d8268f76f4caed64e917e8328952ce5",
       "render_codex_home": false
     },
     {
       "source": "skills/product-development/references/define/problem-reframing.md",
       "target": "skills/product-development/references/define/problem-reframing.md",
-      "sha256": "bcef73e1b242cf26e1b93fa5338d90011e137d405bfcd0b1f1c10289cbaec594",
+      "sha256": "c853958af18c3bc2b2c68f7df59b1517c6781dfb4fd1fc7228a58687fd91d961",
       "render_codex_home": false
     },
     {
       "source": "skills/product-development/references/define/working-backwards-questions.md",
       "target": "skills/product-development/references/define/working-backwards-questions.md",
-      "sha256": "4dc39ad494835bf1409aa60a6acd17a4bf9e5b7b4161f6e5f75be788d4421a20",
+      "sha256": "54b344aa2c2a30fcf3534ce73b38285b5d6a020e0cbd0a2c68f637c82c2e0d40",
       "render_codex_home": false
     },
     {
       "source": "skills/product-development/references/invent/alternative-product-worlds.md",
       "target": "skills/product-development/references/invent/alternative-product-worlds.md",
-      "sha256": "4077f4563c6776147b9ba2d1cc5825d4613ab54ac0ecf4080b07bb6fefd07cc8",
+      "sha256": "2ab941892d57364da4fe0cb50f9dc2cc57d7803f23c94ed7e7da6d8c9e53c909",
       "render_codex_home": false
     },
     {
       "source": "skills/product-development/references/invent/analogous-inspiration.md",
       "target": "skills/product-development/references/invent/analogous-inspiration.md",
-      "sha256": "1de20f2e44e60492d63908ed50b14f2844ff84e7173ceb0f6bb8e0d07a4058c0",
+      "sha256": "a39adc4d8e14c2884d01b53a71a48f38ea0c94bd98f36e25e6912974d9cf0117",
       "render_codex_home": false
     },
     {
       "source": "skills/product-development/references/invent/co-creation.md",
       "target": "skills/product-development/references/invent/co-creation.md",
-      "sha256": "c81eceb160055bc8600ace5701e5bde5c37d06190841cafd83a89b3073ab29dc",
+      "sha256": "0997852d65121f66f38083e8b9e06d420aeaf543613873f3079e5ab00675301d",
       "render_codex_home": false
     },
     {
       "source": "skills/product-development/references/invent/future-experience-narrative.md",
       "target": "skills/product-development/references/invent/future-experience-narrative.md",
-      "sha256": "d7a784298a9534402b50fa6ff367897cf3c9ba960994b0317568d114043d6543",
+      "sha256": "69349ac70f1fb6b2df7d8669aac54b2e56bf2871e4dc643a9c515d6284b0c474",
       "render_codex_home": false
     },
     {
       "source": "skills/product-development/references/invent/idea-development-dialogue.md",
       "target": "skills/product-development/references/invent/idea-development-dialogue.md",
-      "sha256": "5a273c0cd3d5a58dbfcaa6ab9775d4304ae6798f8a2775055891d88b954ea41a",
+      "sha256": "bf8c343d3231b1dc9c6fc47ce3d79ca2c1b90734d9671ba39b09e23e171da7e5",
       "render_codex_home": false
     },
     {
       "source": "skills/product-development/references/listen/contextual-observation.md",
       "target": "skills/product-development/references/listen/contextual-observation.md",
-      "sha256": "d1b799aa24645f0aab7d34cf57b2bafdd07ae026c2eab41bcf39b617410a02bc",
+      "sha256": "3e4a5d474ebdb996e1aaa499303cdc0646401b2550bc8d582b5d2ef2aaff0c83",
       "render_codex_home": false
     },
     {
       "source": "skills/product-development/references/listen/journey-reconstruction.md",
       "target": "skills/product-development/references/listen/journey-reconstruction.md",
-      "sha256": "dc2a557a9e7fba555aac0988b1dbd3db26c8d3135d0c54fffd3a7e6f997f8a50",
+      "sha256": "6f11a4dd3fff4e2766400852a10ec52dab4079b3a2f9f7c9f8c45545851ecb1e",
       "render_codex_home": false
     },
     {
       "source": "skills/product-development/references/listen/lead-user-research.md",
       "target": "skills/product-development/references/listen/lead-user-research.md",
-      "sha256": "322fbe21d4050a92f7e95198b2d1d442440acb40d2dc64a6d991a7d93541ee88",
+      "sha256": "f7d2a004bcbfdb6e401b05a437ee4fee101eaa1e50b3e7315312e4864ae9311e",
       "render_codex_home": false
     },
     {
       "source": "skills/product-development/references/listen/recent-situation-interview.md",
       "target": "skills/product-development/references/listen/recent-situation-interview.md",
-      "sha256": "7e81f8ddc75bd69475571fedb3b355a2dd5dc6d787d9c4aeabe9f76d782452e0",
+      "sha256": "b0a251114d4a58c870502c48cd1c3905eef526cda8511cbc1d6c374d2471361d",
       "render_codex_home": false
     },
     {
       "source": "skills/product-development/references/refine/appetite-and-boundaries.md",
       "target": "skills/product-development/references/refine/appetite-and-boundaries.md",
-      "sha256": "2be49febcf62c27e7e2abba8d29b091086559b10963ac82d76657841f288a167",
+      "sha256": "18d30fc8934bd6e261cff841197ba757cb1dcfcae7d9ad9c892ddfeac7de01c6",
       "render_codex_home": false
     },
     {
       "source": "skills/product-development/references/refine/end-to-end-walkthrough.md",
       "target": "skills/product-development/references/refine/end-to-end-walkthrough.md",
-      "sha256": "091e79702903a08ea72681c90b7cc9ad5d62dd866ccb551a151dc9beee4c502c",
+      "sha256": "24ce92ee7fe8bb7b0ab9963999588bafb4993e3632f37513f22e0cdd36bcb791",
       "render_codex_home": false
     },
     {
       "source": "skills/product-development/references/refine/investment-cost-estimate.md",
       "target": "skills/product-development/references/refine/investment-cost-estimate.md",
-      "sha256": "be4908608ef3a3e5c5da72d31c4994aa1fd4e4411b74a10dc14e30fffa5cc770",
+      "sha256": "678b500e44c783446cdb7f31ada3cc01a2eb51f80af2a79c55cee07c499ac56c",
       "render_codex_home": false
     },
     {
       "source": "skills/product-development/references/refine/pr-faq.md",
       "target": "skills/product-development/references/refine/pr-faq.md",
-      "sha256": "4f162808356a1b4f43c01ab1c15b4be3aac73137da2ea65e76a1a4e17371fd4b",
+      "sha256": "1e2c883c0beb42134023df0c62d03e71d5db4d44c9c39002bd485c5adbdef25e",
       "render_codex_home": false
     },
     {
       "source": "skills/product-development/references/refine/risk-review.md",
       "target": "skills/product-development/references/refine/risk-review.md",
-      "sha256": "c762eeb29417723f06663af5b83fee37ed67ae1db55a69c92c9098337524e2de",
+      "sha256": "f4ff099ecfffa8f7fc2fda0eb127d212011e4f34b15afffd8ace1030d81d43c3",
       "render_codex_home": false
     },
     {
       "source": "skills/product-development/references/refine/shared-understanding.md",
       "target": "skills/product-development/references/refine/shared-understanding.md",
-      "sha256": "a096533346402fffb5052bbff3820bc71a50b4be7343e3774855cd2584cc663b",
+      "sha256": "81f2f575d1cfb7625a83868134d297f425fcd869ff9a6be4f49e4fcf47544bce",
       "render_codex_home": false
     },
     {
       "source": "skills/product-development/references/test/experiment-selection.md",
       "target": "skills/product-development/references/test/experiment-selection.md",
-      "sha256": "3262d8894f5f09d5965a994675867c337181e640d492779445fd503d9da5a32e",
+      "sha256": "15a412d69548466822b47194f8aa9e6f05f85b0077c27a2f750aed37c205a4ec",
       "render_codex_home": false
     },
     {
       "source": "skills/product-development/references/test/test-and-iteration.md",
       "target": "skills/product-development/references/test/test-and-iteration.md",
-      "sha256": "ae57ecdd9f20b2ee2d2425ceab5088549e805de035cba01fb6f8c18fcbd6de9e",
+      "sha256": "7da58d1523a5a363a771f365cb81ce1fbca6c23462297b0ca99990e089121fd4",
       "render_codex_home": false
     },
     {
       "source": "skills/project-file-maintenance/SKILL.md",
       "target": "skills/project-file-maintenance/SKILL.md",
-      "sha256": "c23dc5b04e05722b760186adc3c0db71ec0dc9cb26a7a5cd17225b0a54bab086",
+      "sha256": "f06894c842fe921375b8e35ad9dc252bf452d684ca38617c8103947937e9bbe8",
       "render_codex_home": false
     },
     {
@@ -602,7 +602,7 @@
     {
       "source": "skills/system-reengineering/SKILL.md",
       "target": "skills/system-reengineering/SKILL.md",
-      "sha256": "094ae9ee3b10c25a1aac5f19cfcb4754aefd5c7db7a1d7431eee970819024212",
+      "sha256": "01814b24483593c0d23cf3eabfad714d9ef76f7980df37f3e6657fb679aa4f38",
       "render_codex_home": false
     },
     {
@@ -620,31 +620,31 @@
     {
       "source": "skills/system-reengineering/references/transition.md",
       "target": "skills/system-reengineering/references/transition.md",
-      "sha256": "a617bede1003c8e48ab43d3f8a79e6d525041d927e2183ec13f74c42e4d47045",
+      "sha256": "8d07b994a2fc3fb984e7b2549b68859eedd4597dd81d2ffd3a8b8b3c8242821c",
       "render_codex_home": false
     },
     {
       "source": "skills/system-reengineering/references/understand.md",
       "target": "skills/system-reengineering/references/understand.md",
-      "sha256": "6535c9dd6e87607d1dc49a94bd0fd8f2309e5300fe4a9fa762eaeafa1baf74a5",
+      "sha256": "50968e7794a54ef5d559263ad44b680a3c63b7fe541980ec8f084eac579a61ab",
       "render_codex_home": false
     },
     {
       "source": "skills/system-reengineering/references/validation.md",
       "target": "skills/system-reengineering/references/validation.md",
-      "sha256": "1ca63c58e38452bffdd9b392616c4040b8078cf06374cddb1e79e186a27182ce",
+      "sha256": "560ce173a3360a0f99f61d955bbf95b96090a75cb75669e0d09737ec3497e8d4",
       "render_codex_home": false
     },
     {
       "source": "skills/workflow-route-mapper/SKILL.md",
       "target": "skills/workflow-route-mapper/SKILL.md",
-      "sha256": "52bbfed55d350768791f808edbbf3f802bdead1201ca095e697b4bf84a036f22",
+      "sha256": "7b2737c8546b0efafa98b11c899877a698c931da6b3f12df304a61b9537ea926",
       "render_codex_home": false
     },
     {
       "source": "skills/workflow-route-mapper/agents/openai.yaml",
       "target": "skills/workflow-route-mapper/agents/openai.yaml",
-      "sha256": "55ecaf5b7dd4ec3ada07310e32f6da3f6e677fb53432d6364ac1250296980b9c",
+      "sha256": "f368d93a8c119176dbbaaef53cf6ee7eb43578d0686de7a5aace752efcec61b8",
       "render_codex_home": false
     },
     {
@@ -656,25 +656,25 @@
     {
       "source": "skills/workflow-route-mapper/references/process-view.md",
       "target": "skills/workflow-route-mapper/references/process-view.md",
-      "sha256": "9a550f2ef6b93604eac53b3ecd589d559001ba452f49e385f274d0bb8a78acd2",
+      "sha256": "86f8db2a1ae0001bc9742642875c05a46a424cfd4802a319bc6aeea82bad8a0a",
       "render_codex_home": false
     },
     {
       "source": "skills/workflow-route-mapper/references/route-graph.md",
       "target": "skills/workflow-route-mapper/references/route-graph.md",
-      "sha256": "f8e6fcc5a9fb6c9f0b64c0486459ac1ab5140bb847fe3ad9b6a06901938579bf",
+      "sha256": "1ba15ec739d83578af0869130ce58df492df2831ab9fecbd352f6971691ac5ac",
       "render_codex_home": false
     },
     {
       "source": "skills/workflow-route-mapper/references/sidebar-panel.md",
       "target": "skills/workflow-route-mapper/references/sidebar-panel.md",
-      "sha256": "9009c0573f9ee02db5523f53361eb233cde4c7eaca6d3a75280ce3184ecba6d3",
+      "sha256": "9c916ec7eebd110e34f31026a8be415491806f26088bf181254465637524c16a",
       "render_codex_home": false
     },
     {
       "source": "skills/workflow-route-mapper/references/work-record.md",
       "target": "skills/workflow-route-mapper/references/work-record.md",
-      "sha256": "8f6a36f0ab4b0f8c6bbef073a6ffc2154be9ae415c10ba382a45e9c555340489",
+      "sha256": "f9b23383a74892d0e95de76c9a9154cbcec92ef32644b8041f115660f8cda09f",
       "render_codex_home": false
     },
     {
@@ -704,7 +704,7 @@
     {
       "source": "skills/workflow-state-distiller/references/inquiry-methods.md",
       "target": "skills/workflow-state-distiller/references/inquiry-methods.md",
-      "sha256": "dc81158bcaee9e3d4ae1be830f11ed8306a6207108a31bbc12abe51cfc0b894b",
+      "sha256": "5294f2fe0656f3511b0e254602a389a26fd3fb1a48b4ed37fdaea2da9e7515f2",
       "render_codex_home": false
     },
     {
@@ -740,7 +740,7 @@
     {
       "source": "skills/playwright/SKILL.md",
       "target": "skills/playwright/SKILL.md",
-      "sha256": "c52cc95125b720cdc3c9829b0294c2752d4ae9b85a5282aa153da8bba929af87",
+      "sha256": "b58eda678064ec22ea42c0e5821559df04ec066e436702e8c5563f15d584de58",
       "render_codex_home": false
     },
     {
@@ -764,13 +764,13 @@
     {
       "source": "skills/playwright/references/cli.md",
       "target": "skills/playwright/references/cli.md",
-      "sha256": "da94ffe5a7c368e233eac1cdfa2d5207cb85a2a0571607af0e43402c6e12cd45",
+      "sha256": "c5c17a33dc3169c92abcbe909f26f937641bdf87a98b05ce87cb0e47549d5efd",
       "render_codex_home": false
     },
     {
       "source": "skills/playwright/references/workflows.md",
       "target": "skills/playwright/references/workflows.md",
-      "sha256": "621d2b8542a91d1d5cd65a5a7774ea250683e4c217e00e9c90d301eb6367d86e",
+      "sha256": "06cb588bc08d96813eb99cc9aa3ec843f415dc525bd570a0345fdaa49e55daa6",
       "render_codex_home": false
     },
     {
@@ -782,7 +782,7 @@
     {
       "source": "skills/deep-research/SKILL.md",
       "target": "skills/deep-research/SKILL.md",
-      "sha256": "baa88bf07403ae39eecc1f535badf56480a04390ef36443bf061c5ab86f2c213",
+      "sha256": "16e3269a373a3b07127142eb884849843d9544f0d8006706d5a408dc4170393f",
       "render_codex_home": false
     },
     {
@@ -794,37 +794,37 @@
     {
       "source": "skills/deep-research/references/code-research.md",
       "target": "skills/deep-research/references/code-research.md",
-      "sha256": "0e1be63c2f0e3db9b167c2f7d311b928cdd0b2aa8adcb71fac1f64eec42c132e",
+      "sha256": "5396cf6e2a4861acd7e365bb58cc00d3eedf63df99af95fad6407c9f9d744e4e",
       "render_codex_home": false
     },
     {
       "source": "skills/deep-research/references/collection-tools.md",
       "target": "skills/deep-research/references/collection-tools.md",
-      "sha256": "0107ed7571b640311b77123aa49655c9a11719b7645a560d51e02abcd8c747c6",
+      "sha256": "bb948e95878d01b77bfe623322c3637ec4cd355b8b353e5957bb5cb695295fbc",
       "render_codex_home": false
     },
     {
       "source": "skills/deep-research/references/general-web-research.md",
       "target": "skills/deep-research/references/general-web-research.md",
-      "sha256": "ed6ea1e4ab9e16bcc0fe03d7636c022bf6e446fc9d6b797f9150def6c9907235",
+      "sha256": "f2ec119c9f787f3ea0703f93ab78f0b068a8d8a08039b972dde248d637e79f57",
       "render_codex_home": false
     },
     {
       "source": "skills/deep-research/references/problem-and-method-study.md",
       "target": "skills/deep-research/references/problem-and-method-study.md",
-      "sha256": "dce1f25050811a9f33c63aba20fe4c6bb9f4cd5db42c604785a5a432283caffd",
+      "sha256": "640a390a3205c5b32eda2b8f6d64cba0eac057ba1847dcdcfedc47b515171a70",
       "render_codex_home": false
     },
     {
       "source": "skills/deep-research/references/research-structure-and-search.md",
       "target": "skills/deep-research/references/research-structure-and-search.md",
-      "sha256": "165d6fb712fe0a8640e35202ca57e5fe7c028cb1ba662f9f2755481c1d60f57c",
+      "sha256": "0068c11109e19b5a3ed6ab67d5743f737bcb7d9e63f77f3c9bc7e5946d026b5b",
       "render_codex_home": false
     },
     {
       "source": "skills/deep-research/references/search-resources.md",
       "target": "skills/deep-research/references/search-resources.md",
-      "sha256": "976e8de9a7d2e491911f3dc4d6ab508480da7ea9c26315a451a518756322a539",
+      "sha256": "a962ae67d64370b1dc6ae443b219288ea8a3251a769cc26fbce2013ad3a6befe",
       "render_codex_home": false
     },
     {
@@ -854,7 +854,7 @@
     {
       "source": "skills/book-translation-zh/SKILL.md",
       "target": "skills/book-translation-zh/SKILL.md",
-      "sha256": "7cbce3cebaa68542d9bd3f107771775d90346c0972320072a3b87f89eeb6903f",
+      "sha256": "8d0f7d6c110e66048bad304db1ae2cc9190bd1d1cd7344baa9e3b298ac7081ed",
       "render_codex_home": false
     },
     {
@@ -866,13 +866,13 @@
     {
       "source": "skills/book-translation-zh/references/epub-workflow.md",
       "target": "skills/book-translation-zh/references/epub-workflow.md",
-      "sha256": "8080107b06c542312d8adddb5cd72a0d7dbd9a9ad77cfd7b4b51efa14b9eaeea",
+      "sha256": "355fadb64f8e4891060cc1071ef4d26eb0374d44504bb101165454b3fde446e0",
       "render_codex_home": false
     },
     {
       "source": "skills/book-translation-zh/references/modern-chinese-style.md",
       "target": "skills/book-translation-zh/references/modern-chinese-style.md",
-      "sha256": "019bec083276a84329a80c07e0d361908aeb6993b66ad363a2bff90e2fe2b570",
+      "sha256": "95964d0538d9f95b5868526c61b200015cc3c4cea2cfba7005b21d67aaba0649",
       "render_codex_home": false
     },
     {
@@ -896,7 +896,7 @@
     {
       "source": "skills/frontend-design/SKILL.md",
       "target": "skills/frontend-design/SKILL.md",
-      "sha256": "1183fe6cb5150e711d4a4b604f49a62ec4147e92c49651048041051274fb2f5c",
+      "sha256": "1dcd03c692fc06bf7e10fb2cb67e860ba3b010414ade771969cd5213ae8a46b9",
       "render_codex_home": false
     },
     {
@@ -914,7 +914,7 @@
     {
       "source": "skills/frontend-design/references/accessibility-interaction.md",
       "target": "skills/frontend-design/references/accessibility-interaction.md",
-      "sha256": "efd0785577a2bb9a4d54070e49c479ad9a3ed40b249054e865d707cb2348d65b",
+      "sha256": "cb904c54d30efd5c488ab2d95b740eda2e70af37e8b759c2705aa52d6610c89b",
       "render_codex_home": false
     },
     {
@@ -926,73 +926,73 @@
     {
       "source": "skills/frontend-design/references/claude-design-sources.md",
       "target": "skills/frontend-design/references/claude-design-sources.md",
-      "sha256": "ff0acfbea96574e4f8748b465dfc900a6d3b6d7b08525c934ec6e6ec9db2e026",
+      "sha256": "21a286fd9dab8321dc5799aa2e080a1584db52ffd3c1327685e72791734d10c7",
       "render_codex_home": false
     },
     {
       "source": "skills/frontend-design/references/design-handoff.md",
       "target": "skills/frontend-design/references/design-handoff.md",
-      "sha256": "3dd7f571e90a32d524ed940eb712ab582fced7b1679d891dd2232dfca1896d00",
+      "sha256": "facfa3f2dc817d29d9fd17b98e9552257149a33d5a94217895b03c2eff83481d",
       "render_codex_home": false
     },
     {
       "source": "skills/frontend-design/references/design-motion.md",
       "target": "skills/frontend-design/references/design-motion.md",
-      "sha256": "39bf9fccf198d03c314fc7ea5b230257ca364d5c1ac572d49dfad80994c41920",
+      "sha256": "1880712e87e31c2dd7b064a24ee5543c179fe73cdbb0c946a199e6dbbbc19e72",
       "render_codex_home": false
     },
     {
       "source": "skills/frontend-design/references/design-resource-library.md",
       "target": "skills/frontend-design/references/design-resource-library.md",
-      "sha256": "b55e184f1f7ca3afcfc902768546a89390f78070e143d9757b6630f8123f0263",
+      "sha256": "e255170db67b6f6a0f4932a8c173c889242b3af3e26984da170d97b10881ebbb",
       "render_codex_home": false
     },
     {
       "source": "skills/frontend-design/references/form-workflows.md",
       "target": "skills/frontend-design/references/form-workflows.md",
-      "sha256": "acdd211cfa026adf32f6269c20fc94024ee52b5369a9c6283a483f2beefb657f",
+      "sha256": "361979403845d1965b106cee67823bc4bbc8ef1dc4f39f09ad3062fd940d3a2d",
       "render_codex_home": false
     },
     {
       "source": "skills/frontend-design/references/information-visualization.md",
       "target": "skills/frontend-design/references/information-visualization.md",
-      "sha256": "371f31e4e29ddcf0c6d9bfe790aebb9edfd38f75979f799c2bc71af7b5165315",
+      "sha256": "0167caafef03fcfaa4c7e1748d9c285fdbf425c8bf55ee47d29a8f751dd30a32",
       "render_codex_home": false
     },
     {
       "source": "skills/frontend-design/references/interface-copy.md",
       "target": "skills/frontend-design/references/interface-copy.md",
-      "sha256": "002558e5df8a738d2ddf5ede929a157687ddd64861e17462b423ba51d4b03f45",
+      "sha256": "10eb89834b5d63fd61935cd079f09ffce0fa9818a07ef0783614808c007a6591",
       "render_codex_home": false
     },
     {
       "source": "skills/frontend-design/references/motion-verification.md",
       "target": "skills/frontend-design/references/motion-verification.md",
-      "sha256": "3563692581b6c8dd2b7a8eca872e24ab20343cf21b5baa18b379b2f760697f96",
+      "sha256": "ad6590f7666036e856ab6523d1457e8969c87dd319d51a7c6727bed19061a53f",
       "render_codex_home": false
     },
     {
       "source": "skills/frontend-design/references/runtime-quality.md",
       "target": "skills/frontend-design/references/runtime-quality.md",
-      "sha256": "371b66c3dc2e34964750b8a9c4b26c8b53bc57eb459976dc824791fad1a631a8",
+      "sha256": "7fccededdc1deb263949626a2748eedca8898a7a7f8fc198c8a9fa9252529162",
       "render_codex_home": false
     },
     {
       "source": "skills/frontend-design/references/visual-production.md",
       "target": "skills/frontend-design/references/visual-production.md",
-      "sha256": "e175efedbb27c55d8a63c330063bd10b6b6aab5a8538f4d6b95149442e69c04b",
+      "sha256": "4827be146ace21a1ac6bd6c7ba70d8446245f7022f85cc8be91500b657018e52",
       "render_codex_home": false
     },
     {
       "source": "skills/frontend-design/references/visual-reconstruction.md",
       "target": "skills/frontend-design/references/visual-reconstruction.md",
-      "sha256": "39c661ff47ea138a84c183b94e95c4296d54914a5bcaa2302f6ace6250d73cd7",
+      "sha256": "d6aba89e4fab9bc14364054225398998c9084ae905e955be33696f15a631b042",
       "render_codex_home": false
     },
     {
       "source": "skills/frontend-design/references/workspace-interactions.md",
       "target": "skills/frontend-design/references/workspace-interactions.md",
-      "sha256": "3e26b9ad01ab8d57a60ed0990373563f1de5d9c32bb39176181ef2a9a4f4fa36",
+      "sha256": "0dfa0fc2c0e8c760dc96b9ccebd97c5c1b2476f251ebfcd2f49f6b0c97122444",
       "render_codex_home": false
     },
     {
@@ -1016,7 +1016,7 @@
     {
       "source": "skills/markitdown-files/SKILL.md",
       "target": "skills/markitdown-files/SKILL.md",
-      "sha256": "3f8e24438fe1eef07d3cc1a89f21b89f73157036fe86d56bd7a67eb3d1c598fb",
+      "sha256": "b054ecc5693458a575afad89e64ddc9a2483240d6ae2036ceca0d9395a2b143c",
       "render_codex_home": false
     },
     {
@@ -1034,7 +1034,7 @@
     {
       "source": "skills/teach-and-explain/SKILL.md",
       "target": "skills/teach-and-explain/SKILL.md",
-      "sha256": "4990501a48716f60f447ec8ed333fa787087ec1ecdb01af570c3cbc30c1550bd",
+      "sha256": "a9823d924a557d69c9f18d3152a9b5e327a9bf3ce2a49553307104d982e7e004",
       "render_codex_home": false
     },
     {
@@ -1052,25 +1052,25 @@
     {
       "source": "skills/teach-and-explain/references/glossary-data.md",
       "target": "skills/teach-and-explain/references/glossary-data.md",
-      "sha256": "28854c0abf1f176ceb90d5ed01e676d8da3d17424d2ec6c61c20dc1fa0d5898c",
+      "sha256": "f6ff231e05974af8dbab1e38692fcf1e7cc91a7a2b7cb248761e491c66f65b1a",
       "render_codex_home": false
     },
     {
       "source": "skills/teach-and-explain/references/knowledge-organization.md",
       "target": "skills/teach-and-explain/references/knowledge-organization.md",
-      "sha256": "3a79ba0b9e3ba034bdc4ae64c7180fe01b8846ffb84bd47f19485f8192af8256",
+      "sha256": "4f575c651f350702acbf0bf7e11d4a278a0772bfa2cb6b56243b0a4fb03ef0fe",
       "render_codex_home": false
     },
     {
       "source": "skills/teach-and-explain/references/learning-design.md",
       "target": "skills/teach-and-explain/references/learning-design.md",
-      "sha256": "e3ae9fb0654289b923259b081d328b92ab895df9fc812f982ad0a0e7ef93347a",
+      "sha256": "74458e411f0fb011e3c2f41281583a514f6e2ac8b0d4637054a771980ef2d9e2",
       "render_codex_home": false
     },
     {
       "source": "skills/teach-and-explain/references/project-glossary.md",
       "target": "skills/teach-and-explain/references/project-glossary.md",
-      "sha256": "d951a79b1b67e87eb21ef675d768eeb6ca1d533f4091667c02fb31f20e7dd90d",
+      "sha256": "c589eeff17262064cc43c5a12ea8e68157fe4d396b7832ed39828ab41f820f4b",
       "render_codex_home": false
     },
     {
@@ -1100,7 +1100,7 @@
     {
       "source": "skills/write-instructions-zh/SKILL.md",
       "target": "skills/write-instructions-zh/SKILL.md",
-      "sha256": "fc24d9d33dc9a3ad473d201a9acbbfdc609c2a525cab24d6737ec63ed3ce2d32",
+      "sha256": "02b96013f64ad1475ad75084f99942c89a3392eff45dbee17734ea80a935d974",
       "render_codex_home": false
     },
     {
@@ -1112,19 +1112,19 @@
     {
       "source": "skills/write-instructions-zh/references/behavior-validation.md",
       "target": "skills/write-instructions-zh/references/behavior-validation.md",
-      "sha256": "cdccfba4d7ab9ceefd69b8f46b0d37bf216cc630bd700fd0725985d86cf88ab9",
+      "sha256": "70268a84d10fd2556f539cdb7f92f68bda1590393fee22331e8420853d002e84",
       "render_codex_home": false
     },
     {
       "source": "skills/write-instructions-zh/references/chatgpt-project-instructions.md",
       "target": "skills/write-instructions-zh/references/chatgpt-project-instructions.md",
-      "sha256": "0f6c12c3065337e948f8bef60330ae267ce8817ab61ebb3a6a827dc8ff921336",
+      "sha256": "3cdb4d250a60e2fa9102f766b5ba20d456679a3e466230d174caa366fbe384e8",
       "render_codex_home": false
     },
     {
       "source": "skills/write-instructions-zh/references/codex-prompt-assembly.md",
       "target": "skills/write-instructions-zh/references/codex-prompt-assembly.md",
-      "sha256": "a0299ee39e3bcd939fc44b3dce650663d5e4fa264b4caf94642b5fa356f4947f",
+      "sha256": "dded86be4173e39ba66e9765d4be25ff721e9cd6b660b2557d57e9f45dfe6c6b",
       "render_codex_home": false
     },
     {
@@ -1142,25 +1142,25 @@
     {
       "source": "skills/writing-zh/SKILL.md",
       "target": "skills/writing-zh/SKILL.md",
-      "sha256": "0518888a7499ed71b95b069b1208fc50fa6e4bc8e8dff03a0803f29a5a6a9949",
+      "sha256": "1127d47083c242db7cbec3d34a9f9c5a52e3c37ec5a52e8338dedcb96fd75cfa",
       "render_codex_home": false
     },
     {
       "source": "skills/writing-zh/references/comprehension-and-editing.md",
       "target": "skills/writing-zh/references/comprehension-and-editing.md",
-      "sha256": "28256165410fec745a91adc2db9aa3c12b5b4c9aa952bad97f13caebe19a803a",
+      "sha256": "db865fba6879052d0fa42d19b307c37bfff2c9d7a91aa314d55855349a83d364",
       "render_codex_home": false
     },
     {
       "source": "skills/writing-zh/references/expression-and-review.md",
       "target": "skills/writing-zh/references/expression-and-review.md",
-      "sha256": "b9894918075c60b4abd8e091c0572f4dcdfdb477f30e1fa1915935c0f4fc8d78",
+      "sha256": "681939c2e786e2d1edfdf16a292a1bfd30b32669a885e0ac4dfb809cd5c8df4c",
       "render_codex_home": false
     },
     {
       "source": "skills/writing-zh/references/interface-copy.md",
       "target": "skills/writing-zh/references/interface-copy.md",
-      "sha256": "0320dfd717efc232708f934db869056305759394c4a5bb0693db1710bbaea7ba",
+      "sha256": "940d9b80b2055ef03206c8ef7049f182b4964a47cc163ebcaa7e19b87b11e4f9",
       "render_codex_home": false
     },
     {

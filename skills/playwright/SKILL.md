@@ -1,23 +1,21 @@
 ---
-name: "playwright"
-description: "Use when the task requires automating a real browser from the terminal (navigation, form filling, snapshots, screenshots, data extraction, UI-flow debugging) via `playwright-cli` or the bundled wrapper script."
+name: playwright
+description: 用终端中的 Playwright CLI 操作真实浏览器，检查页面、表单、数据和界面流程，并保存截图或追踪材料。适用于浏览器导航、交互、提取和 UI 调试。默认使用捆绑 wrapper 与快照循环，不把 CLI 工作改成 @playwright/test 测试文件。
 ---
 
+# Playwright CLI
 
-# Playwright CLI Skill
+用 `playwright-cli` 驱动真实浏览器。优先用捆绑脚本，它通过 `npx --package @playwright/cli playwright-cli` 运行。仓库已有全局安装约定时沿用。只有用户明确要求测试文件时才转用 `@playwright/test`。
 
-Drive a real browser from the terminal using `playwright-cli`. Prefer the bundled wrapper script so the CLI works even when it is not globally installed.
-Treat this skill as CLI-first automation. Do not pivot to `@playwright/test` unless the user explicitly asks for test files.
+## 准备
 
-## Prerequisite check (required)
-
-Before proposing commands, check whether `npx` is available (the wrapper depends on it):
+先确认 `npx` 可用：
 
 ```bash
 command -v npx >/dev/null 2>&1
 ```
 
-If it is not available, pause and ask the user to install Node.js/npm (which provides `npx`). Provide these steps verbatim:
+若缺少 `npx`，暂停并请用户安装 Node.js/npm。把以下命令原样交给用户，以便安装并核验 CLI。
 
 ```bash
 # Verify Node/npm are installed
@@ -29,46 +27,19 @@ npm install -g @playwright/cli@latest
 playwright-cli --help
 ```
 
-Once `npx` is present, proceed with the wrapper script. A global install of `playwright-cli` is optional.
-
-## Skill path (set once)
+每个会话设置一次 wrapper 路径。用户级 Skill 默认在 `$CODEX_HOME/skills`，`CODEX_HOME` 未设置时为 `~/.codex`。
 
 ```bash
 export CODEX_HOME="${CODEX_HOME:-$HOME/.codex}"
 export PWCLI="$CODEX_HOME/skills/playwright/scripts/playwright_cli.sh"
+"$PWCLI" --help
 ```
 
-User-scoped skills install under `$CODEX_HOME/skills` (default: `~/.codex/skills`).
+全局安装是可选项。如用户选择全局安装，使用 `npm install -g @playwright/cli@latest` 后以 `playwright-cli --help` 核验。
 
-## Quick start
+## 操作循环
 
-Use the wrapper script:
-
-```bash
-"$PWCLI" open https://playwright.dev --headed
-"$PWCLI" snapshot
-"$PWCLI" click e15
-"$PWCLI" type "Playwright"
-"$PWCLI" press Enter
-"$PWCLI" screenshot
-```
-
-If the user prefers a global install, this is also valid:
-
-```bash
-npm install -g @playwright/cli@latest
-playwright-cli --help
-```
-
-## Core workflow
-
-1. Open the page.
-2. Snapshot to get stable element refs.
-3. Interact using refs from the latest snapshot.
-4. Re-snapshot after navigation or significant DOM changes.
-5. Capture artifacts (screenshot, pdf, traces) when useful.
-
-Minimal loop:
+打开页面后先取 `snapshot`，只用最新快照中的元素引用操作。导航、显著 DOM 变化或切换标签页后重新取快照。引用过期或命令提示找不到元素时也重新读取。
 
 ```bash
 "$PWCLI" open https://example.com
@@ -77,71 +48,10 @@ Minimal loop:
 "$PWCLI" snapshot
 ```
 
-## When to snapshot again
+表单、会话和调试流程见[工作流](references/workflows.md)。标签页操作见 [CLI 标签页命令](references/cli.md#tabs)。完整命令见[CLI 参考](references/cli.md)。
 
-Snapshot again after:
+## 操作约定
 
-- navigation
-- clicking elements that change the UI substantially
-- opening/closing modals or menus
-- tab switches
+引用 `e12` 这类元素 ID 前必须有新快照。没有新快照时使用占位引用并说明原因。不要用 `run-code` 绕过快照引用。优先用明确的 CLI 命令，确有需要时才用 `eval` 或 `run-code`。需要观察视觉结果时用 `--headed`。
 
-Refs can go stale. When a command fails due to a missing ref, snapshot again.
-
-## Recommended patterns
-
-### Form fill and submit
-
-```bash
-"$PWCLI" open https://example.com/form
-"$PWCLI" snapshot
-"$PWCLI" fill e1 "user@example.com"
-"$PWCLI" fill e2 "password123"
-"$PWCLI" click e3
-"$PWCLI" snapshot
-```
-
-### Debug a UI flow with traces
-
-```bash
-"$PWCLI" open https://example.com --headed
-"$PWCLI" tracing-start
-# ...interactions...
-"$PWCLI" tracing-stop
-```
-
-### Multi-tab work
-
-```bash
-"$PWCLI" tab-new https://example.com
-"$PWCLI" tab-list
-"$PWCLI" tab-select 0
-"$PWCLI" snapshot
-```
-
-## Wrapper script
-
-The wrapper script uses `npx --package @playwright/cli playwright-cli` so the CLI can run without a global install:
-
-```bash
-"$PWCLI" --help
-```
-
-Prefer the wrapper unless the repository already standardizes on a global install.
-
-## References
-
-Open only what you need:
-
-- CLI command reference: `references/cli.md`
-- Practical workflows and troubleshooting: `references/workflows.md`
-
-## Guardrails
-
-- Always snapshot before referencing element ids like `e12`.
-- Re-snapshot when refs seem stale.
-- Prefer explicit commands over `eval` and `run-code` unless needed.
-- When you do not have a fresh snapshot, use placeholder refs like `eX` and say why; do not bypass refs with `run-code`.
-- Use `--headed` when a visual check will help.
-- When capturing artifacts in this repo, use `output/playwright/` and avoid introducing new top-level artifact folders.
-- Default to CLI commands and workflows, not Playwright test specs.
+截图、PDF 或追踪等产物存放在仓库的 `output/playwright/` 下，避免新建顶层产物目录。需要隔离多个项目或流程时使用命名 session。

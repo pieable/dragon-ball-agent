@@ -1,33 +1,29 @@
 ---
 name: markitdown-files
-description: 将支持的本地文件通过 MarkItDown 转为便于检索和分析的 Markdown，并对照原件核验影响结论的内容、数字与结构关系，保留来源定位和提取缺口。用于提取、审阅、概括或分析 PDF、Office 文档、表格、HTML、图像等非 Markdown 材料；文件编辑及依赖视觉排版的呈现使用相应格式工具。
+description: 用 MarkItDown 把支持的本地文件临时提取为 Markdown，供文本检索、审阅或分析。再按问题对照原件核查正文、数字和结构关系，记录来源定位与提取缺口。适用于不依赖视觉版式的 PDF、Office、表格、HTML、图像等材料。编辑文件或判断依赖版式时使用相应格式工具，可将 MarkItDown 作为补充。
 ---
 
-# MarkItDown file conversion
-
-Use MarkItDown when the task needs the textual or structural content of a supported local file rather than its visual layout. Convert the original to a temporary Markdown file, inspect that Markdown, and keep the source file unchanged.
-
-Resolve the executable from `MARKITDOWN_EXE` when explicitly configured, otherwise from PATH:
-
-```powershell
-$converter = $env:MARKITDOWN_EXE
-if (-not $converter) { $converter = (Get-Command markitdown -ErrorAction Stop).Source }
-& $converter <input-file> -o <temporary-output.md>
-```
-
-- Use an output location under the active workspace's `work/` directory unless the user asks to retain the Markdown deliverable.
-- Prefer a format-specific document, PDF, or spreadsheet workflow when the task requires editing, page/layout verification, tracked changes, formulas, or a rendered visual result.
-- If conversion fails because an optional format dependency is missing, report the exact missing capability and install it only when the user authorizes that change.
-- Do not enable third-party MarkItDown plugins unless the user explicitly requests them.
+# 用 MarkItDown 提取文件
 
 ## 部署材料
 
-本 Skill 的公共主干与个人材料分开安装。涉及本地样例、档案或维护历史前，读取 [本地依赖](LOCAL-DEPENDENCIES.md)；缺失材料不等同于方法已执行。
+MarkItDown 可执行文件通过 MARKITDOWN_EXE 或 PATH 解析；公共包不携带机器级 Python 环境。
+当任务只需分析支持格式本地文件的文本或结构，且不依赖视觉排版时，用 MarkItDown 将原件转换为临时 Markdown。源文件保持不变。
 
-## 核对转换结果能否支持当前分析
+若要编辑文件，或任务依赖页面版式、修订记录、公式或视觉渲染，优先使用对应的文档、PDF 或电子表格工具。混合任务可用 MarkItDown 提取和定位正文。
 
-根据本次要回答的问题，先确定会影响结论的正文、数字、表格、图像或注释，在转换稿中定位，并与原件对应位置核对。检查相关章节是否取得，阅读顺序是否连贯，数字与单位、表头与数据、注释与所解释内容是否仍保持正确关系。转换进程成功与输出非空只说明生成了文件，后续分析所需内容的完整性和准确性由这些对应检查确认。
+使用已安装的命令行工具。除非用户要求交付 Markdown，否则输出放在当前工作区 `work/`：
 
-出现空页、大段缺失、乱码、异常数字、表格错列、跨页断句或注释归属不清时，回到原件确定问题来自原材料还是转换。按缺口选择格式工具：扫描页、图表及依赖空间位置的内容查看原页图像，表格计算核对原工作表的值、公式和单元格关系。OCR 或再次转换所得内容继续对照关键原件核验。已有正文可用时保留，只补取影响当前结论的缺失部分。
+```powershell
+markitdown <input-file> -o <temporary-output.md>  # 或通过 MARKITDOWN_EXE 指定可执行文件
+```
 
-向后续分析交付原件入口及相应页、表或单元格定位，说明采用的提取稿、实际核对范围和仍未取得或无法确认的内容。存在关键缺口时先补取证据，无法取得则将对应主张保留为未知，并说明缺什么材料。转换稿用于查找和分析，争议数值与结构关系以原件核对结果为依据。
+缺少可选格式依赖导致转换失败时，说明具体缺少的能力。仅在用户授权后安装。除非用户明确要求，不启用第三方 MarkItDown 插件。
+
+## 对照原件核查
+
+先按待回答的问题确定哪些正文、数字、表格、图像或注释会影响结论。转换成功且输出非空只说明文件已生成。还须定位相关内容并对照原件，核实相关章节是否取得、阅读顺序连贯，以及数字与单位、表头与数据、注释与所解释内容的关系正确。
+
+遇到空页、大段缺失、乱码、异常数字、表格错列、跨页断句或注释归属不清，回原件判断问题来自源文件还是转换。已有内容可用时保留，只补取影响当前结论的缺口。扫描页、图表和依赖空间位置的内容查看原页图像。表格计算核对原工作表的值、公式和单元格关系。OCR 或再次转换所得内容仍须对照关键原件。
+
+争议数字与结构关系以原件核对结果为准。关键缺口先补取证据。无法取得时把对应主张保留为未知，并说明缺少什么材料。交给后续分析时提供原件入口及页、表或单元格定位，并说明采用的提取稿、实际核对范围和未取得或无法确认的内容。
