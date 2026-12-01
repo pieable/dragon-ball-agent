@@ -62,7 +62,7 @@
     {
       "source": "adapters/codex/agents/visual-usability-tester.toml",
       "target": "agents/visual-usability-tester.toml",
-      "sha256": "1e59ac3a05cb47a9fa425d6b492168762bfaf1bb78a4cb9c7e5a37cd63901dbb",
+      "sha256": "f7ff808119660014fcde355c42c586360aea841a666b82a296b9498d125ce6b4",
       "render_codex_home": true
     },
     {

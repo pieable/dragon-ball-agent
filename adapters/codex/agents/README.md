@@ -12,7 +12,7 @@
 | [`operator`](operator.toml) | 一般浏览器与 Windows 应用界面操作交给此角色，连续完成有界操作并维护当前页面或窗口状态。 | `gpt-6.1-terra` / low |
 | [`research-lead`](research-lead.toml) | 网络研究阶段负责人，持续掌握关联调查与综合，按需要组织多条取证路线并验收结果。 | `gpt-6.2-sol` / high |
 | [`reviewer`](reviewer.toml) | 独立只读评审代码、文档和指令改写，核对架构、实现、验证证据和维护接续，判断是否适合交付并报告可操作问题。 | `gpt-6.2-sol` / max |
-| [`visual-usability-tester`](visual-usability-tester.toml) | 可见成品的客户情境与视觉黑盒可用性测试者。需要按客户背景、目标和大致使用情景验证界面、功能及完整任务时使用；派发方应从真实需求设计代表性客户情境，提供背景、目标、起始状态、成功结果与权限，让测试者自主寻找路径。只用截图和坐标自主选择操作路径，覆盖正常使用变化，报告任务结果、可见缺陷、误解和阻塞。 | `gpt-6.1-terra` / medium |
+| [`visual-usability-tester`](visual-usability-tester.toml) | 可见成品的客户视角体验测试者。给出产品范围、权限和相关背景后，由测试者从真实使用目的中自主形成情境并探索操作路线；用于发现固定路径容易漏掉的误解、改道和状态问题。只凭截图和坐标体验，报告实际路径、分岔、结果与未覆盖处。 | `gpt-6.1-terra` / medium |
 | [`web-researcher`](web-researcher.toml) | 网络研究执行者，连续完成定向取证或开放探索，沿项目实现和新线索扩展搜索并交回证据与思路。 | `gpt-6-luna` / high |
 | [`worker`](worker.toml) | 日常通用执行工具。一次交给它一项结果、边界和验收清楚的工作，在授权内连续完成调查、设计、执行、验证和修正，交回成果和证据。改变目标或共享约定时交回。 | `gpt-6-luna` / medium |
 
