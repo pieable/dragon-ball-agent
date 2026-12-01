@@ -410,7 +410,7 @@
     {
       "source": "skills/image-art-direction/SKILL.md",
       "target": "skills/image-art-direction/SKILL.md",
-      "sha256": "ac612378de4a35741ace463b9822923782bd26d13398ea8a2223f0f59d1ef0a7",
+      "sha256": "d4e89661fe79508812440ab828e362271825ec8872e33c416eaccf75f98a0733",
       "render_codex_home": false
     },
     {
@@ -896,7 +896,7 @@
     {
       "source": "skills/frontend-design/SKILL.md",
       "target": "skills/frontend-design/SKILL.md",
-      "sha256": "b3455a30e9fb3fc1635e370757561478837b78f6e2d2e37db5df9aae587d569f",
+      "sha256": "6f25dd908df56b456eb41f366698b62704a2e1af34c743c844c43d547e7ed559",
       "render_codex_home": false
     },
     {
@@ -986,7 +986,7 @@
     {
       "source": "skills/frontend-design/references/visual-reconstruction.md",
       "target": "skills/frontend-design/references/visual-reconstruction.md",
-      "sha256": "d6aba89e4fab9bc14364054225398998c9084ae905e955be33696f15a631b042",
+      "sha256": "b8023032ecc5857a1b69527cf5aced4ab9055c7e42f6e235a1bf32b9f1455ff8",
       "render_codex_home": false
     },
     {
