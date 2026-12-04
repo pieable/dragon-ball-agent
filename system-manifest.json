@@ -410,19 +410,19 @@
     {
       "source": "skills/image-art-direction/SKILL.md",
       "target": "skills/image-art-direction/SKILL.md",
-      "sha256": "d4e89661fe79508812440ab828e362271825ec8872e33c416eaccf75f98a0733",
+      "sha256": "0483d21a9d1e8299efc589555eb1316f8837f19e6872fafd980fc1714f4ef869",
       "render_codex_home": false
     },
     {
       "source": "skills/image-art-direction/references/briefs-and-evidence.md",
       "target": "skills/image-art-direction/references/briefs-and-evidence.md",
-      "sha256": "487db02e7471af5ccf2c73d6cbc759465184eb9214d495fef8ca34b3c3ba995e",
+      "sha256": "1319b6cc8db33c7cdec4ff485428de77f1c856928ce609fc34928efbae31f7b8",
       "render_codex_home": false
     },
     {
       "source": "skills/image-art-direction/references/image-to-web.md",
       "target": "skills/image-art-direction/references/image-to-web.md",
-      "sha256": "681b3d1c1051736cf1a5e0ea92b29c61d870ddc50e36ae3b3f1b736780be6070",
+      "sha256": "67d86cee96a779256a4f361991789fb550bf413d8e86ebeb6e34c79bc34127f3",
       "render_codex_home": false
     },
     {
@@ -896,7 +896,7 @@
     {
       "source": "skills/frontend-design/SKILL.md",
       "target": "skills/frontend-design/SKILL.md",
-      "sha256": "9bcbe635898a6c3b7a20bbd884c47be14be615c98f740aa446853f2996fc384d",
+      "sha256": "b7ed05a24865f87a780b989233f9efbdff360e47c16fbbd641bdea1499132fb8",
       "render_codex_home": false
     },
     {
@@ -986,7 +986,7 @@
     {
       "source": "skills/frontend-design/references/visual-reconstruction.md",
       "target": "skills/frontend-design/references/visual-reconstruction.md",
-      "sha256": "b8023032ecc5857a1b69527cf5aced4ab9055c7e42f6e235a1bf32b9f1455ff8",
+      "sha256": "81482faa437d454600b65305894daac5507d113094567a57226ab3e72059549d",
       "render_codex_home": false
     },
     {
