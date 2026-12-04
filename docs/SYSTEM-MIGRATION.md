@@ -1,6 +1,6 @@
 # Codex 体系迁移候选
 
-本分支从公开 main 的 b99802f 建立，准备把当前运行体系纳入统一维护。本阶段尚未接管本机运行目录；INSTALL 已更新为构建、预览和恢复流程；旧示例配置只作历史配置参考，不整体应用。
+本分支从公开 main 的 b99802f 建立，准备把当前运行体系纳入统一维护。本阶段尚未接管本机运行目录；INSTALL 已更新为构建、预览和恢复流程；[当时的配置示例](https://github.com/pieable/dragon-ball-agent/blob/a10a900a7c92756d9674f2037bb5553c4f92e54d/examples/config.toml)和[公开迁移审查记录](https://github.com/pieable/dragon-ball-agent/blob/a10a900a7c92756d9674f2037bb5553c4f92e54d/docs/PUBLICATION-REVIEW.md)保存在历史版本中。
 
 ## 已导入
 
