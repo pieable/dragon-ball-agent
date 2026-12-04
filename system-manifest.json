@@ -896,7 +896,7 @@
     {
       "source": "skills/frontend-design/SKILL.md",
       "target": "skills/frontend-design/SKILL.md",
-      "sha256": "6f25dd908df56b456eb41f366698b62704a2e1af34c743c844c43d547e7ed559",
+      "sha256": "9bcbe635898a6c3b7a20bbd884c47be14be615c98f740aa446853f2996fc384d",
       "render_codex_home": false
     },
     {
@@ -974,7 +974,7 @@
     {
       "source": "skills/frontend-design/references/runtime-quality.md",
       "target": "skills/frontend-design/references/runtime-quality.md",
-      "sha256": "7fccededdc1deb263949626a2748eedca8898a7a7f8fc198c8a9fa9252529162",
+      "sha256": "1f367ae46fbefcf491452f0c82fa57615246922cc027c37e5cab34dfe16b7f55",
       "render_codex_home": false
     },
     {
