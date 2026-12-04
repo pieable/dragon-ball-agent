@@ -1,4 +1,4 @@
 interface:
   display_name: "Deep Research"
-  short_description: "主动搜索成熟工具与方案，借鉴跨领域方法、组合可用能力并验证依据"
-  default_prompt: "使用 $deep-research 广泛调查这个问题，发现成熟工具、方案与跨领域方法，比较整体采用、局部借鉴或组合的可行性，验证关键依据并形成可用的下一步。"
+  short_description: "按问题组合搜索取证、实现调查和专业方法研究"
+  default_prompt: "使用 $deep-research 调查这个问题，按需要选择或组合研究方法，核实关键证据，说明结论和仍有影响的未知。"
