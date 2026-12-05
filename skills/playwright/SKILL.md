@@ -1,57 +1,25 @@
 ---
 name: playwright
-description: 用终端中的 Playwright CLI 操作真实浏览器，检查页面、表单、数据和界面流程，并保存截图或追踪材料。适用于浏览器导航、交互、提取和 UI 调试。默认使用捆绑 wrapper 与快照循环，不把 CLI 工作改成 @playwright/test 测试文件。
+description: 用 Playwright 操作真实浏览器，检查页面、表单、数据和界面流程，按需保存截图或追踪材料。可用宿主提供的 Playwright 浏览器工具或终端 CLI。需要沿用已有登录态时选 playwright-chrome。
 ---
 
-# Playwright CLI
+# Playwright 浏览器操作
 
-用 `playwright-cli` 驱动真实浏览器。优先用捆绑脚本，它通过 `npx --package @playwright/cli playwright-cli` 运行。仓库已有全局安装约定时沿用。只有用户明确要求测试文件时才转用 `@playwright/test`。
+浏览器任务默认用 Playwright。需要已有登录态时用 `playwright-chrome`，先核对接入的是所需会话。普通任务可直接用宿主提供的 Playwright 浏览器工具；需要终端复现或项目已约定 CLI 时，沿用 CLI。只有用户要求测试文件时才转用 `@playwright/test`。
 
-## 准备
+## 使用 CLI 时
 
-先确认 `npx` 可用：
-
-```bash
-command -v npx >/dev/null 2>&1
-```
-
-若缺少 `npx`，暂停并请用户安装 Node.js/npm。把以下命令原样交给用户，以便安装并核验 CLI。
-
-```bash
-# Verify Node/npm are installed
-node --version
-npm --version
-
-# If missing, install Node.js/npm, then:
-npm install -g @playwright/cli@latest
-playwright-cli --help
-```
-
-每个会话设置一次 wrapper 路径。用户级 Skill 默认在 `$CODEX_HOME/skills`，`CODEX_HOME` 未设置时为 `~/.codex`。
-
-```bash
-export CODEX_HOME="${CODEX_HOME:-$HOME/.codex}"
-export PWCLI="$CODEX_HOME/skills/playwright/scripts/playwright_cli.sh"
-"$PWCLI" --help
-```
-
-全局安装是可选项。如用户选择全局安装，使用 `npm install -g @playwright/cli@latest` 后以 `playwright-cli --help` 核验。
+优先用项目已有的 `playwright-cli`。在有 Bash 和 npx 的环境里，也可用本 Skill 的 `scripts/playwright_cli.sh`；它通过 `npx --package @playwright/cli playwright-cli` 运行。PowerShell 可用 `Get-Command playwright-cli,npx -ErrorAction SilentlyContinue` 查看可用入口。若 CLI 不可用，普通浏览器操作可继续用宿主的 Playwright；任务确实依赖 CLI 时再处理安装。
 
 ## 操作循环
 
-打开页面后先取 `snapshot`，只用最新快照中的元素引用操作。导航、显著 DOM 变化或切换标签页后重新取快照。引用过期或命令提示找不到元素时也重新读取。
+打开页面后取快照，用最新快照中的元素引用操作。导航、页面明显变化、切换标签页或引用失效时重新取快照。CLI 操作示例：
 
-```bash
-"$PWCLI" open https://example.com
-"$PWCLI" snapshot
-"$PWCLI" click e3
-"$PWCLI" snapshot
+```sh
+playwright-cli open https://example.com
+playwright-cli snapshot
+# 按本次快照中的实际引用执行，例如 playwright-cli click e3
+playwright-cli snapshot
 ```
 
-表单、会话和调试流程见[工作流](references/workflows.md)。标签页操作见 [CLI 标签页命令](references/cli.md#tabs)。完整命令见[CLI 参考](references/cli.md)。
-
-## 操作约定
-
-引用 `e12` 这类元素 ID 前必须有新快照。没有新快照时使用占位引用并说明原因。不要用 `run-code` 绕过快照引用。优先用明确的 CLI 命令，确有需要时才用 `eval` 或 `run-code`。需要观察视觉结果时用 `--headed`。
-
-截图、PDF 或追踪等产物存放在仓库的 `output/playwright/` 下，避免新建顶层产物目录。需要隔离多个项目或流程时使用命名 session。
+表单、会话和调试流程见[工作流](references/workflows.md)。wrapper 用法和完整命令见 [CLI 参考](references/cli.md)。优先用明确的页面操作。确需 `eval` 或 `run-code` 时保留快照定位，不用它们绕过元素引用。用 CLI 观察实际显示时可加 `--headed`。截图、PDF 和追踪沿用项目或宿主约定的产物目录。需要隔离多个流程时使用独立会话。

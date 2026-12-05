@@ -110,7 +110,7 @@
     {
       "source": "skills/code-development/SKILL.md",
       "target": "skills/code-development/SKILL.md",
-      "sha256": "90a00e24765f3df15d2ab55fac6fbf4daadcef7677cda84ddcbb93c20df4d81a",
+      "sha256": "16e630c2a40603939824c9708ec6c3038fe903cc0dcb88b91beeee5f20e86ad1",
       "render_codex_home": false
     },
     {
@@ -740,13 +740,13 @@
     {
       "source": "skills/playwright/SKILL.md",
       "target": "skills/playwright/SKILL.md",
-      "sha256": "b58eda678064ec22ea42c0e5821559df04ec066e436702e8c5563f15d584de58",
+      "sha256": "1522787031bc39fe3a64b2bc4e5bbde7d837fc5d3d04cd1efa4904ae99fb0471",
       "render_codex_home": false
     },
     {
       "source": "skills/playwright/agents/openai.yaml",
       "target": "skills/playwright/agents/openai.yaml",
-      "sha256": "dfc22e6c764f025e5e520fe2e1781e119f6262f406feddafe84ff8aaf9a4ff21",
+      "sha256": "fac547970fc64faa2aa337547687a10d0e08339a95ed98add6acd241c3561a4d",
       "render_codex_home": false
     },
     {
@@ -1034,7 +1034,7 @@
     {
       "source": "skills/teach-and-explain/SKILL.md",
       "target": "skills/teach-and-explain/SKILL.md",
-      "sha256": "434a4005c22c3a2352e32b4d5a84e838ea691a8e0fab9edbe2f89aff76d493d7",
+      "sha256": "dd52cfe3b8c41e9c72a0431006162be0ee15ed6004f8759c50e1c916ab9b4ba6",
       "render_codex_home": false
     },
     {
@@ -1070,7 +1070,7 @@
     {
       "source": "skills/teach-and-explain/references/project-glossary.md",
       "target": "skills/teach-and-explain/references/project-glossary.md",
-      "sha256": "c589eeff17262064cc43c5a12ea8e68157fe4d396b7832ed39828ab41f820f4b",
+      "sha256": "438ae1e2662d9d8d0003e428854110d4e9f98f119d4e0101020823b31a82bcf0",
       "render_codex_home": false
     },
     {
