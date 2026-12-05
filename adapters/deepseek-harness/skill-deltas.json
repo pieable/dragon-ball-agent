@@ -1,57 +1,67 @@
 {
   "skills/playwright/SKILL.md": {
-    "base_sha256": "b58eda678064ec22ea42c0e5821559df04ec066e436702e8c5563f15d584de58",
-    "result_sha256": "68d15ba7670f77e1d3196c78ccb7958dc4f9d59b889d3f256bd8df2858abf8bc",
+    "base_sha256": "1522787031bc39fe3a64b2bc4e5bbde7d837fc5d3d04cd1efa4904ae99fb0471",
+    "result_sha256": "0dee7c3467bf6d60c5f18987ec065918bf674433b2ebdef1c64273d0a55a5f3b",
     "render_harness_home": true,
     "changes": [
       {
-        "start": 13,
-        "end": 15,
+        "start": 2,
+        "end": 3,
         "replacement": [
-          "```powershell\n",
-          "Get-Command npx -ErrorAction SilentlyContinue\n"
+          "description: 用终端中的 Playwright CLI 操作真实浏览器，检查页面、表单、数据和界面流程，按需保存截图或追踪材料。适用于浏览器导航、交互、提取和 UI 调试。默认使用 CLI 快照循环，不把普通浏览器操作改成 @playwright/test 测试文件。\n"
         ]
       },
       {
-        "start": 19,
-        "end": 20,
+        "start": 5,
+        "end": 6,
         "replacement": [
-          "```powershell\n"
+          "# Playwright CLI\n"
         ]
       },
       {
-        "start": 29,
-        "end": 30,
+        "start": 7,
+        "end": 8,
         "replacement": [
-          "## DSH execution environment\n"
+          "在 DSH 中通过 PowerShell 和 Playwright CLI 操作真实浏览器。DSH 不提供宿主 Playwright 浏览器工具；沿用登录态时先核对 CLI 实际连接的浏览器会话。只有用户明确要求测试文件时才转用 `@playwright/test`。\n"
         ]
       },
       {
-        "start": 31,
-        "end": 35,
+        "start": 11,
+        "end": 12,
         "replacement": [
-          "The installed Skill is at `{{HARNESS_HOME}}/skills/playwright`. This harness uses PowerShell through `pwsh`; invoke the npm package directly because the bundled wrapper is a bash script. The DSH tool list does not provide a `playwright-chrome` connector. Before using a browser that needs an existing login session, check whether the available CLI can connect to that session.\n",
+          "DSH 通过 `pwsh` 使用 CLI。Skill 安装在 `{{HARNESS_HOME}}/skills/playwright`。运行命令前检查 `npx`，并直接调用 npm 包：\n",
           "\n",
           "```powershell\n",
-          "npx --package @playwright/cli playwright-cli --help\n"
+          "Get-Command npx -ErrorAction SilentlyContinue\n",
+          "npx --package @playwright/cli playwright-cli --help\n",
+          "```\n",
+          "\n",
+          "若 CLI 不可用，先确认 Node.js/npm 状态；缺少依赖时按当前授权处理安装。不要把环境准备交给用户执行。\n"
         ]
       },
       {
-        "start": 36,
-        "end": 36,
+        "start": 15,
+        "end": 16,
         "replacement": [
-          "\n"
+          "打开页面后取快照，只用最新快照中的元素引用操作。导航、页面明显变化、切换标签页或引用失效时重新取快照。CLI 操作示例：\n"
         ]
       },
       {
-        "start": 43,
-        "end": 48,
+        "start": 17,
+        "end": 22,
         "replacement": [
           "```powershell\n",
           "npx --package @playwright/cli playwright-cli open https://example.com\n",
           "npx --package @playwright/cli playwright-cli snapshot\n",
           "npx --package @playwright/cli playwright-cli click e3\n",
           "npx --package @playwright/cli playwright-cli snapshot\n"
+        ]
+      },
+      {
+        "start": 24,
+        "end": 25,
+        "replacement": [
+          "表单、会话和调试流程见[工作流](references/workflows.md)。完整 CLI 命令见[参考](references/cli.md)。优先用明确的页面操作。确需 `eval` 或 `run-code` 时保留快照定位，不用它们绕过元素引用。需要观察视觉结果时用 `--headed`。截图、PDF 和追踪沿用项目或宿主约定的产物目录。需要隔离多个流程时使用命名会话。\n"
         ]
       }
     ]

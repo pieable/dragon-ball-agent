@@ -5,7 +5,7 @@
     {
       "source": "core/work-principles.md",
       "target": "AGENTS.md",
-      "sha256": "3e105cf9d15f52350eafac141a703a10822660ce151cbb7fdf79bbd323509cf3",
+      "sha256": "e68d63ae5bade1d3113fc19b2fb92362d7e0ec82f812acf3396c4f5d8ef928aa",
       "render_codex_home": false,
       "render_policy": true,
       "policy_fragment": "adapters/codex/local-file-inspection.md",
@@ -14,67 +14,67 @@
     {
       "source": "adapters/codex/agents/astra-specialist.toml",
       "target": "agents/astra-specialist.toml",
-      "sha256": "715ca5e6f94adb68a7d44aac6293b965b61ef4bcad0625a4d41536b4d27026e3",
+      "sha256": "6fe61373faaf5908cf2e06f0ca72409801a18b58a3aa9308e409c01d0ad106e8",
       "render_codex_home": true
     },
     {
       "source": "adapters/codex/agents/code-executor.toml",
       "target": "agents/code-executor.toml",
-      "sha256": "981d825cbf5c8a8f515f992ebc5ad38b209df9690cdf0c4cf4ee0acc9c1a0980",
+      "sha256": "4e7abc9a15262c54cfe38ddfb7d8e8d5a4d664c1a990f3ae09530324f9f686b8",
       "render_codex_home": true
     },
     {
       "source": "adapters/codex/agents/content-designer.toml",
       "target": "agents/content-designer.toml",
-      "sha256": "af44e5a76374510c1a089b34cc33c1d98725198a293a046035656fff79450055",
+      "sha256": "15e7c825fb75162bd79ec0b5f863fc52f7fb16cc8db9ce8f2196dad97a26c30f",
       "render_codex_home": true
     },
     {
       "source": "adapters/codex/agents/default.toml",
       "target": "agents/default.toml",
-      "sha256": "a6fdbd9052d0f4dfd546e5ecb8790deab9a97d74571686276f26db68d8557358",
+      "sha256": "954437c38158c7af8a5bf54a77e57c72a8c30d42406eaaa9290cf0ee85b1831b",
       "render_codex_home": true
     },
     {
       "source": "adapters/codex/agents/explorer.toml",
       "target": "agents/explorer.toml",
-      "sha256": "adb09d800500e3ed783844db1e5b2edc9c55e99183c936c9a8b6b4d5ab9bf658",
+      "sha256": "4a65e6d4861e81ce85027e5613fa2fa8bbecc611d3eda9a7cb244329aef696b9",
       "render_codex_home": true
     },
     {
       "source": "adapters/codex/agents/operator.toml",
       "target": "agents/operator.toml",
-      "sha256": "b3b849ce0878973ecfe7217a28ec0757a52a6c09baa1b67e5e6df57893eeb783",
+      "sha256": "810a1adaafc9739908a7574a8bc05252027dbbac6926ed5be1c10584c28538c7",
       "render_codex_home": true
     },
     {
       "source": "adapters/codex/agents/research-lead.toml",
       "target": "agents/research-lead.toml",
-      "sha256": "a2a829fbecec429e10c0517d1dd9ea8a850b62b882bdf6d3e56e29143817f7ee",
+      "sha256": "17c6045f8b2a86a258bc4265670488090599e7fe90f497975a3f0e8229d34431",
       "render_codex_home": true
     },
     {
       "source": "adapters/codex/agents/reviewer.toml",
       "target": "agents/reviewer.toml",
-      "sha256": "14a331c7f665d7e1023670086112c74755558d855babe25e1001f03537d8a34e",
+      "sha256": "318c4404bd70246fc21596c546a661712cea99e4a2a2df283ea614041de13eba",
       "render_codex_home": true
     },
     {
       "source": "adapters/codex/agents/visual-usability-tester.toml",
       "target": "agents/visual-usability-tester.toml",
-      "sha256": "f7ff808119660014fcde355c42c586360aea841a666b82a296b9498d125ce6b4",
+      "sha256": "01b78adb063ba30147212dfb651baf876ff70f4529cecc6888586f0f3de0dcc0",
       "render_codex_home": true
     },
     {
       "source": "adapters/codex/agents/web-researcher.toml",
       "target": "agents/web-researcher.toml",
-      "sha256": "80a412539e6b7a07c4df669f21fc239d917b6a6b0c571f7fad6819a6931dd682",
+      "sha256": "c6cb8226be8763655f65fa46c22026fdabc6a47f81c7548365ae72997d984504",
       "render_codex_home": true
     },
     {
       "source": "adapters/codex/agents/worker.toml",
       "target": "agents/worker.toml",
-      "sha256": "aa789b2d43bb0b770385f4a200515e901c2f6755a92ea2b6d20f31b8fbf24206",
+      "sha256": "85b73d533c5be28c10a41c3804f0d4ec04eae5def110789cb57fc48233ce26ef",
       "render_codex_home": true
     },
     {
@@ -110,7 +110,7 @@
     {
       "source": "skills/code-development/SKILL.md",
       "target": "skills/code-development/SKILL.md",
-      "sha256": "16e630c2a40603939824c9708ec6c3038fe903cc0dcb88b91beeee5f20e86ad1",
+      "sha256": "6ac386073c705fd3ca4e882d8b555f57d3cd5a1edcba11472fb35c31220acca6",
       "render_codex_home": false
     },
     {
@@ -224,7 +224,7 @@
     {
       "source": "skills/code-review/SKILL.md",
       "target": "skills/code-review/SKILL.md",
-      "sha256": "b30e253850983c51ae8810fcf8b1c053d25711e3c49ca35ebc5bdd49ee698598",
+      "sha256": "c449dc45ae4699e4ea12c0e7bc4aa81d0b3893aa10ec08ab7470fd76ad28ee1c",
       "render_codex_home": false
     },
     {
@@ -362,7 +362,7 @@
     {
       "source": "skills/company-research-brief/SKILL.md",
       "target": "skills/company-research-brief/SKILL.md",
-      "sha256": "1da24b8e59302548ec5b4b40f65267c382874af614cada017465ee30e6af6d47",
+      "sha256": "df97e4998ff764852f8382a0e2c3ab86d0ac2111660d207afbd870b95f3d027f",
       "render_codex_home": false
     },
     {
@@ -416,7 +416,7 @@
     {
       "source": "skills/image-art-direction/references/briefs-and-evidence.md",
       "target": "skills/image-art-direction/references/briefs-and-evidence.md",
-      "sha256": "1319b6cc8db33c7cdec4ff485428de77f1c856928ce609fc34928efbae31f7b8",
+      "sha256": "583f9940e10554105abe4352521021d3aaa45fdb4ea08761cd1f1e3e9d7184f9",
       "render_codex_home": false
     },
     {
@@ -638,7 +638,7 @@
     {
       "source": "skills/workflow-route-mapper/SKILL.md",
       "target": "skills/workflow-route-mapper/SKILL.md",
-      "sha256": "7b2737c8546b0efafa98b11c899877a698c931da6b3f12df304a61b9537ea926",
+      "sha256": "dd1157baef3275f7ee13f3cb5baf51a6addc0b357bd5000f3b141b409d603390",
       "render_codex_home": false
     },
     {
@@ -686,7 +686,7 @@
     {
       "source": "skills/workflow-state-distiller/SKILL.md",
       "target": "skills/workflow-state-distiller/SKILL.md",
-      "sha256": "f78bf11d14ea7555b3767b8f37f86da6f6d048bc11d9d7295d976c4dcfd3db2b",
+      "sha256": "98a12cd56a1b368a4c0a85d513c647a530716d6e6436b7b24e7b81a980a6c7cd",
       "render_codex_home": false
     },
     {
@@ -782,19 +782,19 @@
     {
       "source": "skills/deep-research/SKILL.md",
       "target": "skills/deep-research/SKILL.md",
-      "sha256": "16e3269a373a3b07127142eb884849843d9544f0d8006706d5a408dc4170393f",
+      "sha256": "4f6ca7792b488f0f40a268594d994af7381d486f7739f02187e622213c1f2b4f",
       "render_codex_home": false
     },
     {
       "source": "skills/deep-research/agents/openai.yaml",
       "target": "skills/deep-research/agents/openai.yaml",
-      "sha256": "1227ef080a3b0240bdf3ba03314e74b60dea1b20d6924ee990aaa8acb5b6264e",
+      "sha256": "8c67e6ad4b6955517828a9407c2cee8cfaeb60bd854f54802af2385f8ddd951e",
       "render_codex_home": false
     },
     {
       "source": "skills/deep-research/references/code-research.md",
       "target": "skills/deep-research/references/code-research.md",
-      "sha256": "5396cf6e2a4861acd7e365bb58cc00d3eedf63df99af95fad6407c9f9d744e4e",
+      "sha256": "b71301cd8ecb4e154b3f411f3038137f1dac04676f03f4237185aaf3dcb29926",
       "render_codex_home": false
     },
     {
@@ -812,7 +812,7 @@
     {
       "source": "skills/deep-research/references/problem-and-method-study.md",
       "target": "skills/deep-research/references/problem-and-method-study.md",
-      "sha256": "640a390a3205c5b32eda2b8f6d64cba0eac057ba1847dcdcfedc47b515171a70",
+      "sha256": "2225ee27d1be55623fb1e7504c3f3c0a69415c4e34f55dccb24474f27ca7f92a",
       "render_codex_home": false
     },
     {
@@ -1100,7 +1100,7 @@
     {
       "source": "skills/write-instructions-zh/SKILL.md",
       "target": "skills/write-instructions-zh/SKILL.md",
-      "sha256": "02b96013f64ad1475ad75084f99942c89a3392eff45dbee17734ea80a935d974",
+      "sha256": "5c4d40a05e522b1679a72ca88ce20b46bd48e3e8fe471a5fb9ef31e30864be76",
       "render_codex_home": false
     },
     {
