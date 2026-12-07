@@ -5,7 +5,7 @@
     {
       "source": "core/work-principles.md",
       "target": "AGENTS.md",
-      "sha256": "e68d63ae5bade1d3113fc19b2fb92362d7e0ec82f812acf3396c4f5d8ef928aa",
+      "sha256": "8f65527086bd247e71084a25eb7586bde5dfbec03a32ed8bdae5796c674b12a9",
       "render_codex_home": false,
       "render_policy": true,
       "policy_fragment": "adapters/codex/local-file-inspection.md",
@@ -27,12 +27,6 @@
       "source": "adapters/codex/agents/content-designer.toml",
       "target": "agents/content-designer.toml",
       "sha256": "15e7c825fb75162bd79ec0b5f863fc52f7fb16cc8db9ce8f2196dad97a26c30f",
-      "render_codex_home": true
-    },
-    {
-      "source": "adapters/codex/agents/default.toml",
-      "target": "agents/default.toml",
-      "sha256": "954437c38158c7af8a5bf54a77e57c72a8c30d42406eaaa9290cf0ee85b1831b",
       "render_codex_home": true
     },
     {
