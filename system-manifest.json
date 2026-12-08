@@ -104,7 +104,7 @@
     {
       "source": "skills/code-development/SKILL.md",
       "target": "skills/code-development/SKILL.md",
-      "sha256": "6ac386073c705fd3ca4e882d8b555f57d3cd5a1edcba11472fb35c31220acca6",
+      "sha256": "57e9008c343ba900b9d3003eaa9b80bc5eb8984ceab93abf4e05e492659cb150",
       "render_codex_home": false
     },
     {
@@ -218,7 +218,7 @@
     {
       "source": "skills/code-review/SKILL.md",
       "target": "skills/code-review/SKILL.md",
-      "sha256": "c449dc45ae4699e4ea12c0e7bc4aa81d0b3893aa10ec08ab7470fd76ad28ee1c",
+      "sha256": "780e83fea210e5369a3b2714abfaaa7e9d9bd251fc3722f214d49709e083fa04",
       "render_codex_home": false
     },
     {
@@ -356,7 +356,7 @@
     {
       "source": "skills/company-research-brief/SKILL.md",
       "target": "skills/company-research-brief/SKILL.md",
-      "sha256": "df97e4998ff764852f8382a0e2c3ab86d0ac2111660d207afbd870b95f3d027f",
+      "sha256": "f3b0f13ad84df1488a33a8b8e12542bafda602f3c4f0e8ac3f523fb5985f6b05",
       "render_codex_home": false
     },
     {
@@ -404,7 +404,7 @@
     {
       "source": "skills/image-art-direction/SKILL.md",
       "target": "skills/image-art-direction/SKILL.md",
-      "sha256": "0483d21a9d1e8299efc589555eb1316f8837f19e6872fafd980fc1714f4ef869",
+      "sha256": "5afe84f23691c1d100405981ac9b3b181b00a2fbd67da4c9b51aaaaaa2d71797",
       "render_codex_home": false
     },
     {
@@ -428,7 +428,7 @@
     {
       "source": "skills/livestream-video-editing/SKILL.md",
       "target": "skills/livestream-video-editing/SKILL.md",
-      "sha256": "9ed75af4ef0755cbfb717c9650acf1bc299337d0fc75aeec0c0168ec067e868b",
+      "sha256": "c321465bfaa6aacaa251eaab3d0ff705114daa2d35985dc9e45ad56e2036f9c4",
       "render_codex_home": false
     },
     {
@@ -446,7 +446,7 @@
     {
       "source": "skills/product-development/SKILL.md",
       "target": "skills/product-development/SKILL.md",
-      "sha256": "997a003c588d19a933568dc5065960c730bd50bd3a0076a6f96f2f5aa5ca2c80",
+      "sha256": "ea7b4ac703e2c03828bdf4e3b08529a5da9af55f19e06d9e9e4d9a8106860820",
       "render_codex_home": false
     },
     {
@@ -584,7 +584,7 @@
     {
       "source": "skills/project-file-maintenance/SKILL.md",
       "target": "skills/project-file-maintenance/SKILL.md",
-      "sha256": "f06894c842fe921375b8e35ad9dc252bf452d684ca38617c8103947937e9bbe8",
+      "sha256": "e15a9670486061174a3ce76eb0860b8521e48bbb5ccd1d91883ebe752026e9e2",
       "render_codex_home": false
     },
     {
@@ -596,7 +596,7 @@
     {
       "source": "skills/system-reengineering/SKILL.md",
       "target": "skills/system-reengineering/SKILL.md",
-      "sha256": "01814b24483593c0d23cf3eabfad714d9ef76f7980df37f3e6657fb679aa4f38",
+      "sha256": "432823af45880c3853a339d9fc9045dfaea66724f3c2dd03517b1e5c2c349555",
       "render_codex_home": false
     },
     {
@@ -632,7 +632,7 @@
     {
       "source": "skills/workflow-route-mapper/SKILL.md",
       "target": "skills/workflow-route-mapper/SKILL.md",
-      "sha256": "dd1157baef3275f7ee13f3cb5baf51a6addc0b357bd5000f3b141b409d603390",
+      "sha256": "5dcfa11b3251722e106fe73f71cb9d13b7bffe83290a5a87eebbe478efde1fc2",
       "render_codex_home": false
     },
     {
@@ -680,7 +680,7 @@
     {
       "source": "skills/workflow-state-distiller/SKILL.md",
       "target": "skills/workflow-state-distiller/SKILL.md",
-      "sha256": "57709976dca28df778af849f7ac102da6862c4c12ce139d0d8e70e5435582bd1",
+      "sha256": "e2438b53b41855ca40f4219bbf14ffde5a0a2ce4682f7e7734c6f96e3e0bfd0c",
       "render_codex_home": false
     },
     {
@@ -710,7 +710,7 @@
     {
       "source": "skills/xy-axis-thinking/SKILL.md",
       "target": "skills/xy-axis-thinking/SKILL.md",
-      "sha256": "e4a3df06ae7e0b4b583213bf6c5b9b8a1f03354aae178db2ff7c07920e2bf488",
+      "sha256": "d970460809fc0c91eb64fae3602c2b699641166c04416597c070767978a23dc8",
       "render_codex_home": false
     },
     {
@@ -734,7 +734,7 @@
     {
       "source": "skills/playwright/SKILL.md",
       "target": "skills/playwright/SKILL.md",
-      "sha256": "1522787031bc39fe3a64b2bc4e5bbde7d837fc5d3d04cd1efa4904ae99fb0471",
+      "sha256": "ba5b46e86bd3c1057c12a4e1b1560fe4305195aa1a83113ddcddedb8d8950709",
       "render_codex_home": false
     },
     {
@@ -776,7 +776,7 @@
     {
       "source": "skills/deep-research/SKILL.md",
       "target": "skills/deep-research/SKILL.md",
-      "sha256": "3c3a23d0e5e9e456f6599b38df25a0660c27e4394310e63dff1c17e0071af3b5",
+      "sha256": "c3e1a5954a4ab5ddc6cfb0bdb1f13d482d7248b619c0c769e5141b8029cc9532",
       "render_codex_home": false
     },
     {
@@ -848,7 +848,7 @@
     {
       "source": "skills/book-translation-zh/SKILL.md",
       "target": "skills/book-translation-zh/SKILL.md",
-      "sha256": "8d0f7d6c110e66048bad304db1ae2cc9190bd1d1cd7344baa9e3b298ac7081ed",
+      "sha256": "53327ce83b3e23cebde130837543fa94e50151134be46930d9ebc0d49d339bd3",
       "render_codex_home": false
     },
     {
@@ -890,7 +890,7 @@
     {
       "source": "skills/frontend-design/SKILL.md",
       "target": "skills/frontend-design/SKILL.md",
-      "sha256": "b7ed05a24865f87a780b989233f9efbdff360e47c16fbbd641bdea1499132fb8",
+      "sha256": "ae3255fdd17663bd2fcb98f69dfea2e635aa0786e48a641016feb586d9a16da9",
       "render_codex_home": false
     },
     {
@@ -1010,7 +1010,7 @@
     {
       "source": "skills/markitdown-files/SKILL.md",
       "target": "skills/markitdown-files/SKILL.md",
-      "sha256": "b054ecc5693458a575afad89e64ddc9a2483240d6ae2036ceca0d9395a2b143c",
+      "sha256": "7b417e46fe5319aa6fc6d47a22128505fd1c899d50b0603bc7a42ce46d11aabf",
       "render_codex_home": false
     },
     {
@@ -1028,7 +1028,7 @@
     {
       "source": "skills/teach-and-explain/SKILL.md",
       "target": "skills/teach-and-explain/SKILL.md",
-      "sha256": "dd52cfe3b8c41e9c72a0431006162be0ee15ed6004f8759c50e1c916ab9b4ba6",
+      "sha256": "28c6dceeced90d438a63d71976757c8a5e7f2aedc7d4dc49399bf5406b8c73b0",
       "render_codex_home": false
     },
     {
@@ -1094,7 +1094,7 @@
     {
       "source": "skills/write-instructions-zh/SKILL.md",
       "target": "skills/write-instructions-zh/SKILL.md",
-      "sha256": "5c4d40a05e522b1679a72ca88ce20b46bd48e3e8fe471a5fb9ef31e30864be76",
+      "sha256": "ffd6f6d5a2116a93089294f53d0b21adca8f33cdc3d5b955fc318416d291e791",
       "render_codex_home": false
     },
     {
@@ -1136,7 +1136,7 @@
     {
       "source": "skills/writing-zh/SKILL.md",
       "target": "skills/writing-zh/SKILL.md",
-      "sha256": "1127d47083c242db7cbec3d34a9f9c5a52e3c37ec5a52e8338dedcb96fd75cfa",
+      "sha256": "6baa119c7d35d73e7f4a688eac67b27a2a88ba3c9a3008073bb799d3b825cf03",
       "render_codex_home": false
     },
     {
