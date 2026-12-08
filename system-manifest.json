@@ -680,7 +680,7 @@
     {
       "source": "skills/workflow-state-distiller/SKILL.md",
       "target": "skills/workflow-state-distiller/SKILL.md",
-      "sha256": "98a12cd56a1b368a4c0a85d513c647a530716d6e6436b7b24e7b81a980a6c7cd",
+      "sha256": "57709976dca28df778af849f7ac102da6862c4c12ce139d0d8e70e5435582bd1",
       "render_codex_home": false
     },
     {
@@ -776,7 +776,7 @@
     {
       "source": "skills/deep-research/SKILL.md",
       "target": "skills/deep-research/SKILL.md",
-      "sha256": "4f6ca7792b488f0f40a268594d994af7381d486f7739f02187e622213c1f2b4f",
+      "sha256": "264efca006843c71f2c8cdab527087dd5ac38ea570fbddb5f535a8a984445ffa",
       "render_codex_home": false
     },
     {
