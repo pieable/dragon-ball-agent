@@ -27,7 +27,7 @@ description: 给美术人员使用。根据创作简报用内置 image_gen 设�
 
 例如：“请为天文官网设计三款好看的手机页面。访客从微信打开，想看看我们的观星照片，也要能一眼找到‘进入小程序’的入口。官网只做一页静态展示，不要添加需要定期更新的栏目。请提出三种一眼就能分辨的版式，让访客在每款中看到照片、读到文字的顺序各有不同。”
 
-按需查阅[整页稿交接](references/image-to-web.md)、[创作简报](references/briefs-and-evidence.md)和[局部修图](references/methods-and-tools.md)。
+按需查阅[角色设定图与技术参考图](references/character-sheets.md)、[整页稿交接](references/image-to-web.md)、[创作简报](references/briefs-and-evidence.md)和[局部修图](references/methods-and-tools.md)。
 
 ## 方法提词表
 
