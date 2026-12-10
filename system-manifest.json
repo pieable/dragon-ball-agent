@@ -680,7 +680,7 @@
     {
       "source": "skills/workflow-state-distiller/SKILL.md",
       "target": "skills/workflow-state-distiller/SKILL.md",
-      "sha256": "e2438b53b41855ca40f4219bbf14ffde5a0a2ce4682f7e7734c6f96e3e0bfd0c",
+      "sha256": "76249d156169fda232d234cff666f60f9ce0f7246c018ab074253f775c98e406",
       "render_codex_home": false
     },
     {
@@ -776,7 +776,7 @@
     {
       "source": "skills/deep-research/SKILL.md",
       "target": "skills/deep-research/SKILL.md",
-      "sha256": "c3e1a5954a4ab5ddc6cfb0bdb1f13d482d7248b619c0c769e5141b8029cc9532",
+      "sha256": "0d5cffd3cb02db7e2524eaa6004db95f1c915d9791077cd574581cda41b25531",
       "render_codex_home": false
     },
     {
@@ -1094,7 +1094,7 @@
     {
       "source": "skills/write-instructions-zh/SKILL.md",
       "target": "skills/write-instructions-zh/SKILL.md",
-      "sha256": "ffd6f6d5a2116a93089294f53d0b21adca8f33cdc3d5b955fc318416d291e791",
+      "sha256": "dc41e9477bed291c354deafc597aaa22fd137be444e7ba72d1ea0de4aa093c11",
       "render_codex_home": false
     },
     {
