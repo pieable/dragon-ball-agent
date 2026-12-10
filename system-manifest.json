@@ -404,7 +404,7 @@
     {
       "source": "skills/image-art-direction/SKILL.md",
       "target": "skills/image-art-direction/SKILL.md",
-      "sha256": "5afe84f23691c1d100405981ac9b3b181b00a2fbd67da4c9b51aaaaaa2d71797",
+      "sha256": "b7fb0027c4670c65aa6b82c65a6ebd633532c28474ec922335194a916c3434f2",
       "render_codex_home": false
     },
     {
@@ -1094,7 +1094,7 @@
     {
       "source": "skills/write-instructions-zh/SKILL.md",
       "target": "skills/write-instructions-zh/SKILL.md",
-      "sha256": "b0728282731366321c4b082a52cfa1a336194be302ede20f66a6fb92f43c62a1",
+      "sha256": "49d379fa81211921f275ab3e9dbc579c0c7adf5de3af081f16e16be1b742dfb0",
       "render_codex_home": false
     },
     {
