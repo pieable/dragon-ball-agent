@@ -14,7 +14,7 @@
     {
       "source": "adapters/codex/agents/astra-specialist.toml",
       "target": "agents/astra-specialist.toml",
-      "sha256": "aca6effe2bf7627c53aea1fcfdaa4e709c43098cb06d8a640d8c95f26016bdb6",
+      "sha256": "45d8462ab0344d1b53572570caf827227e23ce14219a83be74ac585102199c53",
       "render_codex_home": true
     },
     {

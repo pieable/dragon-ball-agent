@@ -4,7 +4,7 @@
 
 | 角色 | 职责 | 模型 / 推理强度 |
 | --- | --- | --- |
-| [`astra-specialist`](astra-specialist.toml) | 当前理解已难以解释用户目标与实际结果、或不足以决定下一步时，及时用 GPT-6 Astra 重整现状；也处理明确困难判断。委派交清未决问题、有效决定、实际结果和原始材料入口，保留用户原话、反证、已否决路线与未知。 | `gpt-6.2-astra` / medium |
+| [`astra-specialist`](astra-specialist.toml) | 当前理解已难以解释用户目标与实际结果、或不足以决定下一步时，及时用 GPT-6 Astra 重整现状；也处理明确困难判断。委派交清未决问题、有效决定、实际结果和原始材料入口，保留用户原话、反证、已否决路线与未知。 | `gpt-6.3-astra` / medium |
 | [`code-executor`](code-executor.toml) | 在架构与公共行为已明确的代码阶段，负责实现、整合和自测。遇到会改变公共约定的取舍，先交主负责人判断。独立复验由未参与实现的人承担。 | `gpt-6-luna` / high |
 | [`content-designer`](content-designer.toml) | 内容与呈现负责人：连续完成知识组织、写作、视觉编排、素材、页面和交互，统一核对内容含义与实际显示，按任务需要使用教学、写作、前端和实现能力。 | `gpt-6.2-sol` / medium |
 | [`explorer`](explorer.toml) | 只读调查一个明确问题。追到原件，交回支持和反驳结论的证据及缺口。需要实际运行候选来复现行为时用 verifier。 | `gpt-6-luna` / medium |
