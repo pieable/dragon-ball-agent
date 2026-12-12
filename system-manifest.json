@@ -5,7 +5,7 @@
     {
       "source": "core/work-principles.md",
       "target": "AGENTS.md",
-      "sha256": "e94d38246895462cd107098157eabf557c5138f7622668c43f1c38670224b280",
+      "sha256": "6d7554ab9e74250d96695c57610fde124693e96ccab125f2a41a6f2da8316731",
       "render_codex_home": false,
       "render_policy": true,
       "policy_fragment": "adapters/codex/local-file-inspection.md",
@@ -14,13 +14,13 @@
     {
       "source": "adapters/codex/agents/astra-specialist.toml",
       "target": "agents/astra-specialist.toml",
-      "sha256": "6fe61373faaf5908cf2e06f0ca72409801a18b58a3aa9308e409c01d0ad106e8",
+      "sha256": "aca6effe2bf7627c53aea1fcfdaa4e709c43098cb06d8a640d8c95f26016bdb6",
       "render_codex_home": true
     },
     {
       "source": "adapters/codex/agents/code-executor.toml",
       "target": "agents/code-executor.toml",
-      "sha256": "4e7abc9a15262c54cfe38ddfb7d8e8d5a4d664c1a990f3ae09530324f9f686b8",
+      "sha256": "1927b2c05840f8f861457476892d6b2efbc4f979083948d4d0ed6bf5e7a89f20",
       "render_codex_home": true
     },
     {
@@ -32,7 +32,7 @@
     {
       "source": "adapters/codex/agents/explorer.toml",
       "target": "agents/explorer.toml",
-      "sha256": "4a65e6d4861e81ce85027e5613fa2fa8bbecc611d3eda9a7cb244329aef696b9",
+      "sha256": "28c348820389564b74531d87c47c1022a4eac2f22dc92b586857a4642a98e09d",
       "render_codex_home": true
     },
     {
@@ -50,7 +50,13 @@
     {
       "source": "adapters/codex/agents/reviewer.toml",
       "target": "agents/reviewer.toml",
-      "sha256": "318c4404bd70246fc21596c546a661712cea99e4a2a2df283ea614041de13eba",
+      "sha256": "05a1515bc2e3af974a3de8336ab6411e7d54fb16910098092a470fc070c2b3a7",
+      "render_codex_home": true
+    },
+    {
+      "source": "adapters/codex/agents/verifier.toml",
+      "target": "agents/verifier.toml",
+      "sha256": "36591081ad32c93f7e120495ed876437b29b7caf222ea4f3981a7552bfd41aca",
       "render_codex_home": true
     },
     {
@@ -68,7 +74,7 @@
     {
       "source": "adapters/codex/agents/worker.toml",
       "target": "agents/worker.toml",
-      "sha256": "85b73d533c5be28c10a41c3804f0d4ec04eae5def110789cb57fc48233ce26ef",
+      "sha256": "a86d3272125b4f61173d58e8a59a630aa447e3777e510d183a78f5ba39914668",
       "render_codex_home": true
     },
     {
@@ -104,7 +110,7 @@
     {
       "source": "skills/code-development/SKILL.md",
       "target": "skills/code-development/SKILL.md",
-      "sha256": "57e9008c343ba900b9d3003eaa9b80bc5eb8984ceab93abf4e05e492659cb150",
+      "sha256": "e8895d4c8b395b77245fd3ec860c88cb8dd920bd8c6594f485d00c0604d7b254",
       "render_codex_home": false
     },
     {
@@ -206,7 +212,7 @@
     {
       "source": "skills/code-development/references/testing-methods.md",
       "target": "skills/code-development/references/testing-methods.md",
-      "sha256": "b0f75283875acae8d7f8f0b6213586e71a9c4305bee3887e0f59ffa902e9e5a2",
+      "sha256": "981e8ed493b943557255fb0075fc3ae5907e256021aec58a23672a8647b19644",
       "render_codex_home": false
     },
     {
@@ -218,7 +224,7 @@
     {
       "source": "skills/code-review/SKILL.md",
       "target": "skills/code-review/SKILL.md",
-      "sha256": "780e83fea210e5369a3b2714abfaaa7e9d9bd251fc3722f214d49709e083fa04",
+      "sha256": "2ff9fbda8856d275b2ac4ff7d3fcb5728445c3dc3f5c20d57b721a7fe03c54cd",
       "render_codex_home": false
     },
     {
@@ -404,13 +410,19 @@
     {
       "source": "skills/image-art-direction/SKILL.md",
       "target": "skills/image-art-direction/SKILL.md",
-      "sha256": "6b6867243cfd89952f39c0eeafa23bcd7b082c253263aea1c29f5cd8f8d69316",
+      "sha256": "1ffed0166b19e1af49b6b95d9007f1814bebe47b53a9bac894e04f4022bd5ed3",
       "render_codex_home": false
     },
     {
       "source": "skills/image-art-direction/references/briefs-and-evidence.md",
       "target": "skills/image-art-direction/references/briefs-and-evidence.md",
       "sha256": "583f9940e10554105abe4352521021d3aaa45fdb4ea08761cd1f1e3e9d7184f9",
+      "render_codex_home": false
+    },
+    {
+      "source": "skills/image-art-direction/references/character-sheets.md",
+      "target": "skills/image-art-direction/references/character-sheets.md",
+      "sha256": "cbb19e9faba254b1a79aa819832a42837b4fd42fe8c96fb9d99a2b5414abb08d",
       "render_codex_home": false
     },
     {

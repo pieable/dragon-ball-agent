@@ -28,7 +28,7 @@
 | `skills/` | 19 项专业方法及其引用资源 |
 | `adapters/` | 原生格式、路径、能力差异与精确基线补丁 |
 | `integrations/` | 工具来源目录和接入边界 |
-| `system-manifest.json` | 经审查的 194 项部署源及 SHA256 |
+| `system-manifest.json` | 经审查的 195 项部署源及 SHA256 |
 | `tools/` | 候选生成、预览、安装事务与恢复 |
 
 ## 私有层与维护

@@ -1,7 +1,7 @@
 {
   "skills/playwright/SKILL.md": {
-    "base_sha256": "1522787031bc39fe3a64b2bc4e5bbde7d837fc5d3d04cd1efa4904ae99fb0471",
-    "result_sha256": "0dee7c3467bf6d60c5f18987ec065918bf674433b2ebdef1c64273d0a55a5f3b",
+    "base_sha256": "ba5b46e86bd3c1057c12a4e1b1560fe4305195aa1a83113ddcddedb8d8950709",
+    "result_sha256": "96a0b80cc8d1ab6d432e02d56b2ca1fd541e8a3cb762904134eac1f0b7691d58",
     "render_harness_home": true,
     "changes": [
       {
