@@ -110,13 +110,13 @@
     {
       "source": "skills/code-development/SKILL.md",
       "target": "skills/code-development/SKILL.md",
-      "sha256": "e8895d4c8b395b77245fd3ec860c88cb8dd920bd8c6594f485d00c0604d7b254",
+      "sha256": "dfff0334800d1dcec822e18fea3981ade943cfbf5f4f8e5dae8935d19bade64c",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/agents/openai.yaml",
       "target": "skills/code-development/agents/openai.yaml",
-      "sha256": "2d78413f439ab07b2aaa3b35eb56d5d9a5fb92920bb9af87c0ee37e0f94eb6bc",
+      "sha256": "df06a388c41aa9ba262d100de743293a76a26d67b53ad64a0e5b9e82ca29baa5",
       "render_codex_home": false
     },
     {
@@ -128,7 +128,7 @@
     {
       "source": "skills/code-development/references/acceptance-design.md",
       "target": "skills/code-development/references/acceptance-design.md",
-      "sha256": "29648823b30597c09e62d999a1377c3b32db4138462880af608175bb8dde7b00",
+      "sha256": "c1bdc14720c2cb13fef3fd2f305ae676bc40cd40e1dc3e7040e2825139c95998",
       "render_codex_home": false
     },
     {
@@ -140,7 +140,7 @@
     {
       "source": "skills/code-development/references/change-lifecycle.md",
       "target": "skills/code-development/references/change-lifecycle.md",
-      "sha256": "45e8b39a9690a3ce4ecb69aed7f972be2828e53f72bd2f4348829fdb088f8834",
+      "sha256": "4b6a6075830f5c52870046caf854ee243b42baf4c9841ad91b98759e237f2dd2",
       "render_codex_home": false
     },
     {
@@ -164,7 +164,7 @@
     {
       "source": "skills/code-development/references/emergency-development.md",
       "target": "skills/code-development/references/emergency-development.md",
-      "sha256": "0c09dd6eaa7c69cb987645bca2e2fad99b1cd83d655db5a24ad9d03bf4a148d7",
+      "sha256": "4e49bc9f45fe48c121f378bcc59c08e137b3ae77f4cc01a24fb29507bc314815",
       "render_codex_home": false
     },
     {
@@ -182,13 +182,13 @@
     {
       "source": "skills/code-development/references/project-verification.md",
       "target": "skills/code-development/references/project-verification.md",
-      "sha256": "77d7f5e5ceee23c8e8261aa300ab3a0bf03e7141deda4729f82bb3441cc47813",
+      "sha256": "63f65dfebeff0ecdf0027f3fab51aff675114b46d529dbf1ae83cb7f6ce9f194",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/requirements-and-design.md",
       "target": "skills/code-development/references/requirements-and-design.md",
-      "sha256": "63c73e6ae3d3ddffcc90b821f65cea069eb8831cf2639ac592c41f71a086b68d",
+      "sha256": "c595109f7ec09eef4a38239917213d170299e1dd7fc16e0f56f540e033619764",
       "render_codex_home": false
     },
     {
@@ -206,13 +206,13 @@
     {
       "source": "skills/code-development/references/test-driven-work.md",
       "target": "skills/code-development/references/test-driven-work.md",
-      "sha256": "ce7ec0385a5e963bf4deb5f281aa46dd5255ef7d3e4b28534a791f5610101657",
+      "sha256": "64b69bedd988505aeea1ca9dcc3615707c27b7d30acbe46fa4e77a4583ccd3fe",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/testing-methods.md",
       "target": "skills/code-development/references/testing-methods.md",
-      "sha256": "981e8ed493b943557255fb0075fc3ae5907e256021aec58a23672a8647b19644",
+      "sha256": "de320c63c38a80c88c465f3041a27b7dfbdf8551cf05efdb8332340458fae9d7",
       "render_codex_home": false
     },
     {
@@ -224,7 +224,7 @@
     {
       "source": "skills/code-review/SKILL.md",
       "target": "skills/code-review/SKILL.md",
-      "sha256": "2ff9fbda8856d275b2ac4ff7d3fcb5728445c3dc3f5c20d57b721a7fe03c54cd",
+      "sha256": "8ae9c63bd90addccf9ca0c53b956f48ac560fdf1128945cbe8beebc9d6a4ac5c",
       "render_codex_home": false
     },
     {
