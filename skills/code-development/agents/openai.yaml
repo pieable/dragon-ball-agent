@@ -1,4 +1,4 @@
 interface:
-  display_name: "Code Development"
-  short_description: "从用户需要倒推最简设计，沿真实使用路径开发、精简和验收"
-  default_prompt: "用 $code-development 完成这次修改。先从用户要办成的事倒推需要保留的行为，再用真实操作和反例核对结果。"
+  display_name: "软件开发与调试"
+  short_description: "从用户操作追到实际结果，完成代码修改并检验测试能否发现错误"
+  default_prompt: "使用 $code-development 完成这次代码修改，从用户入口验证结果，再试一个会暴露错误的情境。"

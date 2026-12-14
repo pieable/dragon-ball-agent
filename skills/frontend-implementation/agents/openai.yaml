@@ -1,0 +1,7 @@
+interface:
+  display_name: "前端实现与交互验收"
+  short_description: "按视觉稿实现布局与交互，用真实内容和不同屏宽验证操作结果"
+  default_prompt: "使用 $frontend-implementation 根据实际使用场景和视觉稿实现界面，验证关键操作和不同屏宽下的显示。"
+
+policy:
+  allow_implicit_invocation: true

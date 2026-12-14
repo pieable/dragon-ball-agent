@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文写作与编辑"
+  short_description: "按读者的用途安排材料，核对事实和图文关系，改出自然清楚的中文"
+  default_prompt: "使用 $writing-zh 按这份材料的读者和用途重新组织内容，保留事实与限定，改成自然的中文。"

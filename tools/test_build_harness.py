@@ -42,8 +42,8 @@ class AdapterTests(unittest.TestCase):
                 self.assertFalse(home.exists())
                 self.assertFalse(result["deployment_ready"])
                 prefix = "plugins/dragon-ball-agent/" if harness == "antigravity" else ""
-                self.assertEqual((out / prefix / "skills/image-art-direction/SKILL.md").read_bytes(),
-                                 (self.repo / "skills/image-art-direction/SKILL.md").read_bytes())
+                self.assertEqual((out / prefix / "skills/art-direction-and-review/SKILL.md").read_bytes(),
+                                 (self.repo / "skills/art-direction-and-review/SKILL.md").read_bytes())
                 for retained in result["retain_local_targets"]:
                     self.assertFalse((out / retained).exists())
                     self.assertNotIn(retained, [x["target"] for x in result["files"]])

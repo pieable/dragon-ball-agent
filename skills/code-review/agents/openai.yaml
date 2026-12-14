@@ -1,4 +1,4 @@
 interface:
-  display_name: "代码与文档评审"
-  short_description: "审查代码或纯文档的正确性、依据和进度，需独立视角时可直接调用只读 reviewer"
-  default_prompt: "Use $code-review to review the specified code or documents against their requirements and supporting evidence; documentation review may involve no code."
+  display_name: "代码与文档独立评审"
+  short_description: "独立核对候选和原始要求，给出可复现的问题与交付判断"
+  default_prompt: "使用 $code-review 只读评审这个版本，核对原始要求，自选反例，说明是否可以交付。"

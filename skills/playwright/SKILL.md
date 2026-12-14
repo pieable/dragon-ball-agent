@@ -1,9 +1,9 @@
 ---
 name: playwright
-description: 用 Playwright 操作真实浏览器，检查页面、表单、数据和界面流程，按需保存截图或追踪材料。可用宿主提供的 Playwright 浏览器工具或终端 CLI。需要沿用已有登录态时选 playwright-chrome。
+description: 需要在真实浏览器中操作网页、提取信息或复现交互问题时，用 Playwright 逐步核对页面响应，并按需保留截图或追踪记录。需要沿用已有登录态时选 playwright-chrome。
 ---
 
-# Playwright 浏览器操作
+# 浏览器操作与网页验证
 
 浏览器任务默认用 Playwright。需要已有登录态时用 `playwright-chrome`，先核对接入的是所需会话。普通任务可直接用宿主提供的 Playwright 浏览器工具；需要终端复现或项目已约定 CLI 时，沿用 CLI。只有用户要求测试文件时才转用 `@playwright/test`。
 

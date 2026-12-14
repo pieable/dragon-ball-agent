@@ -1,6 +1,6 @@
 interface:
-  display_name: "Playwright"
-  short_description: "Use Playwright through host tools or the CLI"
+  display_name: "浏览器操作与网页验证"
+  short_description: "用 Playwright 操作真实网页，核对交互结果并按需保留证据"
   icon_small: "./assets/playwright-small.svg"
   icon_large: "./assets/playwright.png"
-  default_prompt: "Use Playwright to complete this browser workflow and verify the result."
+  default_prompt: "使用 $playwright 在浏览器里走完这个操作，从最终页面核实结果，说明卡在哪一步。"

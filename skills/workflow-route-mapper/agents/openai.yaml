@@ -1,4 +1,0 @@
-interface:
-  display_name: "设计与决定关联图"
-  short_description: "串起重要需要、设计和发现，保留理由与隐含前提"
-  default_prompt: "使用 $workflow-route-mapper 从当前问题找到有关的需要、设计、发现或决定，写清它们为何相连、依赖什么前提、改变后影响哪里。"

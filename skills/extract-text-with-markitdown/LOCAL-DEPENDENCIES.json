@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "skill": "extract-text-with-markitdown",
+  "local_dependencies": [],
+  "install_policy": "preserve-existing-unmanaged; never overwrite private dependencies with templates; report missing required dependency before that branch",
+  "public_files": [
+    "skills/extract-text-with-markitdown/LOCAL-DEPENDENCIES.md",
+    "skills/extract-text-with-markitdown/SKILL.md",
+    "skills/extract-text-with-markitdown/agents/openai.yaml"
+  ]
+}

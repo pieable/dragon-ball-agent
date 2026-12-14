@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品需求与体验验证"
+  short_description: "把模糊想法变成具体场景，用样例和实际反馈检验产品方向"
+  default_prompt: "使用 $product-discovery-and-validation 结合真实用户场景梳理这项需求，用可比较的小样说明取舍和验收方式。"

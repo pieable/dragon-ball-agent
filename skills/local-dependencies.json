@@ -13,41 +13,41 @@
       "reason": "redistribution-not-cleared"
     },
     {
-      "skill": "frontend-design",
-      "runtime_relative_path": "skills/frontend-design/references/aesthetic-direction.md",
+      "skill": "frontend-implementation",
+      "runtime_relative_path": "skills/frontend-implementation/references/aesthetic-direction.md",
       "required": false,
       "required_when": "调用相应视觉专题进行设计或审查时",
-      "public_entry": "skills/frontend-design/LOCAL-DEPENDENCIES.md",
+      "public_entry": "skills/frontend-implementation/LOCAL-DEPENDENCIES.md",
       "policy": "preserve_local_never_overwrite",
       "local_original_present": true,
       "reason": "redistribution-not-cleared"
     },
     {
-      "skill": "frontend-design",
-      "runtime_relative_path": "skills/frontend-design/references/visual-quality.md",
+      "skill": "frontend-implementation",
+      "runtime_relative_path": "skills/frontend-implementation/references/visual-quality.md",
       "required": false,
       "required_when": "调用相应视觉专题进行设计或审查时",
-      "public_entry": "skills/frontend-design/LOCAL-DEPENDENCIES.md",
+      "public_entry": "skills/frontend-implementation/LOCAL-DEPENDENCIES.md",
       "policy": "preserve_local_never_overwrite",
       "local_original_present": true,
       "reason": "redistribution-not-cleared"
     },
     {
-      "skill": "frontend-design",
-      "runtime_relative_path": "skills/frontend-design/references/design-system.md",
+      "skill": "frontend-implementation",
+      "runtime_relative_path": "skills/frontend-implementation/references/design-system.md",
       "required": false,
       "required_when": "调用相应视觉专题进行设计或审查时",
-      "public_entry": "skills/frontend-design/LOCAL-DEPENDENCIES.md",
+      "public_entry": "skills/frontend-implementation/LOCAL-DEPENDENCIES.md",
       "policy": "preserve_local_never_overwrite",
       "local_original_present": true,
       "reason": "redistribution-not-cleared"
     },
     {
-      "skill": "frontend-design",
-      "runtime_relative_path": "skills/frontend-design/references/visual-critique.md",
+      "skill": "frontend-implementation",
+      "runtime_relative_path": "skills/frontend-implementation/references/visual-critique.md",
       "required": false,
       "required_when": "调用相应视觉专题进行设计或审查时",
-      "public_entry": "skills/frontend-design/LOCAL-DEPENDENCIES.md",
+      "public_entry": "skills/frontend-implementation/LOCAL-DEPENDENCIES.md",
       "policy": "preserve_local_never_overwrite",
       "local_original_present": true,
       "reason": "redistribution-not-cleared"

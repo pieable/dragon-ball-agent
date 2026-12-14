@@ -1,0 +1,4 @@
+interface:
+  display_name: "成因追溯与同类对照"
+  short_description: "追溯现状的成因，对照目标和同类案例，找出最值得改变的地方"
+  default_prompt: "使用 $trace-causes-and-compare 梳理我们怎么走到这一步，再找条件相近的例子，说明差距在哪里。"

@@ -1,6 +1,6 @@
 ---
 name: writing-zh
-description: 为中文报告、报道、说明、教学文本和界面文案筛选材料、重组内容并编辑成品，兼顾读者用途、自然表达、事实保真、图文关系和实际阅读路径。用于中文内容的起草、改写、审读或结构修订。提示词、Skill 与长期规则改用 write-instructions-zh。
+description: 起草、改写或审读中文内容时，从读者要理解什么、做什么出发，取舍材料，安排叙述顺序，核对事实和图文关系。结合实际载体修改措辞。面向模型的提示词与长期规则使用 write-instructions-zh。
 ---
 
 # 中文写作与编辑
@@ -44,7 +44,7 @@ description: 为中文报告、报道、说明、教学文本和界面文案筛�
 
 改写后对照原材料，核实事实、数字、范围、时点、条件、顺序、来源和确定程度。确认删去的信息不影响理解与判断。细致措辞检查见[表达与保真](references/expression-and-review.md)，结构诊断见[编辑诊断与实例](references/comprehension-and-editing.md)。
 
-HTML 等成品须在实际页面检查文字、图示、折叠和动态状态。界面文字按[界面中的文字](references/interface-copy.md)处理。显示与交互结合 [frontend-design](../frontend-design/SKILL.md) 验证。解释与学习设计结合 [teach-and-explain](../teach-and-explain/SKILL.md)，同一任务已读且仍有效时沿用。
+HTML 等成品须在实际页面检查文字、图示、折叠和动态状态。界面文字按[界面中的文字](references/interface-copy.md)处理。显示与交互结合 [frontend-implementation](../frontend-implementation/SKILL.md) 验证。解释与学习设计结合 [teach-and-explain](../teach-and-explain/SKILL.md)，同一任务已读且仍有效时沿用。
 
 报告交代已完成结果、实际验证范围和重要遗留，并保留可追溯依据。整合新增内容后复查受影响的阅读路径。短答直接自查。复杂作品按风险安排独立检查，主 agent 对最终交付负责。
 

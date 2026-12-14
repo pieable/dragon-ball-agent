@@ -1,14 +1,14 @@
 {
   "skills/playwright/SKILL.md": {
-    "base_sha256": "ba5b46e86bd3c1057c12a4e1b1560fe4305195aa1a83113ddcddedb8d8950709",
-    "result_sha256": "96a0b80cc8d1ab6d432e02d56b2ca1fd541e8a3cb762904134eac1f0b7691d58",
+    "base_sha256": "43743920fc032bc7931975c687d777ac0ee5aa80488b9659fe1d79b55c3be5d9",
+    "result_sha256": "6cba84fae32ef09291cb1ad157f07d4966ed686f23d2a67d3d0ca7b8cf1ffe26",
     "render_harness_home": true,
     "changes": [
       {
         "start": 2,
         "end": 3,
         "replacement": [
-          "description: 用终端中的 Playwright CLI 操作真实浏览器，检查页面、表单、数据和界面流程，按需保存截图或追踪材料。适用于浏览器导航、交互、提取和 UI 调试。默认使用 CLI 快照循环，不把普通浏览器操作改成 @playwright/test 测试文件。\n"
+          "description: 需要在真实浏览器中操作网页、提取信息或复现交互问题时，用终端里的 Playwright CLI 逐步核对页面响应，并按需保留截图或追踪记录。仅在明确要求时编写自动化测试文件。\n"
         ]
       },
       {
@@ -311,7 +311,7 @@
       }
     ]
   },
-  "skills/workflow-route-mapper/references/sidebar-panel.md": {
+  "skills/project-decision-map/references/sidebar-panel.md": {
     "base_sha256": "9c916ec7eebd110e34f31026a8be415491806f26088bf181254465637524c16a",
     "result_sha256": "ffcb400fedf8201908dcd0106222ec208cb9321a73c72b31cb2c6716408f41a5",
     "render_harness_home": false,

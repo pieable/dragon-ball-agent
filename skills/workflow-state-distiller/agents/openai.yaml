@@ -1,4 +1,0 @@
-interface:
-  display_name: "任务理解蒸馏"
-  short_description: "检验目标、前提与竞争解释，按证据修正理解和行动"
-  default_prompt: "使用 $workflow-state-distiller 核对原始目标、实际结果和未明说的前提，找出能区分解释的证据，修正受影响的决定和下一步。"

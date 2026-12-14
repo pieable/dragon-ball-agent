@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "skill": "frontend-implementation",
+  "local_dependencies": [
+    "references/aesthetic-direction.md",
+    "references/visual-quality.md",
+    "references/design-system.md",
+    "references/visual-critique.md"
+  ],
+  "install_policy": "preserve-existing-unmanaged; never overwrite private dependencies with templates; report missing required dependency before that branch",
+  "public_files": [
+    "skills/frontend-implementation/LICENSE.txt",
+    "skills/frontend-implementation/LOCAL-DEPENDENCIES.md",
+    "skills/frontend-implementation/SKILL.md",
+    "skills/frontend-implementation/agents/openai.yaml",
+    "skills/frontend-implementation/assets/design-comparison.html",
+    "skills/frontend-implementation/references/accessibility-interaction.md",
+    "skills/frontend-implementation/references/claude-design-license.txt",
+    "skills/frontend-implementation/references/claude-design-sources.md",
+    "skills/frontend-implementation/references/design-handoff.md",
+    "skills/frontend-implementation/references/design-motion.md",
+    "skills/frontend-implementation/references/design-resource-library.md",
+    "skills/frontend-implementation/references/form-workflows.md",
+    "skills/frontend-implementation/references/information-visualization.md",
+    "skills/frontend-implementation/references/interface-copy.md",
+    "skills/frontend-implementation/references/motion-verification.md",
+    "skills/frontend-implementation/references/runtime-quality.md",
+    "skills/frontend-implementation/references/visual-production.md",
+    "skills/frontend-implementation/references/visual-reconstruction.md",
+    "skills/frontend-implementation/references/workspace-interactions.md",
+    "skills/frontend-implementation/scripts/LICENSE.stageshow",
+    "skills/frontend-implementation/scripts/motion-capture.mjs"
+  ]
+}

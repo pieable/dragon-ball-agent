@@ -1,0 +1,4 @@
+interface:
+  display_name: "绘图与视觉审稿"
+  short_description: "从认可原图与观看场景出发，设计画面、制作素材或指出视觉问题"
+  default_prompt: "使用 $art-direction-and-review 对照参考稿看这张画面，指出最影响观感的地方，并用清楚的画面依据说明。"

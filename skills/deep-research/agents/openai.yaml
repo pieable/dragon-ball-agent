@@ -1,4 +1,4 @@
 interface:
-  display_name: "Deep Research"
-  short_description: "按问题组合搜索取证、实现调查和专业方法研究"
-  default_prompt: "使用 $deep-research 调查这个问题，按需要选择或组合研究方法，核实关键证据，说明结论和仍有影响的未知。"
+  display_name: "深度调研与方案比较"
+  short_description: "从不同思路中选出可比案例，查清实际做法、效果和适用条件"
+  default_prompt: "使用 $deep-research 调查做成过类似事情的人怎样做，核对一手资料，比较哪些做法适合我们。"

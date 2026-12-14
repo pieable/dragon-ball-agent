@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目路线图与决策追溯"
+  short_description: "从项目路线图查回重要取舍，追踪前提变化会影响哪些成果和验收"
+  default_prompt: "使用 $project-decision-map 查清当前方案为什么这样选，哪些结果仍成立，下一步能从哪里接着做。"

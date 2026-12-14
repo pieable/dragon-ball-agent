@@ -22,8 +22,8 @@
       "Map hooks and MCP settings without changing user permissions"
     ],
     "retain_local_targets": {
-      "skills/company-research-brief/SKILL.md": "Preserve existing private report author and delivery workflow",
-      "skills/company-research-brief/references/source-policy.md": "Preserve private report evidence and formatting policy"
+      "skills/company-research/SKILL.md": "Preserve existing private report author and delivery workflow",
+      "skills/company-research/references/source-policy.md": "Preserve private report evidence and formatting policy"
     }
   },
   "deepseek-harness": {
@@ -43,14 +43,14 @@
       "skills/code-development/SKILL.md": "Keep existing compact development contract",
       "skills/code-review/SKILL.md": "Keep existing compact conditional review contract",
       "skills/code-development/references/project-docs.md": "Unresolved retention policy",
-      "skills/product-development/SKILL.md": "Preserve existing personal product boundaries",
-      "skills/product-development/agents/openai.yaml": "Keep metadata aligned with retained instructions",
-      "skills/workflow-route-mapper/SKILL.md": "Unresolved task versus route numbering",
-      "skills/workflow-route-mapper/agents/openai.yaml": "Keep metadata aligned with retained instructions",
-      "skills/workflow-route-mapper/references/route-graph.md": "Unresolved task versus route numbering",
-      "skills/workflow-state-distiller/SKILL.md": "Preserve existing behavior until evaluation",
-      "skills/workflow-state-distiller/agents/openai.yaml": "Keep metadata aligned with retained instructions",
-      "skills/workflow-state-distiller/references/eval-cases.md": "Keep evaluation aligned with retained numbering and behavior"
+      "skills/product-discovery-and-validation/SKILL.md": "Preserve existing personal product boundaries",
+      "skills/product-discovery-and-validation/agents/openai.yaml": "Keep metadata aligned with retained instructions",
+      "skills/project-decision-map/SKILL.md": "Unresolved task versus route numbering",
+      "skills/project-decision-map/agents/openai.yaml": "Keep metadata aligned with retained instructions",
+      "skills/project-decision-map/references/route-graph.md": "Unresolved task versus route numbering",
+      "skills/reassess-goals-and-assumptions/SKILL.md": "Preserve existing behavior until evaluation",
+      "skills/reassess-goals-and-assumptions/agents/openai.yaml": "Keep metadata aligned with retained instructions",
+      "skills/reassess-goals-and-assumptions/references/eval-cases.md": "Keep evaluation aligned with retained numbering and behavior"
     }
   },
   "antigravity": {

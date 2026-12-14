@@ -1,0 +1,4 @@
+interface:
+  display_name: "公司经营与竞争分析"
+  short_description: "从客户购买和交付记录核实公司收入、竞争优势与经营风险"
+  default_prompt: "使用 $company-research 查清这家公司靠什么赚钱，哪些优势有实际交易支持，哪些还缺证据。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "直播切片与录播剪辑"
+  short_description: "从直播录像中挑出有上下文的互动，试剪节奏并交付成片和工程"
+  default_prompt: "使用 $livestream-video-editing 从这段直播里选一段能独立看懂的互动，剪出保留铺垫和反应的试片。"

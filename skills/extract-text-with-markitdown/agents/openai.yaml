@@ -1,0 +1,4 @@
+interface:
+  display_name: "文件正文提取与核对"
+  short_description: "用 MarkItDown 提取可检索正文，回查原文位置和提取遗漏"
+  default_prompt: "使用 $extract-text-with-markitdown 提取这些文件的正文，标明关键内容在原件中的位置和未能提取的部分。"

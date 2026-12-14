@@ -29,7 +29,7 @@ class InstallationWorkflowTests(unittest.TestCase):
         self.assertEqual(len(m["excluded_skill_groups"]), 5)
         sync.apply(self.source, self.target, self.state, m, explicit=True)
         self.assertFalse((self.target / "skills/code-development").exists())
-        self.assertTrue((self.target / "skills/image-art-direction/SKILL.md").exists())
+        self.assertTrue((self.target / "skills/art-direction-and-review/SKILL.md").exists())
 
     def test_migration_preserves_existing_native_group_without_requiring_it(self):
         self.target.mkdir()

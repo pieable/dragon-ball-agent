@@ -5,7 +5,7 @@
     {
       "source": "core/work-principles.md",
       "target": "AGENTS.md",
-      "sha256": "a3e35d2077d7a9e787580f8cc2cc0e1d48d4008f6e64f260b0d53a022905e4e1",
+      "sha256": "c1c84499a987e9af1fbc605eeb956f21216a4d86eed1b34259d4b2ca7a8f15f7",
       "render_codex_home": false,
       "render_policy": true,
       "policy_fragment": "adapters/codex/local-file-inspection.md",
@@ -20,13 +20,13 @@
     {
       "source": "adapters/codex/agents/code-executor.toml",
       "target": "agents/code-executor.toml",
-      "sha256": "1927b2c05840f8f861457476892d6b2efbc4f979083948d4d0ed6bf5e7a89f20",
+      "sha256": "b596ecfe536ca5d8aacac489c0ee5f9544efa25afce7ed0b2ecc5d3918e65168",
       "render_codex_home": true
     },
     {
       "source": "adapters/codex/agents/content-designer.toml",
       "target": "agents/content-designer.toml",
-      "sha256": "15e7c825fb75162bd79ec0b5f863fc52f7fb16cc8db9ce8f2196dad97a26c30f",
+      "sha256": "e0957f38439de9e2961f46a98202f988b74f7412711909c2f01eb5c2d4687615",
       "render_codex_home": true
     },
     {
@@ -44,13 +44,13 @@
     {
       "source": "adapters/codex/agents/research-lead.toml",
       "target": "agents/research-lead.toml",
-      "sha256": "17c6045f8b2a86a258bc4265670488090599e7fe90f497975a3f0e8229d34431",
+      "sha256": "722526a7740c8d3bfc2f674c07fd333429d8713c8a7635b015f8bd78735bde68",
       "render_codex_home": true
     },
     {
       "source": "adapters/codex/agents/reviewer.toml",
       "target": "agents/reviewer.toml",
-      "sha256": "05a1515bc2e3af974a3de8336ab6411e7d54fb16910098092a470fc070c2b3a7",
+      "sha256": "22c326adb6a0342d9ba4705f20fae1d5ddca8a9057947b97f8fdcc8731fb0073",
       "render_codex_home": true
     },
     {
@@ -110,19 +110,19 @@
     {
       "source": "skills/code-development/SKILL.md",
       "target": "skills/code-development/SKILL.md",
-      "sha256": "dfff0334800d1dcec822e18fea3981ade943cfbf5f4f8e5dae8935d19bade64c",
+      "sha256": "8cbf54061410116e1d6a60eefdddc1604a5b9fb112c8bdd91970b0aca7d14a20",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/agents/openai.yaml",
       "target": "skills/code-development/agents/openai.yaml",
-      "sha256": "df06a388c41aa9ba262d100de743293a76a26d67b53ad64a0e5b9e82ca29baa5",
+      "sha256": "c5bf470b0d36977e0f17e17f9449d6f023fda3009b5ef56192ebcc11e378181a",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/evals/acceptance-gates.json",
       "target": "skills/code-development/evals/acceptance-gates.json",
-      "sha256": "3764ff1a19bdb7d46dc4627aa16eed8f7c4642066f221f3d844251e6b3bb9e04",
+      "sha256": "2a3f6b35911b9478c650c4c9ea3fc0576ae455e3ba9657a6beabddc0d1e8eff8",
       "render_codex_home": false
     },
     {
@@ -224,13 +224,13 @@
     {
       "source": "skills/code-review/SKILL.md",
       "target": "skills/code-review/SKILL.md",
-      "sha256": "8ae9c63bd90addccf9ca0c53b956f48ac560fdf1128945cbe8beebc9d6a4ac5c",
+      "sha256": "be70e9101ec950713c539825bed33c9414abe73ec233b3589ee4aa3ebdb15484",
       "render_codex_home": false
     },
     {
       "source": "skills/code-review/agents/openai.yaml",
       "target": "skills/code-review/agents/openai.yaml",
-      "sha256": "e548fcf7bc8e7a010b2500c859e5be81534deed8e7e675d0a4c6c254f2b058ce",
+      "sha256": "35d7240feb2747f16932d05bf800e5064216ebb2e46e5dc9b5d180128912a024",
       "render_codex_home": false
     },
     {
@@ -360,87 +360,99 @@
       "render_codex_home": false
     },
     {
-      "source": "skills/company-research-brief/SKILL.md",
-      "target": "skills/company-research-brief/SKILL.md",
-      "sha256": "f3b0f13ad84df1488a33a8b8e12542bafda602f3c4f0e8ac3f523fb5985f6b05",
+      "source": "skills/company-research/SKILL.md",
+      "target": "skills/company-research/SKILL.md",
+      "sha256": "d9e1975c2d0ba67c6b4defcfd64f61eb7f6d2ca9c91aac3fd8c7e44cac806675",
       "render_codex_home": false
     },
     {
-      "source": "skills/company-research-brief/agents/openai.yaml",
-      "target": "skills/company-research-brief/agents/openai.yaml",
-      "sha256": "7a9a9d03856b6c17d550395f47db9ef12c879e373f609c7a3acdad8cfd69e992",
+      "source": "skills/company-research/agents/openai.yaml",
+      "target": "skills/company-research/agents/openai.yaml",
+      "sha256": "98b5b5010a3dc1aa7219a992919f195e363501091aae353ae267a02e9dc3225a",
       "render_codex_home": false
     },
     {
-      "source": "skills/company-research-brief/references/eval-cases.md",
-      "target": "skills/company-research-brief/references/eval-cases.md",
-      "sha256": "61ea564fa6b0f38c82383ae57e95f75537557efa3568b572a7f07e468ca10111",
+      "source": "skills/company-research/references/eval-cases.md",
+      "target": "skills/company-research/references/eval-cases.md",
+      "sha256": "54804b04faaba3bcaf8c8f24c9f2274299303021f0123d22687da172141a81c7",
       "render_codex_home": false
     },
     {
-      "source": "skills/company-research-brief/references/industry-analysis-framework.md",
-      "target": "skills/company-research-brief/references/industry-analysis-framework.md",
+      "source": "skills/company-research/references/industry-analysis-framework.md",
+      "target": "skills/company-research/references/industry-analysis-framework.md",
       "sha256": "645933d317ba629f8b6e23150c60bfa582c785f1ae41dd0d5018351dd3e7423b",
       "render_codex_home": false
     },
     {
-      "source": "skills/company-research-brief/references/investment-judgment-framework.md",
-      "target": "skills/company-research-brief/references/investment-judgment-framework.md",
+      "source": "skills/company-research/references/investment-judgment-framework.md",
+      "target": "skills/company-research/references/investment-judgment-framework.md",
       "sha256": "2f09d9f1038ee5a695a70398b1f567cac74df60116ec4c20b538dd9cec3c4ea5",
       "render_codex_home": false
     },
     {
-      "source": "skills/company-research-brief/references/market-sizing-guide.md",
-      "target": "skills/company-research-brief/references/market-sizing-guide.md",
+      "source": "skills/company-research/references/market-sizing-guide.md",
+      "target": "skills/company-research/references/market-sizing-guide.md",
       "sha256": "d1bd8f3502da4ebb7a1afdd89eeb43271788acf39e3631e83f7b8bef2c7cb1f2",
       "render_codex_home": false
     },
     {
-      "source": "skills/company-research-brief/references/operating-evidence-analysis.md",
-      "target": "skills/company-research-brief/references/operating-evidence-analysis.md",
+      "source": "skills/company-research/references/operating-evidence-analysis.md",
+      "target": "skills/company-research/references/operating-evidence-analysis.md",
       "sha256": "4c6d1e42baf0b7da89f7eceb7c47e0ccd3c98d3a3bf55f8e7c9f14df0b9f5d80",
       "render_codex_home": false
     },
     {
-      "source": "skills/company-research-brief/references/source-policy.md",
-      "target": "skills/company-research-brief/references/source-policy.md",
+      "source": "skills/company-research/references/source-policy.md",
+      "target": "skills/company-research/references/source-policy.md",
       "sha256": "e43ecfe32315bf0874181e176d46052cf50c56608abe7eb3aed435198a8a0e13",
       "render_codex_home": false
     },
     {
-      "source": "skills/image-art-direction/SKILL.md",
-      "target": "skills/image-art-direction/SKILL.md",
-      "sha256": "1ffed0166b19e1af49b6b95d9007f1814bebe47b53a9bac894e04f4022bd5ed3",
+      "source": "skills/art-direction-and-review/SKILL.md",
+      "target": "skills/art-direction-and-review/SKILL.md",
+      "sha256": "eca6e73ff8d397b51ea68bb79256a8d26ea93df8fbb6f037e929afa126aa0a11",
       "render_codex_home": false
     },
     {
-      "source": "skills/image-art-direction/references/briefs-and-evidence.md",
-      "target": "skills/image-art-direction/references/briefs-and-evidence.md",
+      "source": "skills/art-direction-and-review/agents/openai.yaml",
+      "target": "skills/art-direction-and-review/agents/openai.yaml",
+      "sha256": "ae05a834a0e98579d52b1eaf480c15c5aa7db6ebc0772b477ac06b18f1351d1d",
+      "render_codex_home": false
+    },
+    {
+      "source": "skills/art-direction-and-review/references/briefs-and-evidence.md",
+      "target": "skills/art-direction-and-review/references/briefs-and-evidence.md",
       "sha256": "583f9940e10554105abe4352521021d3aaa45fdb4ea08761cd1f1e3e9d7184f9",
       "render_codex_home": false
     },
     {
-      "source": "skills/image-art-direction/references/character-sheets.md",
-      "target": "skills/image-art-direction/references/character-sheets.md",
+      "source": "skills/art-direction-and-review/references/character-sheets.md",
+      "target": "skills/art-direction-and-review/references/character-sheets.md",
       "sha256": "cbb19e9faba254b1a79aa819832a42837b4fd42fe8c96fb9d99a2b5414abb08d",
       "render_codex_home": false
     },
     {
-      "source": "skills/image-art-direction/references/image-to-web.md",
-      "target": "skills/image-art-direction/references/image-to-web.md",
-      "sha256": "67d86cee96a779256a4f361991789fb550bf413d8e86ebeb6e34c79bc34127f3",
+      "source": "skills/art-direction-and-review/references/image-to-web.md",
+      "target": "skills/art-direction-and-review/references/image-to-web.md",
+      "sha256": "1a3997d34ffee3fd45de27f5f7207e68072bbe92ef77e95c203937594bffd502",
       "render_codex_home": false
     },
     {
-      "source": "skills/image-art-direction/references/methods-and-tools.md",
-      "target": "skills/image-art-direction/references/methods-and-tools.md",
+      "source": "skills/art-direction-and-review/references/methods-and-tools.md",
+      "target": "skills/art-direction-and-review/references/methods-and-tools.md",
       "sha256": "de227fc74ec4415a4146c0a4b2e5cadb4a2cae435700be80e01970b91b4b3c63",
       "render_codex_home": false
     },
     {
       "source": "skills/livestream-video-editing/SKILL.md",
       "target": "skills/livestream-video-editing/SKILL.md",
-      "sha256": "c321465bfaa6aacaa251eaab3d0ff705114daa2d35985dc9e45ad56e2036f9c4",
+      "sha256": "62d0827b7e8ca8491882bdaed2829331b553eed3b0a8b2d43e12683a03929e45",
+      "render_codex_home": false
+    },
+    {
+      "source": "skills/livestream-video-editing/agents/openai.yaml",
+      "target": "skills/livestream-video-editing/agents/openai.yaml",
+      "sha256": "49e2afbb33c9bdfb0997eba3a0e7298421a20c368c7dc2f93974140016803e1c",
       "render_codex_home": false
     },
     {
@@ -456,147 +468,153 @@
       "render_codex_home": false
     },
     {
-      "source": "skills/product-development/SKILL.md",
-      "target": "skills/product-development/SKILL.md",
-      "sha256": "ea7b4ac703e2c03828bdf4e3b08529a5da9af55f19e06d9e9e4d9a8106860820",
+      "source": "skills/product-discovery-and-validation/SKILL.md",
+      "target": "skills/product-discovery-and-validation/SKILL.md",
+      "sha256": "f31223c420e12449ebb308540f6f0653c1261dab3d35d32280e49f606edd261a",
       "render_codex_home": false
     },
     {
-      "source": "skills/product-development/agents/openai.yaml",
-      "target": "skills/product-development/agents/openai.yaml",
-      "sha256": "e37cea34ab5f2e7f9548f264f37f6249f140db716576f89a9276cf362ac7e314",
+      "source": "skills/product-discovery-and-validation/agents/openai.yaml",
+      "target": "skills/product-discovery-and-validation/agents/openai.yaml",
+      "sha256": "56c47a2ce0dedf868ce4f20dabb6d72f4f6a865e12d3331ed6ce8e66ee26609a",
       "render_codex_home": false
     },
     {
-      "source": "skills/product-development/references/toolbox.md",
-      "target": "skills/product-development/references/toolbox.md",
+      "source": "skills/product-discovery-and-validation/references/toolbox.md",
+      "target": "skills/product-discovery-and-validation/references/toolbox.md",
       "sha256": "8abef2de1ab391dc4124839c46fde84f0ab464087f56ddbcbcc23458406602a7",
       "render_codex_home": false
     },
     {
-      "source": "skills/product-development/references/define/evidence-synthesis.md",
-      "target": "skills/product-development/references/define/evidence-synthesis.md",
+      "source": "skills/product-discovery-and-validation/references/define/evidence-synthesis.md",
+      "target": "skills/product-discovery-and-validation/references/define/evidence-synthesis.md",
       "sha256": "0213502187bad6cceed6efcf76c9b6d55d8268f76f4caed64e917e8328952ce5",
       "render_codex_home": false
     },
     {
-      "source": "skills/product-development/references/define/problem-reframing.md",
-      "target": "skills/product-development/references/define/problem-reframing.md",
+      "source": "skills/product-discovery-and-validation/references/define/problem-reframing.md",
+      "target": "skills/product-discovery-and-validation/references/define/problem-reframing.md",
       "sha256": "c853958af18c3bc2b2c68f7df59b1517c6781dfb4fd1fc7228a58687fd91d961",
       "render_codex_home": false
     },
     {
-      "source": "skills/product-development/references/define/working-backwards-questions.md",
-      "target": "skills/product-development/references/define/working-backwards-questions.md",
+      "source": "skills/product-discovery-and-validation/references/define/working-backwards-questions.md",
+      "target": "skills/product-discovery-and-validation/references/define/working-backwards-questions.md",
       "sha256": "54b344aa2c2a30fcf3534ce73b38285b5d6a020e0cbd0a2c68f637c82c2e0d40",
       "render_codex_home": false
     },
     {
-      "source": "skills/product-development/references/invent/alternative-product-worlds.md",
-      "target": "skills/product-development/references/invent/alternative-product-worlds.md",
+      "source": "skills/product-discovery-and-validation/references/invent/alternative-product-worlds.md",
+      "target": "skills/product-discovery-and-validation/references/invent/alternative-product-worlds.md",
       "sha256": "2ab941892d57364da4fe0cb50f9dc2cc57d7803f23c94ed7e7da6d8c9e53c909",
       "render_codex_home": false
     },
     {
-      "source": "skills/product-development/references/invent/analogous-inspiration.md",
-      "target": "skills/product-development/references/invent/analogous-inspiration.md",
+      "source": "skills/product-discovery-and-validation/references/invent/analogous-inspiration.md",
+      "target": "skills/product-discovery-and-validation/references/invent/analogous-inspiration.md",
       "sha256": "a39adc4d8e14c2884d01b53a71a48f38ea0c94bd98f36e25e6912974d9cf0117",
       "render_codex_home": false
     },
     {
-      "source": "skills/product-development/references/invent/co-creation.md",
-      "target": "skills/product-development/references/invent/co-creation.md",
+      "source": "skills/product-discovery-and-validation/references/invent/co-creation.md",
+      "target": "skills/product-discovery-and-validation/references/invent/co-creation.md",
       "sha256": "0997852d65121f66f38083e8b9e06d420aeaf543613873f3079e5ab00675301d",
       "render_codex_home": false
     },
     {
-      "source": "skills/product-development/references/invent/future-experience-narrative.md",
-      "target": "skills/product-development/references/invent/future-experience-narrative.md",
+      "source": "skills/product-discovery-and-validation/references/invent/future-experience-narrative.md",
+      "target": "skills/product-discovery-and-validation/references/invent/future-experience-narrative.md",
       "sha256": "69349ac70f1fb6b2df7d8669aac54b2e56bf2871e4dc643a9c515d6284b0c474",
       "render_codex_home": false
     },
     {
-      "source": "skills/product-development/references/invent/idea-development-dialogue.md",
-      "target": "skills/product-development/references/invent/idea-development-dialogue.md",
+      "source": "skills/product-discovery-and-validation/references/invent/idea-development-dialogue.md",
+      "target": "skills/product-discovery-and-validation/references/invent/idea-development-dialogue.md",
       "sha256": "bf8c343d3231b1dc9c6fc47ce3d79ca2c1b90734d9671ba39b09e23e171da7e5",
       "render_codex_home": false
     },
     {
-      "source": "skills/product-development/references/listen/contextual-observation.md",
-      "target": "skills/product-development/references/listen/contextual-observation.md",
+      "source": "skills/product-discovery-and-validation/references/listen/contextual-observation.md",
+      "target": "skills/product-discovery-and-validation/references/listen/contextual-observation.md",
       "sha256": "3e4a5d474ebdb996e1aaa499303cdc0646401b2550bc8d582b5d2ef2aaff0c83",
       "render_codex_home": false
     },
     {
-      "source": "skills/product-development/references/listen/journey-reconstruction.md",
-      "target": "skills/product-development/references/listen/journey-reconstruction.md",
+      "source": "skills/product-discovery-and-validation/references/listen/journey-reconstruction.md",
+      "target": "skills/product-discovery-and-validation/references/listen/journey-reconstruction.md",
       "sha256": "6f11a4dd3fff4e2766400852a10ec52dab4079b3a2f9f7c9f8c45545851ecb1e",
       "render_codex_home": false
     },
     {
-      "source": "skills/product-development/references/listen/lead-user-research.md",
-      "target": "skills/product-development/references/listen/lead-user-research.md",
+      "source": "skills/product-discovery-and-validation/references/listen/lead-user-research.md",
+      "target": "skills/product-discovery-and-validation/references/listen/lead-user-research.md",
       "sha256": "f7d2a004bcbfdb6e401b05a437ee4fee101eaa1e50b3e7315312e4864ae9311e",
       "render_codex_home": false
     },
     {
-      "source": "skills/product-development/references/listen/recent-situation-interview.md",
-      "target": "skills/product-development/references/listen/recent-situation-interview.md",
+      "source": "skills/product-discovery-and-validation/references/listen/recent-situation-interview.md",
+      "target": "skills/product-discovery-and-validation/references/listen/recent-situation-interview.md",
       "sha256": "b0a251114d4a58c870502c48cd1c3905eef526cda8511cbc1d6c374d2471361d",
       "render_codex_home": false
     },
     {
-      "source": "skills/product-development/references/refine/appetite-and-boundaries.md",
-      "target": "skills/product-development/references/refine/appetite-and-boundaries.md",
+      "source": "skills/product-discovery-and-validation/references/refine/appetite-and-boundaries.md",
+      "target": "skills/product-discovery-and-validation/references/refine/appetite-and-boundaries.md",
       "sha256": "18d30fc8934bd6e261cff841197ba757cb1dcfcae7d9ad9c892ddfeac7de01c6",
       "render_codex_home": false
     },
     {
-      "source": "skills/product-development/references/refine/end-to-end-walkthrough.md",
-      "target": "skills/product-development/references/refine/end-to-end-walkthrough.md",
+      "source": "skills/product-discovery-and-validation/references/refine/end-to-end-walkthrough.md",
+      "target": "skills/product-discovery-and-validation/references/refine/end-to-end-walkthrough.md",
       "sha256": "24ce92ee7fe8bb7b0ab9963999588bafb4993e3632f37513f22e0cdd36bcb791",
       "render_codex_home": false
     },
     {
-      "source": "skills/product-development/references/refine/investment-cost-estimate.md",
-      "target": "skills/product-development/references/refine/investment-cost-estimate.md",
+      "source": "skills/product-discovery-and-validation/references/refine/investment-cost-estimate.md",
+      "target": "skills/product-discovery-and-validation/references/refine/investment-cost-estimate.md",
       "sha256": "678b500e44c783446cdb7f31ada3cc01a2eb51f80af2a79c55cee07c499ac56c",
       "render_codex_home": false
     },
     {
-      "source": "skills/product-development/references/refine/pr-faq.md",
-      "target": "skills/product-development/references/refine/pr-faq.md",
+      "source": "skills/product-discovery-and-validation/references/refine/pr-faq.md",
+      "target": "skills/product-discovery-and-validation/references/refine/pr-faq.md",
       "sha256": "1e2c883c0beb42134023df0c62d03e71d5db4d44c9c39002bd485c5adbdef25e",
       "render_codex_home": false
     },
     {
-      "source": "skills/product-development/references/refine/risk-review.md",
-      "target": "skills/product-development/references/refine/risk-review.md",
+      "source": "skills/product-discovery-and-validation/references/refine/risk-review.md",
+      "target": "skills/product-discovery-and-validation/references/refine/risk-review.md",
       "sha256": "f4ff099ecfffa8f7fc2fda0eb127d212011e4f34b15afffd8ace1030d81d43c3",
       "render_codex_home": false
     },
     {
-      "source": "skills/product-development/references/refine/shared-understanding.md",
-      "target": "skills/product-development/references/refine/shared-understanding.md",
+      "source": "skills/product-discovery-and-validation/references/refine/shared-understanding.md",
+      "target": "skills/product-discovery-and-validation/references/refine/shared-understanding.md",
       "sha256": "81f2f575d1cfb7625a83868134d297f425fcd869ff9a6be4f49e4fcf47544bce",
       "render_codex_home": false
     },
     {
-      "source": "skills/product-development/references/test/experiment-selection.md",
-      "target": "skills/product-development/references/test/experiment-selection.md",
+      "source": "skills/product-discovery-and-validation/references/test/experiment-selection.md",
+      "target": "skills/product-discovery-and-validation/references/test/experiment-selection.md",
       "sha256": "15a412d69548466822b47194f8aa9e6f05f85b0077c27a2f750aed37c205a4ec",
       "render_codex_home": false
     },
     {
-      "source": "skills/product-development/references/test/test-and-iteration.md",
-      "target": "skills/product-development/references/test/test-and-iteration.md",
+      "source": "skills/product-discovery-and-validation/references/test/test-and-iteration.md",
+      "target": "skills/product-discovery-and-validation/references/test/test-and-iteration.md",
       "sha256": "7da58d1523a5a363a771f365cb81ce1fbca6c23462297b0ca99990e089121fd4",
       "render_codex_home": false
     },
     {
       "source": "skills/project-file-maintenance/SKILL.md",
       "target": "skills/project-file-maintenance/SKILL.md",
-      "sha256": "e15a9670486061174a3ce76eb0860b8521e48bbb5ccd1d91883ebe752026e9e2",
+      "sha256": "a440b11ea080d30180b72ee59548f6319adcc8ff95ffc05058ef5193b8954118",
+      "render_codex_home": false
+    },
+    {
+      "source": "skills/project-file-maintenance/agents/openai.yaml",
+      "target": "skills/project-file-maintenance/agents/openai.yaml",
+      "sha256": "b63e071a33e44af0f110b698e10a974e311a6c45d090c17103038ea74db05db2",
       "render_codex_home": false
     },
     {
@@ -606,129 +624,129 @@
       "render_codex_home": false
     },
     {
-      "source": "skills/system-reengineering/SKILL.md",
-      "target": "skills/system-reengineering/SKILL.md",
-      "sha256": "432823af45880c3853a339d9fc9045dfaea66724f3c2dd03517b1e5c2c349555",
+      "source": "skills/system-redesign-and-migration/SKILL.md",
+      "target": "skills/system-redesign-and-migration/SKILL.md",
+      "sha256": "d4240bfe7ca89539036d48ecd15e38d2f02b855355317abfb47734efe51f3c89",
       "render_codex_home": false
     },
     {
-      "source": "skills/system-reengineering/agents/openai.yaml",
-      "target": "skills/system-reengineering/agents/openai.yaml",
-      "sha256": "9c61518aa617b4eb2fc64422a5c50fdd062bbb797001463e351b2edbdc21f26e",
+      "source": "skills/system-redesign-and-migration/agents/openai.yaml",
+      "target": "skills/system-redesign-and-migration/agents/openai.yaml",
+      "sha256": "e0c2019f3b2d0397c6dcfa770a1a33836d3156e7e0a3c1db2c77c6a40d8e5c4f",
       "render_codex_home": false
     },
     {
-      "source": "skills/system-reengineering/references/research-basis.md",
-      "target": "skills/system-reengineering/references/research-basis.md",
+      "source": "skills/system-redesign-and-migration/references/research-basis.md",
+      "target": "skills/system-redesign-and-migration/references/research-basis.md",
       "sha256": "59631cf42b3e20fcf32a814b6658028789eede72ca29f21ecc5fa21152cca205",
       "render_codex_home": false
     },
     {
-      "source": "skills/system-reengineering/references/transition.md",
-      "target": "skills/system-reengineering/references/transition.md",
+      "source": "skills/system-redesign-and-migration/references/transition.md",
+      "target": "skills/system-redesign-and-migration/references/transition.md",
       "sha256": "8d07b994a2fc3fb984e7b2549b68859eedd4597dd81d2ffd3a8b8b3c8242821c",
       "render_codex_home": false
     },
     {
-      "source": "skills/system-reengineering/references/understand.md",
-      "target": "skills/system-reengineering/references/understand.md",
+      "source": "skills/system-redesign-and-migration/references/understand.md",
+      "target": "skills/system-redesign-and-migration/references/understand.md",
       "sha256": "50968e7794a54ef5d559263ad44b680a3c63b7fe541980ec8f084eac579a61ab",
       "render_codex_home": false
     },
     {
-      "source": "skills/system-reengineering/references/validation.md",
-      "target": "skills/system-reengineering/references/validation.md",
+      "source": "skills/system-redesign-and-migration/references/validation.md",
+      "target": "skills/system-redesign-and-migration/references/validation.md",
       "sha256": "560ce173a3360a0f99f61d955bbf95b96090a75cb75669e0d09737ec3497e8d4",
       "render_codex_home": false
     },
     {
-      "source": "skills/workflow-route-mapper/SKILL.md",
-      "target": "skills/workflow-route-mapper/SKILL.md",
-      "sha256": "5dcfa11b3251722e106fe73f71cb9d13b7bffe83290a5a87eebbe478efde1fc2",
+      "source": "skills/project-decision-map/SKILL.md",
+      "target": "skills/project-decision-map/SKILL.md",
+      "sha256": "948623f7c17f53ef96e7e0a6680a41c474878c8860487462dd520ec1c9782455",
       "render_codex_home": false
     },
     {
-      "source": "skills/workflow-route-mapper/agents/openai.yaml",
-      "target": "skills/workflow-route-mapper/agents/openai.yaml",
-      "sha256": "f368d93a8c119176dbbaaef53cf6ee7eb43578d0686de7a5aace752efcec61b8",
+      "source": "skills/project-decision-map/agents/openai.yaml",
+      "target": "skills/project-decision-map/agents/openai.yaml",
+      "sha256": "6d6c5693bf976b9be2b14d6bd7b5c09a0d6b6e4f768b6e9360c03c25892a1c71",
       "render_codex_home": false
     },
     {
-      "source": "skills/workflow-route-mapper/assets/探索进度面板.html",
-      "target": "skills/workflow-route-mapper/assets/探索进度面板.html",
+      "source": "skills/project-decision-map/assets/探索进度面板.html",
+      "target": "skills/project-decision-map/assets/探索进度面板.html",
       "sha256": "7e1e75ce73159f85d669717396624bf298c1c33c7c1f9dbc5c457999826b26e3",
       "render_codex_home": false
     },
     {
-      "source": "skills/workflow-route-mapper/references/process-view.md",
-      "target": "skills/workflow-route-mapper/references/process-view.md",
+      "source": "skills/project-decision-map/references/process-view.md",
+      "target": "skills/project-decision-map/references/process-view.md",
       "sha256": "86f8db2a1ae0001bc9742642875c05a46a424cfd4802a319bc6aeea82bad8a0a",
       "render_codex_home": false
     },
     {
-      "source": "skills/workflow-route-mapper/references/route-graph.md",
-      "target": "skills/workflow-route-mapper/references/route-graph.md",
+      "source": "skills/project-decision-map/references/route-graph.md",
+      "target": "skills/project-decision-map/references/route-graph.md",
       "sha256": "1ba15ec739d83578af0869130ce58df492df2831ab9fecbd352f6971691ac5ac",
       "render_codex_home": false
     },
     {
-      "source": "skills/workflow-route-mapper/references/sidebar-panel.md",
-      "target": "skills/workflow-route-mapper/references/sidebar-panel.md",
+      "source": "skills/project-decision-map/references/sidebar-panel.md",
+      "target": "skills/project-decision-map/references/sidebar-panel.md",
       "sha256": "9c916ec7eebd110e34f31026a8be415491806f26088bf181254465637524c16a",
       "render_codex_home": false
     },
     {
-      "source": "skills/workflow-route-mapper/references/work-record.md",
-      "target": "skills/workflow-route-mapper/references/work-record.md",
-      "sha256": "f9b23383a74892d0e95de76c9a9154cbcec92ef32644b8041f115660f8cda09f",
+      "source": "skills/project-decision-map/references/work-record.md",
+      "target": "skills/project-decision-map/references/work-record.md",
+      "sha256": "a4a81d3cf74ebb088892a8f33cc6ba1794d831e993a66a47fbe266a4972660e0",
       "render_codex_home": false
     },
     {
-      "source": "skills/workflow-route-mapper/scripts/start-panel.ps1",
-      "target": "skills/workflow-route-mapper/scripts/start-panel.ps1",
+      "source": "skills/project-decision-map/scripts/start-panel.ps1",
+      "target": "skills/project-decision-map/scripts/start-panel.ps1",
       "sha256": "d91cf09bf56ade308dd739e0ca86c46d67c311d77ef2d688b99772bed7677900",
       "render_codex_home": false
     },
     {
-      "source": "skills/workflow-state-distiller/SKILL.md",
-      "target": "skills/workflow-state-distiller/SKILL.md",
-      "sha256": "76249d156169fda232d234cff666f60f9ce0f7246c018ab074253f775c98e406",
+      "source": "skills/reassess-goals-and-assumptions/SKILL.md",
+      "target": "skills/reassess-goals-and-assumptions/SKILL.md",
+      "sha256": "624dbdf600927ed6c0d87ec0690caea0be4af65baec8a68ce0d72707e096bbb5",
       "render_codex_home": false
     },
     {
-      "source": "skills/workflow-state-distiller/agents/openai.yaml",
-      "target": "skills/workflow-state-distiller/agents/openai.yaml",
-      "sha256": "0d982c88a844b28828139e6c2277aae3acd61618e2f9ee256cbd03591be92c5f",
+      "source": "skills/reassess-goals-and-assumptions/agents/openai.yaml",
+      "target": "skills/reassess-goals-and-assumptions/agents/openai.yaml",
+      "sha256": "51375756f848f403cb5c8b9cfe8f7dd89db96cecfd1b05700659596c2578fded",
       "render_codex_home": false
     },
     {
-      "source": "skills/workflow-state-distiller/references/eval-cases.md",
-      "target": "skills/workflow-state-distiller/references/eval-cases.md",
-      "sha256": "14c9874df07aa53d91e8320423f359f461449044f512be0a082761b164d986d1",
+      "source": "skills/reassess-goals-and-assumptions/references/eval-cases.md",
+      "target": "skills/reassess-goals-and-assumptions/references/eval-cases.md",
+      "sha256": "7e8263af09c4a7f7038be070127d109c9b6d21ce3a0007fadf2b175fa4b6dfc3",
       "render_codex_home": false
     },
     {
-      "source": "skills/workflow-state-distiller/references/inquiry-methods.md",
-      "target": "skills/workflow-state-distiller/references/inquiry-methods.md",
+      "source": "skills/reassess-goals-and-assumptions/references/inquiry-methods.md",
+      "target": "skills/reassess-goals-and-assumptions/references/inquiry-methods.md",
       "sha256": "5294f2fe0656f3511b0e254602a389a26fd3fb1a48b4ed37fdaea2da9e7515f2",
       "render_codex_home": false
     },
     {
-      "source": "skills/workflow-state-distiller/references/project-context-and-understanding.md",
-      "target": "skills/workflow-state-distiller/references/project-context-and-understanding.md",
-      "sha256": "2e5c0b63453c58ad46eb14b9ef19452e5e12739ff44b3cabbcca11c264606b8f",
+      "source": "skills/reassess-goals-and-assumptions/references/project-context-and-understanding.md",
+      "target": "skills/reassess-goals-and-assumptions/references/project-context-and-understanding.md",
+      "sha256": "af39976ae3de4e1018e72fd8c411b7664f033577873ffe1945f24c0b4da0fe97",
       "render_codex_home": false
     },
     {
-      "source": "skills/xy-axis-thinking/SKILL.md",
-      "target": "skills/xy-axis-thinking/SKILL.md",
-      "sha256": "d970460809fc0c91eb64fae3602c2b699641166c04416597c070767978a23dc8",
+      "source": "skills/trace-causes-and-compare/SKILL.md",
+      "target": "skills/trace-causes-and-compare/SKILL.md",
+      "sha256": "4e63b6a865b96376e790b454c7ff4acfd49de2488f5d9af2a324c2ad1ceb8bf6",
       "render_codex_home": false
     },
     {
-      "source": "skills/xy-axis-thinking/agents/openai.yaml",
-      "target": "skills/xy-axis-thinking/agents/openai.yaml",
-      "sha256": "f25bb3a7f91ebfb754475e85231adcb146f237313f66a0be811c485f12503ad0",
+      "source": "skills/trace-causes-and-compare/agents/openai.yaml",
+      "target": "skills/trace-causes-and-compare/agents/openai.yaml",
+      "sha256": "01fc35ce5322c154f28de914461832179a2fd774ad22fc7dc4fcff7510278558",
       "render_codex_home": false
     },
     {
@@ -746,13 +764,13 @@
     {
       "source": "skills/playwright/SKILL.md",
       "target": "skills/playwright/SKILL.md",
-      "sha256": "ba5b46e86bd3c1057c12a4e1b1560fe4305195aa1a83113ddcddedb8d8950709",
+      "sha256": "43743920fc032bc7931975c687d777ac0ee5aa80488b9659fe1d79b55c3be5d9",
       "render_codex_home": false
     },
     {
       "source": "skills/playwright/agents/openai.yaml",
       "target": "skills/playwright/agents/openai.yaml",
-      "sha256": "fac547970fc64faa2aa337547687a10d0e08339a95ed98add6acd241c3561a4d",
+      "sha256": "3760278f2fa9453056e01b6e8da61c225a590dc0c214cc14c09bb68c56b3a864",
       "render_codex_home": false
     },
     {
@@ -788,13 +806,13 @@
     {
       "source": "skills/deep-research/SKILL.md",
       "target": "skills/deep-research/SKILL.md",
-      "sha256": "7834aee5d2b4ea8b8164fe40d533d1ecb3abacfe813c85f8c34725a5b32f82f2",
+      "sha256": "761cedbfb76c14471d7494ccc6fc2c19490d4bf0ae9f1962b27681b1ed1ff05a",
       "render_codex_home": false
     },
     {
       "source": "skills/deep-research/agents/openai.yaml",
       "target": "skills/deep-research/agents/openai.yaml",
-      "sha256": "8c67e6ad4b6955517828a9407c2cee8cfaeb60bd854f54802af2385f8ddd951e",
+      "sha256": "c66d88442577f9f9bcccf9235cac173fb9f9c32a65eadf0d959a65f33c3ed8a4",
       "render_codex_home": false
     },
     {
@@ -860,13 +878,13 @@
     {
       "source": "skills/book-translation-zh/SKILL.md",
       "target": "skills/book-translation-zh/SKILL.md",
-      "sha256": "53327ce83b3e23cebde130837543fa94e50151134be46930d9ebc0d49d339bd3",
+      "sha256": "279663cc5fd1af2341a8454c7ae0fc59e4876e056733f7167c58e2ea04543c8f",
       "render_codex_home": false
     },
     {
       "source": "skills/book-translation-zh/agents/openai.yaml",
       "target": "skills/book-translation-zh/agents/openai.yaml",
-      "sha256": "366bba6d387a03583582bcb6d9aac76f339e0a81a42542eeccd584a160e3903c",
+      "sha256": "e7d86fc4f415bf1261f7a14422fff1a758eb7be828946d2dc8923291471018d3",
       "render_codex_home": false
     },
     {
@@ -888,147 +906,147 @@
       "render_codex_home": false
     },
     {
-      "source": "skills/frontend-design/LICENSE.txt",
-      "target": "skills/frontend-design/LICENSE.txt",
+      "source": "skills/frontend-implementation/LICENSE.txt",
+      "target": "skills/frontend-implementation/LICENSE.txt",
       "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
       "render_codex_home": false
     },
     {
-      "source": "skills/frontend-design/LOCAL-DEPENDENCIES.md",
-      "target": "skills/frontend-design/LOCAL-DEPENDENCIES.md",
+      "source": "skills/frontend-implementation/LOCAL-DEPENDENCIES.md",
+      "target": "skills/frontend-implementation/LOCAL-DEPENDENCIES.md",
       "sha256": "c1f3d6c686c1b6e984d6a5f373dea96f86371bebe22ed4963576d1a1034973ee",
       "render_codex_home": false
     },
     {
-      "source": "skills/frontend-design/SKILL.md",
-      "target": "skills/frontend-design/SKILL.md",
-      "sha256": "ae3255fdd17663bd2fcb98f69dfea2e635aa0786e48a641016feb586d9a16da9",
+      "source": "skills/frontend-implementation/SKILL.md",
+      "target": "skills/frontend-implementation/SKILL.md",
+      "sha256": "3b60a9508a86e0b71eac3fafc19caff6215e6ca36936f0fa0d808b15b486fa11",
       "render_codex_home": false
     },
     {
-      "source": "skills/frontend-design/agents/openai.yaml",
-      "target": "skills/frontend-design/agents/openai.yaml",
-      "sha256": "4cde4cd94fc0586d8fad716d23ff107d838249e965ac00488d96020b10617705",
+      "source": "skills/frontend-implementation/agents/openai.yaml",
+      "target": "skills/frontend-implementation/agents/openai.yaml",
+      "sha256": "b691ecb06e23a50fdd60caf0fed85939a03c9945f81f1b9ab6ff513d2cebf104",
       "render_codex_home": false
     },
     {
-      "source": "skills/frontend-design/assets/design-comparison.html",
-      "target": "skills/frontend-design/assets/design-comparison.html",
+      "source": "skills/frontend-implementation/assets/design-comparison.html",
+      "target": "skills/frontend-implementation/assets/design-comparison.html",
       "sha256": "c079574ec017eaa98c3c9913b1584a40f6548f5f9726e0dc571ef35107cdb9fc",
       "render_codex_home": false
     },
     {
-      "source": "skills/frontend-design/references/accessibility-interaction.md",
-      "target": "skills/frontend-design/references/accessibility-interaction.md",
+      "source": "skills/frontend-implementation/references/accessibility-interaction.md",
+      "target": "skills/frontend-implementation/references/accessibility-interaction.md",
       "sha256": "cb904c54d30efd5c488ab2d95b740eda2e70af37e8b759c2705aa52d6610c89b",
       "render_codex_home": false
     },
     {
-      "source": "skills/frontend-design/references/claude-design-license.txt",
-      "target": "skills/frontend-design/references/claude-design-license.txt",
+      "source": "skills/frontend-implementation/references/claude-design-license.txt",
+      "target": "skills/frontend-implementation/references/claude-design-license.txt",
       "sha256": "fdf23b3cd11db99ef6f9ffef9275522e14965c9af2c502df4217d1bd82c6255b",
       "render_codex_home": false
     },
     {
-      "source": "skills/frontend-design/references/claude-design-sources.md",
-      "target": "skills/frontend-design/references/claude-design-sources.md",
-      "sha256": "21a286fd9dab8321dc5799aa2e080a1584db52ffd3c1327685e72791734d10c7",
+      "source": "skills/frontend-implementation/references/claude-design-sources.md",
+      "target": "skills/frontend-implementation/references/claude-design-sources.md",
+      "sha256": "72eeb4ea37cfed87cddf27d282079cabb0d87d8ae100edbcfe1742a5a5a36b14",
       "render_codex_home": false
     },
     {
-      "source": "skills/frontend-design/references/design-handoff.md",
-      "target": "skills/frontend-design/references/design-handoff.md",
-      "sha256": "facfa3f2dc817d29d9fd17b98e9552257149a33d5a94217895b03c2eff83481d",
+      "source": "skills/frontend-implementation/references/design-handoff.md",
+      "target": "skills/frontend-implementation/references/design-handoff.md",
+      "sha256": "4882d3bfa07bb13017a77f17a0255a1d7718e7d6a11774a69816c5c777a1473e",
       "render_codex_home": false
     },
     {
-      "source": "skills/frontend-design/references/design-motion.md",
-      "target": "skills/frontend-design/references/design-motion.md",
+      "source": "skills/frontend-implementation/references/design-motion.md",
+      "target": "skills/frontend-implementation/references/design-motion.md",
       "sha256": "1880712e87e31c2dd7b064a24ee5543c179fe73cdbb0c946a199e6dbbbc19e72",
       "render_codex_home": false
     },
     {
-      "source": "skills/frontend-design/references/design-resource-library.md",
-      "target": "skills/frontend-design/references/design-resource-library.md",
+      "source": "skills/frontend-implementation/references/design-resource-library.md",
+      "target": "skills/frontend-implementation/references/design-resource-library.md",
       "sha256": "e255170db67b6f6a0f4932a8c173c889242b3af3e26984da170d97b10881ebbb",
       "render_codex_home": false
     },
     {
-      "source": "skills/frontend-design/references/form-workflows.md",
-      "target": "skills/frontend-design/references/form-workflows.md",
+      "source": "skills/frontend-implementation/references/form-workflows.md",
+      "target": "skills/frontend-implementation/references/form-workflows.md",
       "sha256": "361979403845d1965b106cee67823bc4bbc8ef1dc4f39f09ad3062fd940d3a2d",
       "render_codex_home": false
     },
     {
-      "source": "skills/frontend-design/references/information-visualization.md",
-      "target": "skills/frontend-design/references/information-visualization.md",
+      "source": "skills/frontend-implementation/references/information-visualization.md",
+      "target": "skills/frontend-implementation/references/information-visualization.md",
       "sha256": "0167caafef03fcfaa4c7e1748d9c285fdbf425c8bf55ee47d29a8f751dd30a32",
       "render_codex_home": false
     },
     {
-      "source": "skills/frontend-design/references/interface-copy.md",
-      "target": "skills/frontend-design/references/interface-copy.md",
+      "source": "skills/frontend-implementation/references/interface-copy.md",
+      "target": "skills/frontend-implementation/references/interface-copy.md",
       "sha256": "10eb89834b5d63fd61935cd079f09ffce0fa9818a07ef0783614808c007a6591",
       "render_codex_home": false
     },
     {
-      "source": "skills/frontend-design/references/motion-verification.md",
-      "target": "skills/frontend-design/references/motion-verification.md",
+      "source": "skills/frontend-implementation/references/motion-verification.md",
+      "target": "skills/frontend-implementation/references/motion-verification.md",
       "sha256": "ad6590f7666036e856ab6523d1457e8969c87dd319d51a7c6727bed19061a53f",
       "render_codex_home": false
     },
     {
-      "source": "skills/frontend-design/references/runtime-quality.md",
-      "target": "skills/frontend-design/references/runtime-quality.md",
+      "source": "skills/frontend-implementation/references/runtime-quality.md",
+      "target": "skills/frontend-implementation/references/runtime-quality.md",
       "sha256": "1f367ae46fbefcf491452f0c82fa57615246922cc027c37e5cab34dfe16b7f55",
       "render_codex_home": false
     },
     {
-      "source": "skills/frontend-design/references/visual-production.md",
-      "target": "skills/frontend-design/references/visual-production.md",
-      "sha256": "4827be146ace21a1ac6bd6c7ba70d8446245f7022f85cc8be91500b657018e52",
+      "source": "skills/frontend-implementation/references/visual-production.md",
+      "target": "skills/frontend-implementation/references/visual-production.md",
+      "sha256": "fd563c48205723d269c395d43be33bdb32e956383d00b1133a258f82940a1388",
       "render_codex_home": false
     },
     {
-      "source": "skills/frontend-design/references/visual-reconstruction.md",
-      "target": "skills/frontend-design/references/visual-reconstruction.md",
+      "source": "skills/frontend-implementation/references/visual-reconstruction.md",
+      "target": "skills/frontend-implementation/references/visual-reconstruction.md",
       "sha256": "81482faa437d454600b65305894daac5507d113094567a57226ab3e72059549d",
       "render_codex_home": false
     },
     {
-      "source": "skills/frontend-design/references/workspace-interactions.md",
-      "target": "skills/frontend-design/references/workspace-interactions.md",
+      "source": "skills/frontend-implementation/references/workspace-interactions.md",
+      "target": "skills/frontend-implementation/references/workspace-interactions.md",
       "sha256": "0dfa0fc2c0e8c760dc96b9ccebd97c5c1b2476f251ebfcd2f49f6b0c97122444",
       "render_codex_home": false
     },
     {
-      "source": "skills/frontend-design/scripts/LICENSE.stageshow",
-      "target": "skills/frontend-design/scripts/LICENSE.stageshow",
+      "source": "skills/frontend-implementation/scripts/LICENSE.stageshow",
+      "target": "skills/frontend-implementation/scripts/LICENSE.stageshow",
       "sha256": "f9420246652580af24aa2bc48531c17f0f377b064bc7ea218afeb983923ef643",
       "render_codex_home": false
     },
     {
-      "source": "skills/frontend-design/scripts/motion-capture.mjs",
-      "target": "skills/frontend-design/scripts/motion-capture.mjs",
+      "source": "skills/frontend-implementation/scripts/motion-capture.mjs",
+      "target": "skills/frontend-implementation/scripts/motion-capture.mjs",
       "sha256": "5fd6a3a53f12e6e5d3d7bee57767091003889c6ae8455cadd2519d699d087df6",
       "render_codex_home": false
     },
     {
-      "source": "skills/markitdown-files/LOCAL-DEPENDENCIES.md",
-      "target": "skills/markitdown-files/LOCAL-DEPENDENCIES.md",
+      "source": "skills/extract-text-with-markitdown/LOCAL-DEPENDENCIES.md",
+      "target": "skills/extract-text-with-markitdown/LOCAL-DEPENDENCIES.md",
       "sha256": "ea6d2c10cb34be991b611d6ae5ee859dae55ef671781321f2afb41e634a93cfc",
       "render_codex_home": false
     },
     {
-      "source": "skills/markitdown-files/SKILL.md",
-      "target": "skills/markitdown-files/SKILL.md",
-      "sha256": "7b417e46fe5319aa6fc6d47a22128505fd1c899d50b0603bc7a42ce46d11aabf",
+      "source": "skills/extract-text-with-markitdown/SKILL.md",
+      "target": "skills/extract-text-with-markitdown/SKILL.md",
+      "sha256": "770914a2eba9c1e025e3292159df9cc0e4a765b6b6fa3a8b519a28f60328e375",
       "render_codex_home": false
     },
     {
-      "source": "skills/markitdown-files/agents/openai.yaml",
-      "target": "skills/markitdown-files/agents/openai.yaml",
-      "sha256": "78d6b10a6ad003364d64d4e321e7cf0dff1cc1c09d052b96c758cb52e04863bc",
+      "source": "skills/extract-text-with-markitdown/agents/openai.yaml",
+      "target": "skills/extract-text-with-markitdown/agents/openai.yaml",
+      "sha256": "68ead0100e8c9070b658e963e034686b9158af3b84cf61b0cfd2f71efbe1bc1e",
       "render_codex_home": false
     },
     {
@@ -1040,7 +1058,13 @@
     {
       "source": "skills/teach-and-explain/SKILL.md",
       "target": "skills/teach-and-explain/SKILL.md",
-      "sha256": "28c6dceeced90d438a63d71976757c8a5e7f2aedc7d4dc49399bf5406b8c73b0",
+      "sha256": "0f59e542fb68efa91911f223cadcefb4079ae00d5b11bd9a9b166f4f177888cd",
+      "render_codex_home": false
+    },
+    {
+      "source": "skills/teach-and-explain/agents/openai.yaml",
+      "target": "skills/teach-and-explain/agents/openai.yaml",
+      "sha256": "2a137f6e69a5cf2bf2815f5295e42caf5398a1c096a10b3d62d4cb9735e93864",
       "render_codex_home": false
     },
     {
@@ -1070,7 +1094,7 @@
     {
       "source": "skills/teach-and-explain/references/learning-design.md",
       "target": "skills/teach-and-explain/references/learning-design.md",
-      "sha256": "74458e411f0fb011e3c2f41281583a514f6e2ac8b0d4637054a771980ef2d9e2",
+      "sha256": "05a0e7b4fc89d6a58f292f043c34d7d7291af4890204b0faab272d4ec971534d",
       "render_codex_home": false
     },
     {
@@ -1106,13 +1130,13 @@
     {
       "source": "skills/write-instructions-zh/SKILL.md",
       "target": "skills/write-instructions-zh/SKILL.md",
-      "sha256": "49681aa40dee9096cf180d851d14b9510acc93590ddc8ff69716b790610e7545",
+      "sha256": "6160149723542964a03b3575329ad52e5b2fceb2ba1866a105b86dc33f2dc8df",
       "render_codex_home": false
     },
     {
       "source": "skills/write-instructions-zh/agents/openai.yaml",
       "target": "skills/write-instructions-zh/agents/openai.yaml",
-      "sha256": "09f5d65e46e936a2e998edc86e6701465087ec8988469af01f7f12b9d142a047",
+      "sha256": "e906e978013d79018ccb3bc4b97446314bb2a468e095c60121a60852f2396572",
       "render_codex_home": false
     },
     {
@@ -1148,7 +1172,13 @@
     {
       "source": "skills/writing-zh/SKILL.md",
       "target": "skills/writing-zh/SKILL.md",
-      "sha256": "6baa119c7d35d73e7f4a688eac67b27a2a88ba3c9a3008073bb799d3b825cf03",
+      "sha256": "c8e552363234b2eb85bdd1eae1660a3cce12898c5e8a08acaff58e3de6f6b047",
+      "render_codex_home": false
+    },
+    {
+      "source": "skills/writing-zh/agents/openai.yaml",
+      "target": "skills/writing-zh/agents/openai.yaml",
+      "sha256": "02e6bdf051b1c25ddb0edb1eed2bd18f1efc4b0fa80a1aa53a9c06931da49e3e",
       "render_codex_home": false
     },
     {

@@ -33,6 +33,22 @@ python tools/build_harness.py deepseek-harness --components skills --mode migrat
 
 选择中含未验证组件，整个选择仍只生成预览候选；先缩小选择，不手改 `deployment_ready`。同步器也核对组件验证范围。验证证据与宿主加载边界见 [验证记录](docs/SYNC-VERIFICATION.md)。组件可安装表示该范围能够独立部署，不表示整个体系已经迁移完成。
 
+## 从旧版升级时核对名称
+
+以下 Skill 的目录和调用名一起改了。同步器会保留清单以外的目录。先在候选清单里确认本次安装包含哪些组，再对照下表核实旧目录中的本地修改和私有资料。保留旧版备份，将需要的私有资料随同一组迁到新位置。核对新入口和调用方后，把对应旧目录移出宿主的 Skill 搜索范围，避免同时加载两个版本。宿主保留的组沿用本地配置。
+
+| 原调用名 | 现调用名 |
+| --- | --- |
+| `company-research-brief` | `company-research` |
+| `frontend-design` | `frontend-implementation` |
+| `image-art-direction` | `art-direction-and-review` |
+| `markitdown-files` | `extract-text-with-markitdown` |
+| `product-development` | `product-discovery-and-validation` |
+| `system-reengineering` | `system-redesign-and-migration` |
+| `workflow-route-mapper` | `project-decision-map` |
+| `workflow-state-distiller` | `reassess-goals-and-assumptions` |
+| `xy-axis-thinking` | `trace-causes-and-compare` |
+
 ## 查看差异
 
 ```sh

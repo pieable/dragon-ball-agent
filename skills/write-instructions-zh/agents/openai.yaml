@@ -1,4 +1,4 @@
 interface:
-  display_name: "提示词与规则编写"
-  short_description: "创建、恢复、精简和审查提示词与长期规则"
-  default_prompt: "使用 $write-instructions-zh 创建或保真修改提示词，用目的、背景、行动、结果和边界还原用户愿景。"
+  display_name: "提示词与 Agent 规则编写"
+  short_description: "核实规则的原意与加载位置，改写指令并用真实任务验证效果"
+  default_prompt: "使用 $write-instructions-zh 按实际任务改写这份指令，保留有效约定，核对执行者能否读到并正确采用。"

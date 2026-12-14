@@ -1,0 +1,4 @@
+interface:
+  display_name: "原理讲解与方法教学"
+  short_description: "从用户熟悉的例子讲清原理，换个情境演示怎样独立判断"
+  default_prompt: "使用 $teach-and-explain 用我手头的例子讲清这个原理，再换一个条件，演示判断会怎样变化。"

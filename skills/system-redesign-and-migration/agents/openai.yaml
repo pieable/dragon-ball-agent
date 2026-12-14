@@ -1,0 +1,4 @@
+interface:
+  display_name: "系统改造与迁移"
+  short_description: "追查旧系统与创作工程的依赖，验证改造能否保住成果并减少返工"
+  default_prompt: "使用 $system-redesign-and-migration 追查反复打补丁的原因，比较局部改造和替换方案，说明如何保留有效成果。"

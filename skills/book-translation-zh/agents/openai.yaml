@@ -1,4 +1,4 @@
 interface:
-  display_name: "中文书籍翻译"
-  short_description: "把完整外文书翻译成自然的现代中文 EPUB"
-  default_prompt: "使用 $book-translation-zh 把这本书翻译成自然、准确并排版完整的简体中文 EPUB。"
+  display_name: "整书翻译与中文 EPUB 制作"
+  short_description: "用样章校准文风，统一术语，逐章核对译文并制作中文 EPUB"
+  default_prompt: "使用 $book-translation-zh 把这本书译成自然的简体中文，保留原书的章节和注释，交付可连续阅读的 EPUB。"

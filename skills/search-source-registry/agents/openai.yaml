@@ -1,4 +1,4 @@
 interface:
-  display_name: "搜索来源注册表"
-  short_description: "按主张判断信源等级，选择搜索入口并报告覆盖缺口"
-  default_prompt: "先把问题拆成可核验主张，按主张判断信源等级，选择最接近原始记录的入口，再报告证据和覆盖缺口。"
+  display_name: "检索入口与信源选择"
+  short_description: "根据待核实的主张选择原始来源，说明检索覆盖范围和证据缺口"
+  default_prompt: "使用 $search-source-registry 为这个问题选择合适的检索入口，说明每类来源能证明什么以及还缺哪些材料。"
