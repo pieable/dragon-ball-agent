@@ -5,7 +5,7 @@
     {
       "source": "core/work-principles.md",
       "target": "AGENTS.md",
-      "sha256": "c1c84499a987e9af1fbc605eeb956f21216a4d86eed1b34259d4b2ca7a8f15f7",
+      "sha256": "210487cecc982e970b5c5d26af9a5eb0eec6280cd844695e6db7f53743741724",
       "render_codex_home": false,
       "render_policy": true,
       "policy_fragment": "adapters/codex/local-file-inspection.md",
@@ -1154,7 +1154,7 @@
     {
       "source": "skills/write-instructions-zh/references/codex-prompt-assembly.md",
       "target": "skills/write-instructions-zh/references/codex-prompt-assembly.md",
-      "sha256": "dded86be4173e39ba66e9765d4be25ff721e9cd6b660b2557d57e9f45dfe6c6b",
+      "sha256": "4f09b00d8adc4178a0747fa0233cd6b21dc495b673a087b33d110c4bf1647fba",
       "render_codex_home": false
     },
     {
