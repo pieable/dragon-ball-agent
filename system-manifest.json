@@ -1192,6 +1192,18 @@
       "target": "skills/writing-zh/samples/index.md",
       "sha256": "cfab1ea216cf5d4afb7e90ec536eb0e2498c085e89410cb3029e2bf32602245f",
       "render_codex_home": false
+    },
+    {
+      "source": "skills/character-profile-builder/SKILL.md",
+      "target": "skills/character-profile-builder/SKILL.md",
+      "sha256": "2d05a8082b68d37c614b24091291906a28eb150fcc4d6b57a9b6c5b1f093d7e1",
+      "render_codex_home": false
+    },
+    {
+      "source": "skills/character-profile-builder/agents/openai.yaml",
+      "target": "skills/character-profile-builder/agents/openai.yaml",
+      "sha256": "90b454123909d78919dd4d22b97daab2b6daaec669ecb762606ffbd2d626b3c7",
+      "render_codex_home": false
     }
   ],
   "unmigrated_components": [

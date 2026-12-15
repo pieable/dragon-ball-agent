@@ -1,0 +1,4 @@
+interface:
+  display_name: "人物塑造与角色档案"
+  short_description: "从选择和关系看出人物性格，用不同处境的对白检验角色是否鲜活可信"
+  default_prompt: "请用 $character-profile-builder 整理这个人物，保留已定事实，补足影响选择的细节，用简短对白示范他在不同关系里的说话方式。"
