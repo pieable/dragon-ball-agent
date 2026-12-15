@@ -410,7 +410,7 @@
     {
       "source": "skills/art-direction-and-review/SKILL.md",
       "target": "skills/art-direction-and-review/SKILL.md",
-      "sha256": "68fac7dda21cbb3b63cc5cd91d731c5e0b524bccd22185f8dc95d1412eafbf42",
+      "sha256": "96d1a6c741e25f23796fd78e788b1ec5da19569ccdea3ad7506d1b77c76a6973",
       "render_codex_home": false
     },
     {
@@ -434,7 +434,7 @@
     {
       "source": "skills/art-direction-and-review/references/image-to-web.md",
       "target": "skills/art-direction-and-review/references/image-to-web.md",
-      "sha256": "1a3997d34ffee3fd45de27f5f7207e68072bbe92ef77e95c203937594bffd502",
+      "sha256": "d550b667c629bcbd9c7f737b974bd6baebf12c841a86238776585b206f5917c1",
       "render_codex_home": false
     },
     {
@@ -590,7 +590,7 @@
     {
       "source": "skills/product-discovery-and-validation/references/refine/shared-understanding.md",
       "target": "skills/product-discovery-and-validation/references/refine/shared-understanding.md",
-      "sha256": "3c4726febcc9f386485749d04de8a829a70a6fa6ec89e38fcd346e217610ca2b",
+      "sha256": "cdf537aa057355a2fa2afb77fd8394afa2ee368208720a42674d10efb1d8374a",
       "render_codex_home": false
     },
     {
@@ -920,13 +920,13 @@
     {
       "source": "skills/frontend-implementation/SKILL.md",
       "target": "skills/frontend-implementation/SKILL.md",
-      "sha256": "b537339170141393614e5493063b6d6b8600dd35717480020891589b20e4db23",
+      "sha256": "46bd414d482fa8ac9a3215266b5bf047026fd6c45485dabaf41134b7a3752406",
       "render_codex_home": false
     },
     {
       "source": "skills/frontend-implementation/agents/openai.yaml",
       "target": "skills/frontend-implementation/agents/openai.yaml",
-      "sha256": "b691ecb06e23a50fdd60caf0fed85939a03c9945f81f1b9ab6ff513d2cebf104",
+      "sha256": "04e87306a83317d2a4161d1395782e1b70ec5dde185e16b63b81b689ec5b9084",
       "render_codex_home": false
     },
     {
@@ -956,7 +956,7 @@
     {
       "source": "skills/frontend-implementation/references/design-handoff.md",
       "target": "skills/frontend-implementation/references/design-handoff.md",
-      "sha256": "c70ebb836d3abda7a85bdc54eec6591eab730bb9a855c13a190a7433d7e3adc0",
+      "sha256": "43f0311b03663fe944b65b047cb1962c723e5e97d2fd98e0f0b0460815b9d8cd",
       "render_codex_home": false
     },
     {
@@ -968,7 +968,7 @@
     {
       "source": "skills/frontend-implementation/references/design-resource-library.md",
       "target": "skills/frontend-implementation/references/design-resource-library.md",
-      "sha256": "e255170db67b6f6a0f4932a8c173c889242b3af3e26984da170d97b10881ebbb",
+      "sha256": "eda5172683bcf7ab1d281d414e6e5b769b8f9db1d8feb2c87250103e0f9cf40f",
       "render_codex_home": false
     },
     {
@@ -984,27 +984,21 @@
       "render_codex_home": false
     },
     {
-      "source": "skills/frontend-implementation/references/interface-copy.md",
-      "target": "skills/frontend-implementation/references/interface-copy.md",
-      "sha256": "10eb89834b5d63fd61935cd079f09ffce0fa9818a07ef0783614808c007a6591",
-      "render_codex_home": false
-    },
-    {
       "source": "skills/frontend-implementation/references/motion-verification.md",
       "target": "skills/frontend-implementation/references/motion-verification.md",
-      "sha256": "ad6590f7666036e856ab6523d1457e8969c87dd319d51a7c6727bed19061a53f",
+      "sha256": "ae8aa683dfc954bd5aa1d1823b8a4748e8ade038264a37a7a7453bf8e2ed80ef",
       "render_codex_home": false
     },
     {
       "source": "skills/frontend-implementation/references/runtime-quality.md",
       "target": "skills/frontend-implementation/references/runtime-quality.md",
-      "sha256": "1f367ae46fbefcf491452f0c82fa57615246922cc027c37e5cab34dfe16b7f55",
+      "sha256": "258fe5d7309629baa8a786c70c3d99e63716755d9be6ef11766d644dd5ca4a63",
       "render_codex_home": false
     },
     {
       "source": "skills/frontend-implementation/references/visual-production.md",
       "target": "skills/frontend-implementation/references/visual-production.md",
-      "sha256": "0cb9728bf632c838ff3de9854facd7d4bccc895037f8bdea6b152c6a1b9a015b",
+      "sha256": "96399630351cb1f520e90c2cf6283b1521aa2b713c6beb9844e2f85d4b39ca00",
       "render_codex_home": false
     },
     {
@@ -1190,7 +1184,7 @@
     {
       "source": "skills/writing-zh/references/interface-copy.md",
       "target": "skills/writing-zh/references/interface-copy.md",
-      "sha256": "940d9b80b2055ef03206c8ef7049f182b4964a47cc163ebcaa7e19b87b11e4f9",
+      "sha256": "949f037bc6b57325375416cca9547538b89e6a9f226e37322c4867125ee14e69",
       "render_codex_home": false
     },
     {
