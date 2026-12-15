@@ -1196,13 +1196,19 @@
     {
       "source": "skills/character-profile-builder/SKILL.md",
       "target": "skills/character-profile-builder/SKILL.md",
-      "sha256": "2d05a8082b68d37c614b24091291906a28eb150fcc4d6b57a9b6c5b1f093d7e1",
+      "sha256": "5c1aed74e9b3590b9d009f460674a17cf2320e286898d52feb12e62e79c1caff",
       "render_codex_home": false
     },
     {
       "source": "skills/character-profile-builder/agents/openai.yaml",
       "target": "skills/character-profile-builder/agents/openai.yaml",
-      "sha256": "90b454123909d78919dd4d22b97daab2b6daaec669ecb762606ffbd2d626b3c7",
+      "sha256": "baf407a5ab210f31cb7b597f1d10c56241a7192b5635f1c1ffc2c82de400e261",
+      "render_codex_home": false
+    },
+    {
+      "source": "skills/character-profile-builder/references/个人调查报告表格.md",
+      "target": "skills/character-profile-builder/references/个人调查报告表格.md",
+      "sha256": "a7ec1854c8a97379094a4c537a1fc2b97ff1082b7db6bd5bb8c33f968b954b3f",
       "render_codex_home": false
     }
   ],
