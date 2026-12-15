@@ -1196,7 +1196,7 @@
     {
       "source": "skills/character-profile-builder/SKILL.md",
       "target": "skills/character-profile-builder/SKILL.md",
-      "sha256": "5c1aed74e9b3590b9d009f460674a17cf2320e286898d52feb12e62e79c1caff",
+      "sha256": "492878f955c796c9e40f7db35127bb70c61b2634fad1ca65dd710148d9323d0c",
       "render_codex_home": false
     },
     {
@@ -1208,7 +1208,7 @@
     {
       "source": "skills/character-profile-builder/references/个人调查报告表格.md",
       "target": "skills/character-profile-builder/references/个人调查报告表格.md",
-      "sha256": "a7ec1854c8a97379094a4c537a1fc2b97ff1082b7db6bd5bb8c33f968b954b3f",
+      "sha256": "5e98049a434212ec9e8a4f9d7096d25e5da3cee7708a760ef7da219433862e55",
       "render_codex_home": false
     }
   ],
