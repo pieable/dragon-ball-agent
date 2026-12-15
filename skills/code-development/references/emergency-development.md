@@ -1,59 +1,36 @@
 # 应急开发与事后整治
 
-发生真实中断或损失迫近时，优先恢复最低可用能力。用户明确要求紧急限时恢复或补齐必需能力时，也按此处理。普通交付期限不触发应急模式。先核实授权和数据兼容性，防止严重副作用。紧急使用结束后补齐回归和评审，撤掉权宜措施或完成正式修复。
+真实中断、损失迫近，或用户明确要求限时恢复/补齐必需能力时，优先恢复最低可用结果。普通期限不构成应急。先核实授权、当前版本和数据兼容性。紧急使用结束后补验证、评审，并撤掉权宜措施或完成正式修复。
 
-## 选择能最快取得结果的办法
+## 恢复当前结果
 
-先从真实失败、急需结果和当前运行状态判断最能缩短不可用时间的动作。已有开关、正常版本或局部修正能恢复就直接用，不为了“修代码”先建新机制；局部补丁、临时脚本、直接实现或人工衔接也可作为明确应急结果，须可辨认能力损失与适用条件。
+沿真实失败和运行状态选择最快有效动作。已有开关、可用版本或局部修正能恢复时直接使用，不为“修代码”先造机制。补丁、脚本或人工衔接都可作为应急结果，但须说明能力损失、适用条件和撤销方式。
 
-回退须区分代码、配置与持久状态：新版若已写入旧版不能读的数据，或发生迁移、对外提交等副作用，单退旧代码可能更坏。只查会改变当下选择的状态与兼容事实，在可行回退、兼容补丁或局部前向修复中选择；恢复入口和撤销方法须对应现场实际版本，不抄未核验的通用命令。
+回退时分别检查代码、配置与持久状态。若新版写入旧版不可读的数据，或已有迁移、对外提交等副作用，单退代码可能造成更大损害。只查会改变选择的兼容事实，再决定回退、兼容修复或局部前向修复。恢复命令须对应现场版本。持续运行会损坏数据时，先停受影响写入。
 
-是否临时硬编码或复制逻辑，只取决于能否更快取得当前结果。不要为了迎合“应急”把简单修复写乱，也不要为了未来通用性延误当下可用。
+用急需输入从实际入口操作一次，核对结果和关键状态。完整回归可后置，但未跑的部分不能算通过。动作结果未查清前，不重复提交、重启或部署。由一名恢复负责人维护当前版本、正在执行的动作和下一判断点。
 
-若现场继续运行会持续损坏用户数据，先停止受影响的写入可能比维持进程更有用。
+## 交接与整治
 
-## 最短验证与协作
+沿用现有 issue 或运行记录，动作后记下关键变化，并引用命令、diff、日志或部署输出。交接应让接手者知道当前入口加载的版本/配置、是否恢复、尝试及结果、仍生效的临时改动和代价、回退办法，以及未完成的调查/验证、负责人和完成条件。不要把历史输出堆给接手者代替当前状态。
 
-用当前急需的输入从实际入口办一次，核对最终结果与关键状态。完整回归和结构评审可以并行或后置。交接时说明临时改动、回退办法和欠缺的检查。未验证的部分不能计为通过。
+按真实使用结果和故障相关运行周期判断恢复，不设统一观察时长。进入维护窗口后：
 
-恢复负责人掌握当前有效版本、在执行动作和下一判断点；同一运行状态由明确执行者维护，其他人可独立取证、验证或记事。动作结果不清时先观察实际状态，尤其避免重复提交、重启或部署。
+- 核实根因、正式来源与现场差异。
+- 决定撤销措施、正规化补丁、继续调查或补验证，并按复发风险和维护成本安排。
+- 完成必要修复、关键反例回归与评审，再从正常入口验证，防止启动或发布覆盖仍有效的热修。
+- 更新遗留项去向和证据。未完成事项保留在项目入口，写明责任人和可检验结果，不能只留“TODO优化”。
 
-现场协调随团队大小缩放，不在个人项目上强设企业式指挥、沟通和规划职位。
+“下线后”通常指本轮使用结束或合适的停机窗口，不必等软件永久退役。不要因代码曾是临时方案就全部重写，也不要擅自创建新的调度任务。个人项目只保留实际需要的协调。
 
-## 记录要能帮助下一次行动
+## 方法来源
 
-复用项目现有工作记录或 issue，把当前有效状态放在易找位置。动作后立即追加关键变化，只有必须先保留的短暂证据和恢复点才在动作前取得；用短句或一行时间线直接引用现成命令、diff、日志和部署输出，不要求逐项填表或重整已自动记录的信息。
+以下资料支持先恢复运行、清晰交接、检查回退兼容并安排可验证的事后行动。大型组织的角色、SLA、审批和发布设施只在相应环境使用。限时补能力是按用户目标借用事故缓解方法。
 
-交接须确认对方掌握当前有效状态而不只是发一长串历史输出，记录可粗糙但应答清：
-
-- 现在从哪个入口运行，加载了哪个版本、配置和临时开关，急需结果是否已恢复。
-- 尝试了什么、为何尝试、观察到什么，哪些已撤销，哪些仍在生效。
-- 临时补丁或绕行位于哪里，依赖和代价是什么，怎样回退或停用。
-- 尚欠哪些根因调查、验证和结构修复，由谁在什么窗口接续，什么结果算处理完成。
-
-## 恢复与整治分开完成
-
-以实际使用结果和故障相关运行周期判断恢复，不强设统一观察分钟数；恢复后停止扩大临时措施，保留必要观察。
-
-程序停本轮运行、活动结束或进入可维护窗口时，接续整治：
-
-1. 根据现场记录核实原因与实际改动，找出正式来源与现场状态的差异。
-2. 将遗留项分成应撤措施、需正规化补丁、尚未修复原因与未完成验证，按复发风险和维护成本安排。
-3. 在适当位置完成结构修复、关键反例回归和必要评审，重新从正常入口验证，防止下次启动或发布覆盖有效热修。
-4. 更新临时项去向与证据，说明哪些已解决、哪些作为正式方案保留及理由，哪些仍未完成。
-
-用户说“下线后”通常指本轮使用结束或合适停机窗口，不必等到软件永久退役。
-
-线上继续运行期间，未完成整治留在已有项目入口，不能靠一个“TODO优化”结案；整治按实际风险和收益处理，不因曾是临时代码就全部重写，也不擅自创建新的调度任务。
-
-## 方法来源与适用条件
-
-2026-11-09核查以下一手资料。大型组织的角色、SLA、审批层级和发布设施仅在其适用环境使用，不作为个人AI开发的通用前置；把事故缓解方法用于限时补能力是结合用户目标的方法综合。
-
-- [Google SRE：Effective Troubleshooting — Triage](https://sre.google/sre-book/effective-troubleshooting/)：先止血、恢复尽可能好的运行状态，再完成根因调查，保留必要证据。
-- [Google SRE：Managing Incidents](https://sre.google/sre-book/managing-incidents/)：现场修改责任、可用的实时记录与明确交接，支持事后查证。
-- [Azure：Emergency SDP protocols](https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/safe-deployments#emergency-sdp-protocols)：紧急时压缩或调整部分质量与测试门，将后置检查尽快旁路补跑，沿用真实授权。
-- [AWS：Ensuring rollback safety during deployments](https://builder.aws.com/content/3F04j2yRAAMBuPSPs50xwXZqg01/ensuring-rollback-safety-during-deployments)：旧代码与新状态可能不兼容，回退需要检查数据和协议条件。
-- [AWS：Stage 5 — Respond and learn](https://docs.aws.amazon.com/prescriptive-guidance/latest/startup-resiliency-baseline/stage-5.html)：小团队沿用已有工具，以轻量时间线和具体行动积累经验。
-- [Google SRE Workbook：Postmortem Culture](https://sre.google/workbook/postmortem-culture/)：整治行动应有明确对象、负责人和可检验结果。
-- [Martin Fowler：Technical Debt Quadrant](https://martinfowler.com/bliki/TechnicalDebtQuadrant.html)：有意识承担短期设计债，并按实际成本判断是否偿还，不能把杂乱天然当作更快。
+- [Google SRE：Effective Troubleshooting — Triage](https://sre.google/sre-book/effective-troubleshooting/)：先恢复尽可能好的运行状态，再调查根因。
+- [Google SRE：Managing Incidents](https://sre.google/sre-book/managing-incidents/)：明确修改责任、实时记录和交接。
+- [Azure：Emergency SDP protocols](https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/safe-deployments#emergency-sdp-protocols)：紧急调整质量门后尽快补跑检查。
+- [AWS：Ensuring rollback safety during deployments](https://builder.aws.com/content/3F04j2yRAAMBuPSPs50xwXZqg01/ensuring-rollback-safety-during-deployments)：核实旧代码与新状态的兼容性。
+- [AWS：Stage 5 — Respond and learn](https://docs.aws.amazon.com/prescriptive-guidance/latest/startup-resiliency-baseline/stage-5.html)：小团队沿用工具，以轻量记录积累经验。
+- [Google SRE Workbook：Postmortem Culture](https://sre.google/workbook/postmortem-culture/)：行动应有明确对象、负责人和结果。
+- [Martin Fowler：Technical Debt Quadrant](https://martinfowler.com/bliki/TechnicalDebtQuadrant.html)：按实际成本判断是否偿还短期设计债。

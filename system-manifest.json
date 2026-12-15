@@ -128,49 +128,49 @@
     {
       "source": "skills/code-development/references/acceptance-design.md",
       "target": "skills/code-development/references/acceptance-design.md",
-      "sha256": "c94b5138f6b764a65989d486a5913d4e0fc22237258c094ec549143686734dcb",
+      "sha256": "9e9971f5a5de7c1148a3bbc34cbd665136766d8fdd87e4c719f55467674d211b",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/build-and-release.md",
       "target": "skills/code-development/references/build-and-release.md",
-      "sha256": "2c7cc5ecb9f27da24d49c6ea1ae5706c765764deafe6e4f31a11c223b3e921ce",
+      "sha256": "66bf4bf0843130a296a9282cb818410e552e792c1c46321be62a9a2bb1cb63f6",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/change-lifecycle.md",
       "target": "skills/code-development/references/change-lifecycle.md",
-      "sha256": "a6d53fe5a6fba45d4a92650b47129f210e5c1b2cf43413702e8b8686c3a36458",
+      "sha256": "c8f2ff18c2901b4f438e1cc9e0618ca5a44c567461c926b153809702cd1ac5cd",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/contracts-and-data-evolution.md",
       "target": "skills/code-development/references/contracts-and-data-evolution.md",
-      "sha256": "dfd17ad3a3c9a2cb66817e03dc59984c4903e3e05869d6251fed20dd496196cd",
+      "sha256": "de1232eedaf3a387a8a3e30627246b56cdc012179afda0ad897f9aa3dbf415f0",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/debugging-and-change.md",
       "target": "skills/code-development/references/debugging-and-change.md",
-      "sha256": "6c0b718322539d2db3b9c5c2c94fa006d6a431fbdbaa2351edbcec2d9e5891f2",
+      "sha256": "10d28f5a386cd9d07c754960bf4528697b502a699776c07bbf1093175782e12f",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/dependency-discovery-and-retirement.md",
       "target": "skills/code-development/references/dependency-discovery-and-retirement.md",
-      "sha256": "7a8302c19fee757e75f46a1c30f5d51c7425d12014c61f86a2e447cec9918c2b",
+      "sha256": "b9eb12f28ce08c60230c1c018dd83d88e43b6a20b543672a822767e31e0484c1",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/emergency-development.md",
       "target": "skills/code-development/references/emergency-development.md",
-      "sha256": "4e49bc9f45fe48c121f378bcc59c08e137b3ae77f4cc01a24fb29507bc314815",
+      "sha256": "3068a60f537a82c3381c02b00556765a64a02b5a83dda2e0834bd476a08ef5c4",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/experiments.md",
       "target": "skills/code-development/references/experiments.md",
-      "sha256": "abfd5cb9514d5a074a6a1fd78cd0a10c7a8df0c7fd747889d8a7df074eed1dc0",
+      "sha256": "de91609e2db5e9734b6f9a743550dd59f7bc9a2d81e1531f638e912a186174bd",
       "render_codex_home": false
     },
     {
@@ -182,49 +182,49 @@
     {
       "source": "skills/code-development/references/project-verification.md",
       "target": "skills/code-development/references/project-verification.md",
-      "sha256": "63f65dfebeff0ecdf0027f3fab51aff675114b46d529dbf1ae83cb7f6ce9f194",
+      "sha256": "925fa887d993e94ce8716044dbe39100c0de2e8d8c6e865b2665d5fcabf09fd6",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/requirements-and-design.md",
       "target": "skills/code-development/references/requirements-and-design.md",
-      "sha256": "c595109f7ec09eef4a38239917213d170299e1dd7fc16e0f56f540e033619764",
+      "sha256": "84f2240a63ea127c540dfb05580f64b7e65788ca3ca119df8d283f128bfab6c3",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/state-and-reliability.md",
       "target": "skills/code-development/references/state-and-reliability.md",
-      "sha256": "4abc640f18d64b14acdeb77281f364c2fdc98256e9558dd2a7d6582795103ee0",
+      "sha256": "b67dda6e8330847794665c6effbed102e8871043938dcbb36fa5d7f872cca33f",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/statechart-verification.md",
       "target": "skills/code-development/references/statechart-verification.md",
-      "sha256": "cc4752476754562e52e7a95e3a19d1528f77026b72ae381fdabed81f14cc0771",
+      "sha256": "01b978761e368fd70dbd3e5471f9165fd93642a0c8cca9fbc18a6135bbeb60cc",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/test-driven-work.md",
       "target": "skills/code-development/references/test-driven-work.md",
-      "sha256": "6af050e1b8db8cab55b7bf5a47da5f0f8870aa632247a51d2e4b6bb29bbb5b41",
+      "sha256": "f5d03578f28970213fff0e313127b5e683b18b9da8156259298f1d6dcff51a3c",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/testing-methods.md",
       "target": "skills/code-development/references/testing-methods.md",
-      "sha256": "de320c63c38a80c88c465f3041a27b7dfbdf8551cf05efdb8332340458fae9d7",
+      "sha256": "28d8136a164330c485dd833fa34befd80ec2661549639cb8da2a74a05512cf77",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/trust-boundaries.md",
       "target": "skills/code-development/references/trust-boundaries.md",
-      "sha256": "51ac3a6dc22e9277425037d4cd2b5adaa17fc42be48b4e8f548b6e89dfa022b5",
+      "sha256": "f6284862f9374dfd33e8f28a709925e962e0c0afda2e679cbee0ce4cc2c84cd1",
       "render_codex_home": false
     },
     {
       "source": "skills/code-review/SKILL.md",
       "target": "skills/code-review/SKILL.md",
-      "sha256": "92458b49a5882b82be43c8e42701a96fd2fd9bea1340a36f8af91a3c2ef4dd7f",
+      "sha256": "189044b92bba1982fd104c134069292310b4b0766ab5e0158935b5403bbec644",
       "render_codex_home": false
     },
     {
@@ -242,13 +242,13 @@
     {
       "source": "skills/code-review/references/review-orchestration.md",
       "target": "skills/code-review/references/review-orchestration.md",
-      "sha256": "55b7401ae2de869f7b68421065cc60997b14f825b82db4b55a0915074c569c14",
+      "sha256": "03ebedc8747a3454bacb4993e72163ec3da253b36bb6adfcc5f852fb7377ac54",
       "render_codex_home": false
     },
     {
       "source": "skills/code-review/references/risk-index.md",
       "target": "skills/code-review/references/risk-index.md",
-      "sha256": "a3d8b1c038af380fdc5e52f0898788b0fa6b91ef76b5c0421d3b9e0ef7595ed8",
+      "sha256": "772746cd220e037c46485a5cb4d561e957afee554b9297a7df118dd94d3ad86e",
       "render_codex_home": false
     },
     {
@@ -302,61 +302,61 @@
     {
       "source": "skills/code-review/references/risks/async-state-and-lifecycle.md",
       "target": "skills/code-review/references/risks/async-state-and-lifecycle.md",
-      "sha256": "9badc53c67399aac563e409bae33a62bfa28a5db324a1ac0e2631428474a4be7",
+      "sha256": "357bcfa2d1abf244bf5133df232a744a233671353d99127bcdd5767eec6ebb8b",
       "render_codex_home": false
     },
     {
       "source": "skills/code-review/references/risks/budgets-and-complexity.md",
       "target": "skills/code-review/references/risks/budgets-and-complexity.md",
-      "sha256": "229b3dfe12c5d2de3c58b1d167cec073e4737875d9cfc193e7683b40f760ac3e",
+      "sha256": "cebd564c43adc72c4b532b65a991ab7120dc0a2f39a43226d0f70b6a7cc1dda6",
       "render_codex_home": false
     },
     {
       "source": "skills/code-review/references/risks/dependency-and-retirement.md",
       "target": "skills/code-review/references/risks/dependency-and-retirement.md",
-      "sha256": "ca2fdd7b43d93891c1c4b9798bfe23a994fd9783f22091a85429c24b9e09c093",
+      "sha256": "0c0fc0b58c768bd139f426f533c26c9f6f669ee5a0933177af16329e8b9c1f80",
       "render_codex_home": false
     },
     {
       "source": "skills/code-review/references/risks/documents-and-product-semantics.md",
       "target": "skills/code-review/references/risks/documents-and-product-semantics.md",
-      "sha256": "dc17923f9ac5bf195ab20c016e1a1550c50f218b44e861668e728074b4c672c6",
+      "sha256": "3e7cd5e30d43655e958b90605733ee069b3ac6fcc87cd9da7438d6b4aae01a27",
       "render_codex_home": false
     },
     {
       "source": "skills/code-review/references/risks/input-and-representation.md",
       "target": "skills/code-review/references/risks/input-and-representation.md",
-      "sha256": "431e4874c560b6146fb19d8011bfbdb2f258ce199d5beef2d3f8a623f056ce87",
+      "sha256": "feccdc72af1e9fc5be7a478e02fac61495c525cce9353fd03a292cbdaf5af0b7",
       "render_codex_home": false
     },
     {
       "source": "skills/code-review/references/risks/interfaces-and-integration.md",
       "target": "skills/code-review/references/risks/interfaces-and-integration.md",
-      "sha256": "644d8d46efc2e7536f26d39f444c11fd56d51e121dee6421baef2c50ede887a1",
+      "sha256": "6af23a95d16474feb18f36a452ad6bbc84a7621da0f0043058a304805584f6c2",
       "render_codex_home": false
     },
     {
       "source": "skills/code-review/references/risks/model-protocol.md",
       "target": "skills/code-review/references/risks/model-protocol.md",
-      "sha256": "261ada426e88d06789e81f0a637e2244823928b40abbf0cc2809b26a98ed72c5",
+      "sha256": "c8094a80cefbe7ac29c72d8f0780bd1aa44394bda227a38678d27668208e1c36",
       "render_codex_home": false
     },
     {
       "source": "skills/code-review/references/risks/persistence-and-recovery.md",
       "target": "skills/code-review/references/risks/persistence-and-recovery.md",
-      "sha256": "b2fc5e3bc1bf234b1e1837174596f8ab2e65c4b5d8dd25be2c1426befb5dab84",
+      "sha256": "8ebf100c9bf691554ca71600d68121d1ae8699e2da4c446054516b2009bbf0c1",
       "render_codex_home": false
     },
     {
       "source": "skills/code-review/references/risks/scope-and-complexity.md",
       "target": "skills/code-review/references/risks/scope-and-complexity.md",
-      "sha256": "f4161bf3182a9cdfbf33ab3e6da7e399c5bc31f8700bdef918d7936af3c7c3b0",
+      "sha256": "b91c5f086813d4d42b9c170f54dbe2d2585a52a31d9f4397e2effa7b770f0748",
       "render_codex_home": false
     },
     {
       "source": "skills/code-review/references/risks/test-evidence-and-ci.md",
       "target": "skills/code-review/references/risks/test-evidence-and-ci.md",
-      "sha256": "6b400e3a9a8838c12a78aa50489ac5abf69d26f39b086aaa7749e8723875beaf",
+      "sha256": "d2ed6dd1a3a244014bd5cc735dced307455b6ddffb5d5c7e82aa9bc40c94a418",
       "render_codex_home": false
     },
     {
