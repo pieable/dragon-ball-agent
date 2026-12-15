@@ -30,7 +30,7 @@
 
 ## 使用图像生成和编辑
 
-生成或编辑前先读 [绘图创作与艺术指导](../../art-direction-and-review/SKILL.md) 和当前 imagegen Skill，由其承载创作简报、参考图角色、风格探索、看图迭代与工具操作。交入页面用途、真实内容关系、有效设计和可调范围；已采稿件按 [网页视觉稿落地](../../art-direction-and-review/references/image-to-web.md) 承接。
+生成或编辑前先读 [绘图创作与艺术指导](../../art-direction-and-review/SKILL.md)，由其承载创作简报、参考图角色、风格探索、看图迭代与工具操作。交入页面用途、真实内容关系、有效设计和可调范围；已采稿件按 [网页视觉稿落地](../../art-direction-and-review/references/image-to-web.md) 承接。
 
 项目资料保留实际 prompt、输入图及其角色、工具模式与执行参数、输出文件及成品引用路径，作美术和实现共同依据。
 

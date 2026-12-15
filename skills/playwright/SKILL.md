@@ -5,11 +5,11 @@ description: 需要在真实浏览器中操作网页、提取信息或复现交�
 
 # 浏览器操作与网页验证
 
-浏览器任务默认用 Playwright。需要已有登录态时用 `playwright-chrome`，先核对接入的是所需会话。普通任务可直接用宿主提供的 Playwright 浏览器工具；需要终端复现或项目已约定 CLI 时，沿用 CLI。只有用户要求测试文件时才转用 `@playwright/test`。
+浏览器任务默认用 Playwright。需要已有登录态时用 `playwright-chrome`，先核对接入的是所需会话。普通任务可直接用宿主提供的 Playwright 浏览器工具。需要终端复现或项目已约定 CLI 时，沿用 CLI。只有用户要求测试文件时才转用 `@playwright/test`。
 
 ## 使用 CLI 时
 
-优先用项目已有的 `playwright-cli`。在有 Bash 和 npx 的环境里，也可用本 Skill 的 `scripts/playwright_cli.sh`；它通过 `npx --package @playwright/cli playwright-cli` 运行。PowerShell 可用 `Get-Command playwright-cli,npx -ErrorAction SilentlyContinue` 查看可用入口。若 CLI 不可用，普通浏览器操作可继续用宿主的 Playwright；任务确实依赖 CLI 时再处理安装。
+优先用项目已有的 `playwright-cli`。在有 Bash 和 npx 的环境里，也可用本 Skill 的 `scripts/playwright_cli.sh`。它通过 `npx --package @playwright/cli playwright-cli` 运行。PowerShell 可用 `Get-Command playwright-cli,npx -ErrorAction SilentlyContinue` 查看可用入口。若 CLI 不可用，普通浏览器操作可继续用宿主的 Playwright。任务确实依赖 CLI 时再处理安装。
 
 ## 操作循环
 

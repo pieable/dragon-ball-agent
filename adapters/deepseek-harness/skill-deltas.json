@@ -1,7 +1,7 @@
 {
   "skills/playwright/SKILL.md": {
-    "base_sha256": "43743920fc032bc7931975c687d777ac0ee5aa80488b9659fe1d79b55c3be5d9",
-    "result_sha256": "6cba84fae32ef09291cb1ad157f07d4966ed686f23d2a67d3d0ca7b8cf1ffe26",
+    "base_sha256": "c6df25eaf3fc0b23ba75ed650ef96cf67ac1d6658e0428507e5a082451503f9d",
+    "result_sha256": "192f0af3f701866db63fc48eda1b396f05d4b2ea9160363444cfe93bc4b832d0",
     "render_harness_home": true,
     "changes": [
       {
@@ -22,7 +22,7 @@
         "start": 7,
         "end": 8,
         "replacement": [
-          "在 DSH 中通过 PowerShell 和 Playwright CLI 操作真实浏览器。DSH 不提供宿主 Playwright 浏览器工具；沿用登录态时先核对 CLI 实际连接的浏览器会话。只有用户明确要求测试文件时才转用 `@playwright/test`。\n"
+          "在 DSH 中通过 PowerShell 和 Playwright CLI 操作真实浏览器。DSH 不提供宿主 Playwright 浏览器工具。沿用登录态时先核对 CLI 实际连接的浏览器会话。只有用户明确要求测试文件时才转用 `@playwright/test`。\n"
         ]
       },
       {
@@ -36,7 +36,7 @@
           "npx --package @playwright/cli playwright-cli --help\n",
           "```\n",
           "\n",
-          "若 CLI 不可用，先确认 Node.js/npm 状态；缺少依赖时按当前授权处理安装。不要把环境准备交给用户执行。\n"
+          "若 CLI 不可用，先确认 Node.js/npm 状态。缺少依赖时按当前授权处理安装。不要把环境准备交给用户执行。\n"
         ]
       },
       {
@@ -67,12 +67,12 @@
     ]
   },
   "skills/playwright/references/cli.md": {
-    "base_sha256": "c5c17a33dc3169c92abcbe909f26f937641bdf87a98b05ce87cb0e47549d5efd",
-    "result_sha256": "c6230844691ab8e091104f6e9acdff2d26ae3f5a24d33b609ad0678bc55737e0",
+    "base_sha256": "f8f36be561a4a1177ebfc1b4f8ce7e879d9c5ce03a95e5aba681b14c2dd3adaa",
+    "result_sha256": "28d6fd92cce713e54b102b408374e35d70b2c9742fc8c684f480a9680f3d815a",
     "render_harness_home": true,
     "changes": [
       {
-        "start": 2,
+        "start": 0,
         "end": 3,
         "replacement": [
           "# Playwright CLI Reference\n"
@@ -211,8 +211,8 @@
     ]
   },
   "skills/playwright/references/workflows.md": {
-    "base_sha256": "06cb588bc08d96813eb99cc9aa3ec843f415dc525bd570a0345fdaa49e55daa6",
-    "result_sha256": "61cb64d1252a9ea6bee76ed02a77e2775be145f1fd5910d6efa6decb62718b42",
+    "base_sha256": "271c40621e51923e25172f4af169dfd92a55fed8a7ab0b764e17b66dca660563",
+    "result_sha256": "3b8a5079c0f0b6393ae147f966d009b16dd1326589c70c5b2a62b633ec6c5d22",
     "render_harness_home": false,
     "changes": [
       {

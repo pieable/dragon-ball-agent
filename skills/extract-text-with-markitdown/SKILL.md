@@ -5,17 +5,15 @@ description: 需要检索或分析本地文档正文时，用 MarkItDown 提取�
 
 # 文件正文提取与核对
 
-## 部署材料
-
-MarkItDown 可执行文件通过 MARKITDOWN_EXE 或 PATH 解析；公共包不携带机器级 Python 环境。
-当任务只需分析支持格式本地文件的文本或结构，且不依赖视觉排版时，用 MarkItDown 将原件转换为临时 Markdown。源文件保持不变。
+只需检索正文时，把原件转换为临时 Markdown，保留原件。
 
 若要编辑文件，或任务依赖页面版式、修订记录、公式或视觉渲染，优先使用对应的文档、PDF 或电子表格工具。混合任务可用 MarkItDown 提取和定位正文。
 
-使用已安装的命令行工具。除非用户要求交付 Markdown，否则输出放在当前工作区 `work/`：
+按项目约定选择临时位置。下面的 PowerShell 示例中，`$sourceFile` 是原件路径，`$textFile` 是新建的提取稿路径。
 
 ```powershell
-markitdown <input-file> -o <temporary-output.md>  # 或通过 MARKITDOWN_EXE 指定可执行文件
+$exe = if ($env:MARKITDOWN_EXE) { $env:MARKITDOWN_EXE } else { "markitdown" }
+& $exe $sourceFile -o $textFile
 ```
 
 缺少可选格式依赖导致转换失败时，说明具体缺少的能力。仅在用户授权后安装。除非用户明确要求，不启用第三方 MarkItDown 插件。

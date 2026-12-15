@@ -2,7 +2,7 @@
 
 Assume `PWCLI` is set with `pwcli` aliased to `"$PWCLI"`, and snapshot often.
 
-In this repo, run commands from `output/playwright/<label>/` to keep artifacts contained.
+Follow [SKILL.md](../SKILL.md) for the artifact location.
 
 ## Standard interaction loop
 

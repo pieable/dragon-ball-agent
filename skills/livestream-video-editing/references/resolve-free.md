@@ -12,7 +12,7 @@
 
 源码保留在项目内，将用于 `dofile` 的执行副本放到英文绝对路径。本机 Lua 的 `dofile` 无法直接读取中文路径，但 Resolve 的媒体导入、DRP 和 MP4 导出均已在中文目录成功。
 
-用 Windows Computer Use 技能定位实际窗口、控制台和输入框。脚本引起项目或页面切换后，须重新观察并点击输入框再输入下一条命令；旧焦点信息可能仍显示“编辑”，不能证明命令已提交。
+用当前宿主可用的窗口工具定位控制台。脚本切换项目或页面后，重新确认输入框焦点和命令是否提交。
 
 输出没有新命令时先看输入文字，不能重跑创建工程的脚本。
 
@@ -22,11 +22,11 @@
 
 `AppendToTimeline` 指定 `mediaType`（1 画面、2 音频）、`trackIndex` 和 `recordFrame`。源 `endFrame` 在本机实测为不包含结束帧：30 fps 的 35 秒素材使用 `[0,1050)`；拆成 `[0,450)` 与 `[450,1050)` 时，记录位置分别为时间线起点与起点加 450。
 
-调用后读取每个片段的 `GetStart()` 和 `GetEnd()` 核对连续性，不要只从 API 参数推定长度；三条音轨均应与对应画面保持同一时间基准。
+调用后读取每个片段的 `GetStart()` 和 `GetEnd()` 核对连续性，不要只从 API 参数推定长度。实际使用的音轨均应与对应画面保持同一时间基准。
 
 `TimelineItem:SetProperty('AudioVolume', -6)` 实测可将某个配乐片段降低 6 dB；设完后读取属性确认，并检查导出声音。
 
-工程播放帧率需另行检查。本机脚本把时间线设为 30 fps 后，Playback frame rate 仍保留 24；该接口属性在文档中为只读，需通过 Project Settings > Master Settings 改为 30 并保存。不能用时间线帧率推定预览帧率。
+分别核对时间线、播放和导出的帧率。曾有工程把时间线设成 30 fps 后，播放仍为 24 fps。遇到这种情况，在 Project Settings > Master Settings 按项目目标调整播放帧率，保存后复核。
 
 缓存目录应选择存在且可写的目录。本机通过脚本设置 `perfCacheClipsLocation` 或在 Project Settings > Master Settings > Working Folders 填入 Windows 绝对路径后虽显示成功，保存重开均变回相对路径 `CacheClip`（D 盘缓存持久化仍待解决，未阻止 35 秒样片导出）。不要照抄设置后宣称成功，需重新检查实际路径和重开状态。
 

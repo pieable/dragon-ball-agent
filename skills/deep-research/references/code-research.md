@@ -25,7 +25,7 @@
 
 按真实需求选择多个简短查询，覆盖用户术语、常用项目术语和关键机制，不要无目的扩展。运行后先检查输出的 `coverage`，再从 `candidates` 挑少量项目深入核验。
 
-GitHub 主查询少于三个结果时，程序会机械将有效关键词合成为一次较宽的 `OR` 查询补搜，并在 `coverage.search_attempts` 保留两次实际查询；它不理解查询含义，补搜结果须研究者检查相关性，也不能证明结果完整。
+GitHub 主查询结果少于 3 条或更低的单页上限时，程序才考虑补搜。已有 OR，或过滤后不足两个有效词时，不补搜。纯中文查询不会自动扩展。查看 `coverage[].details.search_attempts` 核对实际执行的查询，再判断相关性与覆盖范围。
 
 程序支持 GitHub、npm、crates.io、pkg.go.dev 和 NuGet 公开查询入口；Python 使用 GitHub 发现项目，并用 PyPI 单项目 JSON 接口核验同名候选。因 PyPI 没有受支持的关键词搜索 API，这一路径不能声称遍历了全部 Python 包。
 

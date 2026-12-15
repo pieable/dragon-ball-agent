@@ -1,6 +1,6 @@
 # Playwright CLI Reference
 
-User-scoped skills install under `$CODEX_HOME/skills` (default: `~/.codex/skills`). Use the wrapper script unless the CLI is already installed globally:
+Use the CLI selected in [SKILL.md](../SKILL.md). If using the Bash wrapper, set it up as follows:
 
 ```bash
 export CODEX_HOME="${CODEX_HOME:-$HOME/.codex}"
