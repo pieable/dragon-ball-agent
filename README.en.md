@@ -1,8 +1,8 @@
 # Dragon Ball Agent
 
-A shared source of working principles and skills for Codex, Claude Code, DeepSeek Harness and Antigravity, with native adapters and local private layers.
+A shared source of working principles and skills for Codex and Antigravity, with native adapters and local private layers.
 
-The current branch builds isolated candidates from 19 skills and 200 reviewed source files. Codex includes 11 native roles. Explicitly selected Codex rules/skills and DeepSeek Harness skills can be installed through the validated component workflow. Full candidates remain blocked while native roles, permissions, lifecycle and remaining host-loading checks are unresolved. See INSTALL for fresh installation, migration and hash-bound adoption of existing files.
+Both hosts support read-only previews. Only Codex rules and skills can be installed as explicit subsets. See [installation and migration](INSTALL.md) for adopting existing files and preserving local edits.
 
 - [Chinese guide](README.md)
 - [Build, preview and recovery](INSTALL.md)

@@ -5,10 +5,8 @@
 ## 构建候选
 
 ```sh
-python tools/build_harness.py codex --output /work/candidate-codex --target-home /actual/codex-home
-python tools/build_harness.py claude-code --output /work/candidate-claude --target-home /actual/.claude
-python tools/build_harness.py deepseek-harness --output /work/candidate-dsh --target-home /actual/.dsh
-python tools/build_harness.py antigravity --output /work/candidate-agy --target-home /actual/.gemini/config
+python tools/build_harness.py codex --output /work/preview-codex --target-home /actual/codex-home
+python tools/build_harness.py antigravity --output /work/preview-agy --target-home /actual/.gemini/config
 ```
 
 Windows 可使用完整盘符路径，包含空格时加引号。输出目录必须不存在。构建不会创建或改动目标目录；路径渲染绑定指定目标，换机器或目标目录后重新构建。
@@ -20,22 +18,19 @@ Windows 可使用完整盘符路径，包含空格时加引号。输出目录必
 | 宿主 | 当前可安装组件 | 尚未开放 |
 | --- | --- | --- |
 | Codex | `rules skills` | 原生角色及其生命周期 |
-| DeepSeek Harness | `skills` | 根规则、角色与 preset 语义 |
-| Claude Code | 暂无 | 已证明插件探针发现 18 个 Skills，尚未证明这里的全局加载入口 |
 | Antigravity | 暂无 | 隔离加载器仍受 OAuth 前置条件阻塞 |
 
 ```sh
-python tools/build_harness.py codex --components rules skills --mode fresh --output /work/candidate-codex --target-home /actual/codex-home
-python tools/build_harness.py deepseek-harness --components skills --mode migrate --output /work/candidate-dsh --target-home /actual/.dsh
+python tools/build_harness.py codex --components rules skills --output /work/candidate-codex --target-home /actual/codex-home
 ```
 
-`fresh` 用于新装，不要求原维护者的个人文件。`migrate` 用于已有环境，在预览中列出须原样保留的本地差异文件；缺少它们不阻止其他独立组件安装。两种模式均将语义未定的差异 Skill 整组排除，清单 `excluded_skill_groups` 明确列出，避免安装缺入口的碎片。当前 DSH 排除 5 组，Claude 排除公司研究组。被排除的目录与其他不在清单中的文件不会被删除或覆盖。私有依赖仅随对应已选择的 Skill 输出；必需依赖缺失仍阻止安装。
+新装和更新使用相同的构建命令。旧脚本请去掉 `--mode fresh` 或 `--mode migrate`。安装前先预览本地差异。同步器只处理清单内的目标，缺少必需的私人依赖时会停止安装。
 
 选择中含未验证组件，整个选择仍只生成预览候选；先缩小选择，不手改 `deployment_ready`。同步器也核对组件验证范围。验证证据与宿主加载边界见 [验证记录](docs/SYNC-VERIFICATION.md)。组件可安装表示该范围能够独立部署，不表示整个体系已经迁移完成。
 
 ## 从旧版升级时核对名称
 
-以下 Skill 的目录和调用名一起改了。同步器会保留清单以外的目录。先在候选清单里确认本次安装包含哪些组，再对照下表核实旧目录中的本地修改和私有资料。保留旧版备份，将需要的私有资料随同一组迁到新位置。核对新入口和调用方后，把对应旧目录移出宿主的 Skill 搜索范围，避免同时加载两个版本。宿主保留的组沿用本地配置。
+以下 Skill 的目录和调用名一起改了。同步器会保留清单以外的目录。先在候选清单里确认本次安装包含哪些组，再对照下表核实旧目录中的本地修改和私有资料。保留旧版备份，将需要的私有资料随同一组迁到新位置。核对新入口和调用方后，把对应旧目录移出宿主的 Skill 搜索范围，避免同时加载两个版本。
 
 | 原调用名 | 现调用名 |
 | --- | --- |
@@ -55,9 +50,11 @@ python tools/build_harness.py deepseek-harness --components skills --mode migrat
 python tools/sync_engine.py --source /work/candidate-codex --target /actual/codex-home --state /private/sync-state --manifest /work/candidate-codex/candidate-manifest.json
 ```
 
-未加动作参数就是只读预览。`new/update/unchanged` 表示候选变化；`local-change/local-deletion/conflict` 保留本地状态。首次接管不同内容也算冲突。报告同时列出保留的宿主文件与本地材料是否存在，路径存在不代表材料已经加载或内容完整。
+省略动作参数即为只读预览。要检查全部文件，将上面两处 `candidate-codex` 换成 `preview-codex`。检查 Antigravity 时使用 `preview-agy` 和对应的目标及独立状态目录。
 
-完整候选保持 `deployment_ready: false`；显式选择已验证组件的子集可安装。候选不覆盖权限、安全设置、MCP、账号或其他 preset。
+`new/update/unchanged` 表示新增、更新或相同。`local-change/local-deletion/conflict` 表示本地修改、删除或冲突。首次接管同名异文也算冲突。报告会列出本地材料是否存在，实际加载情况另行核实。
+
+旧版 `preview_sync.py` 的 `--state` 接收哈希文件。现在 `sync_engine.py` 的 `--state` 指向私有状态目录。已有同步记录时沿用原目录，只有旧版哈希文件时请新建状态目录，按首次接管流程核对差异。同步器不改账号、MCP 或安全设置。
 
 ## 安装事务和回滚
 

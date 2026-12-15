@@ -65,6 +65,13 @@ class SyncTests(unittest.TestCase):
         # The rejected operation created neither a false backup nor a new transaction.
         self.assertEqual(set((self.state / "transactions").iterdir()), transactions)
 
+    def test_three_way_change_ownership(self):
+        self.assertEqual(sync.classify("new", "old", "old"), "update")
+        self.assertEqual(sync.classify("old", "local", "old"), "local-change")
+        self.assertEqual(sync.classify("new", "local", "old"), "conflict")
+        self.assertEqual(sync.classify("new", None, "old"), "local-deletion")
+        self.assertEqual(sync.classify("same", "same", "old"), "unchanged")
+
     def test_preview_no_writes_and_explicit_apply(self):
         m = self.manifest()
         self.assertEqual(self.preview(m)["files"][0]["status"], "new")

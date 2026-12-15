@@ -9,50 +9,6 @@
       "Verify final host loading before production deployment"
     ]
   },
-  "claude-code": {
-    "display_name": "Claude Code",
-    "global_target": "CLAUDE.md",
-    "skills_target": "skills",
-    "native_roles": false,
-    "observed_version": "2.1.283",
-    "unresolved": [
-      "Map role model, tools, permissions and context semantics",
-      "Reconcile existing locally divergent skills",
-      "Verify skills and global guidance in the native host",
-      "Map hooks and MCP settings without changing user permissions"
-    ],
-    "retain_local_targets": {
-      "skills/company-research/SKILL.md": "Preserve existing private report author and delivery workflow",
-      "skills/company-research/references/source-policy.md": "Preserve private report evidence and formatting policy"
-    }
-  },
-  "deepseek-harness": {
-    "display_name": "DeepSeek Harness",
-    "global_target": "AGENTS.md",
-    "skills_target": "skills",
-    "native_roles": false,
-    "observed_adapter_version": "0.2.1-rc.2",
-    "unresolved": [
-      "Reconcile current one-preset root-only instructions and nine role policies",
-      "Preserve independent contexts, reset and compaction behavior",
-      "Integrate through profile bundle without altering Norns or other presets",
-      "Reconcile thirteen divergent skills"
-    ],
-    "retain_local_targets": {
-      "AGENTS.md": "Preserve current host scope and personal working rules until semantic reconciliation",
-      "skills/code-development/SKILL.md": "Keep existing compact development contract",
-      "skills/code-review/SKILL.md": "Keep existing compact conditional review contract",
-      "skills/code-development/references/project-docs.md": "Unresolved retention policy",
-      "skills/product-discovery-and-validation/SKILL.md": "Preserve existing personal product boundaries",
-      "skills/product-discovery-and-validation/agents/openai.yaml": "Keep metadata aligned with retained instructions",
-      "skills/project-decision-map/SKILL.md": "Unresolved task versus route numbering",
-      "skills/project-decision-map/agents/openai.yaml": "Keep metadata aligned with retained instructions",
-      "skills/project-decision-map/references/route-graph.md": "Unresolved task versus route numbering",
-      "skills/reassess-goals-and-assumptions/SKILL.md": "Preserve existing behavior until evaluation",
-      "skills/reassess-goals-and-assumptions/agents/openai.yaml": "Keep metadata aligned with retained instructions",
-      "skills/reassess-goals-and-assumptions/references/eval-cases.md": "Keep evaluation aligned with retained numbering and behavior"
-    }
-  },
   "antigravity": {
     "display_name": "Antigravity",
     "global_target": "plugins/dragon-ball-agent/rules/AGENTS.md",

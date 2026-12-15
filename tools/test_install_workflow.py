@@ -16,35 +16,16 @@ class InstallationWorkflowTests(unittest.TestCase):
         self.source = self.root / "candidate"
 
     def test_verified_codex_subset_installs_in_empty_target(self):
-        m = build(self.repo, "codex", self.source, self.target, components=["rules", "skills"], mode="fresh")
+        m = build(self.repo, "codex", self.source, self.target, components=["rules", "skills"])
         self.assertTrue(m["deployment_ready"])
         sync.apply(self.source, self.target, self.state, m, explicit=True)
         self.assertTrue((self.target / "AGENTS.md").exists())
         self.assertFalse((self.target / "agents").exists())
 
-    def test_dsh_fresh_excludes_whole_divergent_groups(self):
-        m = build(self.repo, "deepseek-harness", self.source, self.target, components=["skills"], mode="fresh")
-        self.assertTrue(m["deployment_ready"])
-        self.assertFalse(m["retain_local_targets"])
-        self.assertEqual(len(m["excluded_skill_groups"]), 5)
-        sync.apply(self.source, self.target, self.state, m, explicit=True)
-        self.assertFalse((self.target / "skills/code-development").exists())
-        self.assertTrue((self.target / "skills/art-direction-and-review/SKILL.md").exists())
-
-    def test_migration_preserves_existing_native_group_without_requiring_it(self):
-        self.target.mkdir()
-        retained = self.target / "skills/code-review/SKILL.md"
-        retained.parent.mkdir(parents=True)
-        retained.write_bytes(b"private native contract")
-        m = build(self.repo, "deepseek-harness", self.source, self.target, components=["skills"])
-        sync.apply(self.source, self.target, self.state, m, explicit=True)
-        self.assertEqual(retained.read_bytes(), b"private native contract")
-        self.assertFalse((retained.parent / "references").exists())
-
     def test_unverified_components_block_even_if_flag_changed(self):
-        for i, (host, components) in enumerate([("codex", ["roles"]), ("claude-code", ["skills"]), ("antigravity", ["rules"])]):
+        for i, (host, components) in enumerate([("codex", ["roles"]), ("antigravity", ["rules"]), ("antigravity", ["skills"])]):
             source = self.root / str(i)
-            m = build(self.repo, host, source, self.target, components=components, mode="fresh")
+            m = build(self.repo, host, source, self.target, components=components)
             self.assertFalse(m["deployment_ready"])
             m["deployment_ready"] = True
             with self.assertRaises(sync.SyncError):
@@ -52,7 +33,7 @@ class InstallationWorkflowTests(unittest.TestCase):
         self.assertFalse(self.target.exists())
 
     def test_blocked_agy_subset_still_has_native_plugin_metadata(self):
-        m = build(self.repo, "antigravity", self.source, self.target, components=["skills"], mode="fresh")
+        m = build(self.repo, "antigravity", self.source, self.target, components=["skills"])
         self.assertFalse(m["deployment_ready"])
         self.assertTrue((self.source / "plugins/dragon-ball-agent/plugin.json").is_file())
         self.assertFalse((self.source / "plugins/dragon-ball-agent/rules/AGENTS.md").exists())

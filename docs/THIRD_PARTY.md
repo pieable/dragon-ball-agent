@@ -21,4 +21,4 @@
 - 前端动效脚本保留 `scripts/LICENSE.stageshow`（Benji Taylor，MIT）。Playwright保留自带LICENSE及NOTICE。
 - 私人学习资料、小说/文章范文全文与现代译例未在本版公开包分发；许可未知的材料不随目录复制。
 
-自有Luna与Antigravity包装源码按主仓库MIT分发，不包含宿主程序。Luna的npm依赖SDK（Anthropic）与zod（Colin McDonnell）各自MIT，依赖通过锁定版本与integrity从官方npm取得；本仓库不复制node_modules。
+自有 Antigravity 包装源码按主仓库 MIT 许可分发，不包含宿主程序。

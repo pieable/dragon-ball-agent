@@ -17,12 +17,11 @@ class InventoryTests(unittest.TestCase):
             "private-project": {"url": "secret-url"},
             "known": {"command": "secret-path", "args": ["secret-arg"],
                       "env": {"secret-name": "secret-value"}, "disabled": True}}}))
-        for host in ("claude-code", "antigravity"):
-            result = inventory(self.config, host, self.catalog)
-            self.assertEqual(result["unlisted_entries_count"], 1)
-            self.assertTrue(result["integrations"][0]["explicitly_disabled"])
-            self.assertNotIn("secret", json.dumps(result))
-            self.assertNotIn("private-project", json.dumps(result))
+        result = inventory(self.config, "antigravity", self.catalog)
+        self.assertEqual(result["unlisted_entries_count"], 1)
+        self.assertTrue(result["integrations"][0]["explicitly_disabled"])
+        self.assertNotIn("secret", json.dumps(result))
+        self.assertNotIn("private-project", json.dumps(result))
 
     def test_codex_toml(self):
         self.config.write_text('[mcp_servers.known]\nurl="private-url"\nenabled=false\n')
@@ -48,19 +47,20 @@ class InventoryTests(unittest.TestCase):
         self.catalog['components'][0]['config_aliases'] = ['known']
         self.config.write_text('{}')
         with self.assertRaises(ValueError):
-            inventory(self.config, 'claude-code', self.catalog)
+            inventory(self.config, 'antigravity', self.catalog)
 
     def test_invalid_alias_entry_retains_component_identity(self):
         self.catalog['components'][0]['config_aliases'] = ['known-native']
         self.config.write_text('{"mcpServers":{"known-native":false}}')
-        result = inventory(self.config, 'claude-code', self.catalog)
+        result = inventory(self.config, 'antigravity', self.catalog)
         self.assertEqual(result['integrations'][0], {
             'id': 'known-native', 'component_id': 'known', 'status': 'invalid-entry'})
 
     def test_native_legacy_url_alias(self):
         self.config.write_text('{"mcpServers":{"known":{"serverUrl":"private-url"}}}')
         self.assertEqual(inventory(self.config, "antigravity", self.catalog)["integrations"][0]["transport"], "remote")
-        self.assertEqual(inventory(self.config, "claude-code", self.catalog)["integrations"][0]["transport"], "unspecified")
+        self.config.write_text('{"mcpServers":{"known":{"command":"private-command"}}}')
+        self.assertEqual(inventory(self.config, "antigravity", self.catalog)["integrations"][0]["transport"], "stdio")
 
     def test_invalid_root_rejected(self):
         for value in ([], None, "private-value"):

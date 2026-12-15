@@ -5,18 +5,18 @@
   <h1>龙珠 Agent</h1>
 </div>
 
-# 一份核心源，四种 Harness
+# 一份核心源，两个宿主
 
-共同工作原则和专业方法维护一次，由适配器装配到 Codex、Claude Code、DeepSeek Harness 和 Antigravity。运行目录保存部署结果与本地私有层，不再维护四套互相覆盖的副本。
+共同工作原则和专业方法维护一次，由适配器装配到 Codex 和 Antigravity。运行目录保存部署结果与本地私有层，不再维护多套互相覆盖的副本。
 
 ## 当前可以做什么
 
-- 从 `core/` 与 `skills/` 生成四种隔离候选，共 19 项专业方法；Codex 包含 11 个原生角色，Antigravity 使用其插件目录。
+- 从 `core/` 与 `skills/` 生成 Codex、Antigravity 隔离候选；Codex 包含原生角色，Antigravity 使用其插件目录。
 - 预览候选、上次安装与本地修改的三方差异；遇到冲突保留双方。
 - 在测试目录验证安装、更新、中断恢复和回滚，既有私人档案与未托管文件不覆盖。
 - 读取明确指定的 MCP 配置，检查集成是否登记，不输出本地参数、凭据或未知项目名称。
 
-完整候选保持 `deployment_ready: false`。使用显式组件选择可独立安装已通过原生加载验证的 Codex 规则/Skills、DeepSeek Harness Skills；未验证的角色与宿主入口仍拒绝安装。新装不要求原维护者的私有文件，迁移保留本地差异；首次接管通过哈希绑定的审核计划与事务备份进行。见 [安装步骤](INSTALL.md)、[宿主能力](docs/HOST-CAPABILITIES.md) 与 [验证记录](docs/SYNC-VERIFICATION.md)。
+完整候选可用于预览。Codex 可单独安装规则和 Skill，Antigravity 暂时只支持预览。首次接管已有文件前，先比较本地差异，再按审核计划备份和安装。详见 [安装步骤](INSTALL.md)、[宿主能力](docs/HOST-CAPABILITIES.md) 与 [验证记录](docs/SYNC-VERIFICATION.md)。
 
 ## 从哪里开始
 
@@ -25,10 +25,10 @@
 | 来源 | 职责 |
 |---|---|
 | `core/work-principles.md` | 共同工作原则 |
-| `skills/` | 19 项专业方法及其引用资源 |
-| `adapters/` | 原生格式、路径、能力差异与精确基线补丁 |
+| `skills/` | 专业方法及其引用资源 |
+| `adapters/` | 宿主格式、路径、能力差异与原生角色 |
 | `integrations/` | 工具来源目录和接入边界 |
-| `system-manifest.json` | 经审查的 200 项部署源及 SHA256 |
+| `system-manifest.json` | 经审查的部署源及 SHA256 |
 | `tools/` | 候选生成、预览、安装事务与恢复 |
 
 ## 私有层与维护
