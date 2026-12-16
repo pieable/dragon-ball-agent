@@ -1,4 +1,4 @@
 interface:
   display_name: "软件开发与调试"
-  short_description: "从用户操作追到实际结果，完成代码修改并检验测试能否发现错误"
+  short_description: "接手和维护已有项目，从用户操作追到实际结果，开发功能并验证修改"
   default_prompt: "使用 $code-development 完成这次代码修改，从用户入口验证结果，再试一个会暴露错误的情境。"

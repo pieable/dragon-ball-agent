@@ -110,13 +110,13 @@
     {
       "source": "skills/code-development/SKILL.md",
       "target": "skills/code-development/SKILL.md",
-      "sha256": "8cbf54061410116e1d6a60eefdddc1604a5b9fb112c8bdd91970b0aca7d14a20",
+      "sha256": "c3fb7746406a85f700473d904ee43a692b0a8b36a3a280eff3803880cd1c76c3",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/agents/openai.yaml",
       "target": "skills/code-development/agents/openai.yaml",
-      "sha256": "c5bf470b0d36977e0f17e17f9449d6f023fda3009b5ef56192ebcc11e378181a",
+      "sha256": "16371275875370f82268b86e00e2c8be8254744d7073f7c78d4de2c167365e08",
       "render_codex_home": false
     },
     {
@@ -165,6 +165,12 @@
       "source": "skills/code-development/references/emergency-development.md",
       "target": "skills/code-development/references/emergency-development.md",
       "sha256": "3068a60f537a82c3381c02b00556765a64a02b5a83dda2e0834bd476a08ef5c4",
+      "render_codex_home": false
+    },
+    {
+      "source": "skills/code-development/references/existing-projects.md",
+      "target": "skills/code-development/references/existing-projects.md",
+      "sha256": "85504ebb69a7c8d8b19c70942ef3c8a805e496c0f0b27834e0d08729a0b53779",
       "render_codex_home": false
     },
     {
