@@ -5,7 +5,7 @@
     {
       "source": "core/work-principles.md",
       "target": "AGENTS.md",
-      "sha256": "210487cecc982e970b5c5d26af9a5eb0eec6280cd844695e6db7f53743741724",
+      "sha256": "10477d8b9f898ae54a8338f4c10f71ce81ed489f89c46e2e6c87b57118d2c9c3",
       "render_codex_home": false,
       "render_policy": true,
       "policy_fragment": "adapters/codex/local-file-inspection.md",
@@ -50,7 +50,7 @@
     {
       "source": "adapters/codex/agents/reviewer.toml",
       "target": "agents/reviewer.toml",
-      "sha256": "22c326adb6a0342d9ba4705f20fae1d5ddca8a9057947b97f8fdcc8731fb0073",
+      "sha256": "3a852e1835f54948823aba9c236ce6950b169e52ca2eb069f9e2a28d191af060",
       "render_codex_home": true
     },
     {
@@ -224,7 +224,7 @@
     {
       "source": "skills/code-review/SKILL.md",
       "target": "skills/code-review/SKILL.md",
-      "sha256": "189044b92bba1982fd104c134069292310b4b0766ab5e0158935b5403bbec644",
+      "sha256": "41380799a1f0fc9a3a67535f4ba338768ed51ae0e3939712f930aae920e0fe3e",
       "render_codex_home": false
     },
     {
@@ -242,7 +242,7 @@
     {
       "source": "skills/code-review/references/review-orchestration.md",
       "target": "skills/code-review/references/review-orchestration.md",
-      "sha256": "03ebedc8747a3454bacb4993e72163ec3da253b36bb6adfcc5f852fb7377ac54",
+      "sha256": "a669a70708453f12a6bf6b780b2fd175573a9d6f998f5313f3d1a5fde815d91d",
       "render_codex_home": false
     },
     {
