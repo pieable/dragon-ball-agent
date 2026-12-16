@@ -416,7 +416,7 @@
     {
       "source": "skills/art-direction-and-review/SKILL.md",
       "target": "skills/art-direction-and-review/SKILL.md",
-      "sha256": "96d1a6c741e25f23796fd78e788b1ec5da19569ccdea3ad7506d1b77c76a6973",
+      "sha256": "4aaa95a3622821ba8c694033f6f1b6f2336c287fad135e07eccd7ceb2f06a61e",
       "render_codex_home": false
     },
     {
@@ -440,7 +440,7 @@
     {
       "source": "skills/art-direction-and-review/references/image-to-web.md",
       "target": "skills/art-direction-and-review/references/image-to-web.md",
-      "sha256": "d550b667c629bcbd9c7f737b974bd6baebf12c841a86238776585b206f5917c1",
+      "sha256": "c002c4bd468b6a43489c6f7c4625e69aff5ab117ab1ab3831bd172561d2d1683",
       "render_codex_home": false
     },
     {
