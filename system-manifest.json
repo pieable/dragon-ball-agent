@@ -812,13 +812,13 @@
     {
       "source": "skills/deep-research/SKILL.md",
       "target": "skills/deep-research/SKILL.md",
-      "sha256": "79849ed4dcae1f9a0160789e74f82e3cf79455eb2fbd5204f50d37c6ca68ba2f",
+      "sha256": "4a12292a39cb25eba7d479eed51650dd6ee11a2fad7925b2406a270898bff74d",
       "render_codex_home": false
     },
     {
       "source": "skills/deep-research/agents/openai.yaml",
       "target": "skills/deep-research/agents/openai.yaml",
-      "sha256": "c66d88442577f9f9bcccf9235cac173fb9f9c32a65eadf0d959a65f33c3ed8a4",
+      "sha256": "bf403d055f026a3e840d0daa03697c073368e885eaea7c59dccc46c692e48b6d",
       "render_codex_home": false
     },
     {
@@ -837,6 +837,12 @@
       "source": "skills/deep-research/references/general-web-research.md",
       "target": "skills/deep-research/references/general-web-research.md",
       "sha256": "f2ec119c9f787f3ea0703f93ab78f0b068a8d8a08039b972dde248d637e79f57",
+      "render_codex_home": false
+    },
+    {
+      "source": "skills/deep-research/references/history-and-synthesis.md",
+      "target": "skills/deep-research/references/history-and-synthesis.md",
+      "sha256": "1109cfaf9b0fb33c7a4ab9fca7f274b35bfacd53350203df204b70041de6805e",
       "render_codex_home": false
     },
     {

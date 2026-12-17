@@ -1,4 +1,4 @@
 interface:
-  display_name: "深度调研与方案比较"
-  short_description: "从不同思路中选出可比案例，查清实际做法、效果和适用条件"
-  default_prompt: "使用 $deep-research 调查做成过类似事情的人怎样做，核对一手资料，比较哪些做法适合我们。"
+  display_name: "深度研究"
+  short_description: "查证历史与专题，追溯问题成因，发现原先忽略的事实和可选路径"
+  default_prompt: "用 $deep-research 深入调查这个问题，核对关键原始材料，也看看最初的问法遗漏了什么，以及这些发现会怎样影响判断。"
