@@ -1,5 +1,5 @@
-<!-- fastctx:begin -->
+<!-- files:begin -->
 ## 本地文件
 
-本地读取、检索和查找优先用 FastCtx。跨文件机械替换用 replace，生成内容、语义改写和小范围编辑用 apply_patch。分页和读取按工具协议执行。
-<!-- fastctx:end -->
+优先用 files 批量读取和检索，没有时用 FastCtx。截断后按提示续读。机械替换用 edit 并传 rev，FastCtx 用 replace。其余修改用 apply_patch。
+<!-- files:end -->
