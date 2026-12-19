@@ -5,7 +5,7 @@
     {
       "source": "core/work-principles.md",
       "target": "AGENTS.md",
-      "sha256": "10477d8b9f898ae54a8338f4c10f71ce81ed489f89c46e2e6c87b57118d2c9c3",
+      "sha256": "a98e4016a223fcfac45d7ef891109b1dbc0aa60d98c734ba1efa3f4189aee1e6",
       "render_codex_home": false,
       "render_policy": true,
       "policy_fragment": "adapters/codex/local-file-inspection.md",
@@ -614,19 +614,19 @@
     {
       "source": "skills/project-file-maintenance/SKILL.md",
       "target": "skills/project-file-maintenance/SKILL.md",
-      "sha256": "a18070634600dd830b59a63a3e6198721cb888bfa9b13cb84c9407ad0907aea0",
+      "sha256": "e565c960da317de12075d556d6cc7487b4983b18aaa99901b67ac5f35fc1e949",
       "render_codex_home": false
     },
     {
       "source": "skills/project-file-maintenance/agents/openai.yaml",
       "target": "skills/project-file-maintenance/agents/openai.yaml",
-      "sha256": "b63e071a33e44af0f110b698e10a974e311a6c45d090c17103038ea74db05db2",
+      "sha256": "d709c5d7da5efa461912a366798ef6e65540a44dc1281cec72dd082694a43d35",
       "render_codex_home": false
     },
     {
       "source": "skills/project-file-maintenance/references/methods-and-tools.md",
       "target": "skills/project-file-maintenance/references/methods-and-tools.md",
-      "sha256": "327de4c415d39aa07badba2258e13774774e252aeb4acb0b5321f73e9e5d322a",
+      "sha256": "2f6c9a275b28edd5683b87d8c83323328f6f6117f21c094994c6a09fce271a5b",
       "render_codex_home": false
     },
     {

@@ -1,4 +1,4 @@
 interface:
   display_name: "项目文件整理与交接"
-  short_description: "查清文件的使用关系，整理版本和交付入口，保留可继续编辑的原件"
-  default_prompt: "使用 $project-file-maintenance 先查文件从哪里被使用，区分现用原件、历史依据和可再生成的副本。"
+  short_description: "从批量试做到版本交接，控制重复产物，核对能否从正本续做"
+  default_prompt: "使用 $project-file-maintenance 查清下一轮会用哪些原件，减少反复生成的副本，验证交接后能继续工作。"
