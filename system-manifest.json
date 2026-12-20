@@ -9,7 +9,7 @@
       "render_codex_home": false,
       "render_policy": true,
       "policy_fragment": "adapters/codex/local-file-inspection.md",
-      "policy_fragment_sha256": "3153a2294d09498af2e5993eb0b8f295d05aee5c7e160ba9b4d4446bb77e23b8"
+      "policy_fragment_sha256": "5556d8d9cf291a96c489610ad94d71076a030f77072f5da93fbe0587da3ed9b0"
     },
     {
       "source": "adapters/codex/agents/astra-specialist.toml",
