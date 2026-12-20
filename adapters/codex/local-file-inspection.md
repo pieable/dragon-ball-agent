@@ -3,7 +3,9 @@
 
 本地文件操作优先用 files，单个文件也一样。列目录或找路径用 find，搜内容用 grep，读文件用 read。查文件信息用 read 的 `out:"stat"`，校验文件用 `out:"sha256"`。多份文件尽量合读，截断后按提示续读。
 
-新建文件用 write，精确替换用 edit 并传 rev，其余修改用 apply_patch。files 不可用时优先用 FastCtx，替换用 replace。
+精确替换用 edit。有现成的 rev 就带上，已知唯一原文时可直接改。支持 `edits` 时，把同一文件里互不重叠的替换按原稿一次提交。
+
+新建文件用 write，整份覆盖需传 rev。其余修改用 apply_patch。files 不可用时优先用 FastCtx，替换用 replace。
 
 混合任务只把需要命令行的步骤交给原生命令工具。例如，查源码用 files 的 grep，查仓库状态用 git status。
 
