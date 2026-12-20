@@ -1,11 +1,13 @@
 <!-- files:begin -->
 ## 本地文件
 
-优先用 files，单个文件也一样。find 列目录或找路径，grep 搜正文，read 读文件。多份尽量合读，截断后按提示续读。read 的 `out:"stat"` 查文件信息，`out:"sha256"` 做校验。
+查找和读取优先用 files，单个文件也一样。find 列目录或找路径，grep 搜正文，read 读文件。多份尽量合读，截断后按提示续读。read 的 `out:"stat"` 查文件信息，`out:"sha256"` 做校验。
 
-已知唯一原文就直接 edit，无需重读。单文件有 rev 就带上。工具支持时，按原稿合并互不重叠的修改，同文件用 `edits`，跨文件用 `files`。用 `then_read` 核对首处改动，失败按回执只补未完成项。
+写文件默认调用原生 `tools.apply_patch`。新建文件和只改一行也用补丁，读到 `rev` 不改变这个选择。相关改动尽量合成一个补丁。核对结果用 files 合读。
 
-用 write 新建，整份覆盖需 rev。其余修改用 apply_patch。files 不可用时优先用 FastCtx，替换用 replace。
+任务要求保存时强制校验版本或匹配次数，或需要逐文件的保存回执时，对相应文件改用 `files.edit`。已知唯一原文无需重读。单文件有 `rev` 就带上。按原稿合并互不重叠的修改，同文件用 `edits`，跨文件用 `files`。用 `then_read` 核对首处改动，失败按回执只补未完成项。
+
+任务要求同名文件已存在就拒绝写入时，用 `files.write` 新建。用它整份覆盖须带 `rev`。files 不可用时，查找和读取优先用 FastCtx，精确替换用它的 `replace`。
 
 优先复用专用工具和项目入口。用 Code Mode 整理结果，只返回所需字段。看 files 的文字用 `text(r.content[0].text)`。确需命令行时用原生命令工具。工具不够用时可写临时脚本，常用操作可做成专用工具。
 <!-- files:end -->
