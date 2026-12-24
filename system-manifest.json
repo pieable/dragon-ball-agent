@@ -5,7 +5,7 @@
     {
       "source": "core/work-principles.md",
       "target": "AGENTS.md",
-      "sha256": "89f73750f3700f72dcff7adf775ab7ed03e4996646732c2bcb7bc2140fb992c0",
+      "sha256": "12dcadd58ab5dec810f4a630522b4699139d801ea73a171fa0203846c8cdcd48",
       "render_codex_home": false,
       "render_policy": true,
       "policy_fragment": "adapters/codex/local-file-inspection.md",
