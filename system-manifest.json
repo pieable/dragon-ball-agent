@@ -812,13 +812,13 @@
     {
       "source": "skills/deep-research/SKILL.md",
       "target": "skills/deep-research/SKILL.md",
-      "sha256": "4a12292a39cb25eba7d479eed51650dd6ee11a2fad7925b2406a270898bff74d",
+      "sha256": "df5449ff060ea4dcf02dfa638c829d244493445badc46e087db8985a2f67a380",
       "render_codex_home": false
     },
     {
       "source": "skills/deep-research/agents/openai.yaml",
       "target": "skills/deep-research/agents/openai.yaml",
-      "sha256": "bf403d055f026a3e840d0daa03697c073368e885eaea7c59dccc46c692e48b6d",
+      "sha256": "8ffcd3974689bc525feb0f8fadb3ef6f7d94c75828cd6ef835922f81bdf7f85f",
       "render_codex_home": false
     },
     {
@@ -848,13 +848,13 @@
     {
       "source": "skills/deep-research/references/problem-and-method-study.md",
       "target": "skills/deep-research/references/problem-and-method-study.md",
-      "sha256": "2225ee27d1be55623fb1e7504c3f3c0a69415c4e34f55dccb24474f27ca7f92a",
+      "sha256": "a87c4221aa81db3977769095d99faef89ea42b158aa03b7320e4b78bda96add5",
       "render_codex_home": false
     },
     {
       "source": "skills/deep-research/references/research-structure-and-search.md",
       "target": "skills/deep-research/references/research-structure-and-search.md",
-      "sha256": "0068c11109e19b5a3ed6ab67d5743f737bcb7d9e63f77f3c9bc7e5946d026b5b",
+      "sha256": "8e0f0685b9d9f8f35335f0f5e31381f4acef2583b78ace8a391bb4489e79e5ad",
       "render_codex_home": false
     },
     {

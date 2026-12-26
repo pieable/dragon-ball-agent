@@ -1,4 +1,4 @@
 interface:
   display_name: "深度研究"
   short_description: "查证历史与专题，追溯问题成因，发现原先忽略的事实和可选路径"
-  default_prompt: "用 $deep-research 深入调查这个问题，核对关键原始材料，也看看最初的问法遗漏了什么，以及这些发现会怎样影响判断。"
+  default_prompt: "用 $deep-research 核对一手证据。研究做法先追踪专业团队如何完成同类项目，再对照本地从开工到使用的全过程，检查未受质疑的前提。简单故障按原问题直接定位。"
