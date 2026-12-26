@@ -5,7 +5,7 @@
     {
       "source": "core/work-principles.md",
       "target": "AGENTS.md",
-      "sha256": "12dcadd58ab5dec810f4a630522b4699139d801ea73a171fa0203846c8cdcd48",
+      "sha256": "be56ccd9904f8e0ce6aad01bfeb2a8d1b0ce19c9f308910e5a25294961e52149",
       "render_codex_home": false,
       "render_policy": true,
       "policy_fragment": "adapters/codex/local-file-inspection.md",
@@ -110,7 +110,7 @@
     {
       "source": "skills/code-development/SKILL.md",
       "target": "skills/code-development/SKILL.md",
-      "sha256": "2ca11aca2e0e76f1359f19eac686395d21648511b8913ac6ad4de14f65664b18",
+      "sha256": "9416024eba9c351022bc7b22ce768dc3c51fbe3616bde0f29bc98fb172068d56",
       "render_codex_home": false
     },
     {
@@ -140,7 +140,7 @@
     {
       "source": "skills/code-development/references/change-lifecycle.md",
       "target": "skills/code-development/references/change-lifecycle.md",
-      "sha256": "c8f2ff18c2901b4f438e1cc9e0618ca5a44c567461c926b153809702cd1ac5cd",
+      "sha256": "a49a89cebd0ffb77b6ba2283fb2cb166ed358bbc6b82cf95d915331a483f64a0",
       "render_codex_home": false
     },
     {
