@@ -14,6 +14,13 @@ license: Complete terms in LICENSE.txt
 
 例如，把“预越”改为“预约”是勘误。把“预约成功”改为“申请已提交”改变了用户对结果的理解。即便是恢复定稿原文，也要核实真实状态并独立试用。
 
+## 设计前按任务查阅
+
+- 用户要填写并提交资料，先读[表单流程](references/form-workflows.md)，理清提交后数据怎样核对与修改。涉及筛选、多选或批量处理，先查[工作区交互](references/workspace-interactions.md)，明确操作影响哪些记录。
+- 新增或改造控件时，按[可访问交互](references/accessibility-interaction.md)安排键盘操作、焦点和状态反馈。呈现数量、趋势或关系时，先按[信息可视化](references/information-visualization.md)选择表达方式。
+- 找设计参照时，查[设计资源库](references/design-resource-library.md)和[本地设计资料](LOCAL-DEPENDENCIES.md)。决定用照片、插图还是可编辑图形前，读[视觉素材与实现交接](references/visual-production.md)。
+- 改过渡效果或录制演示前，查[界面动效与录制](references/design-motion.md)。验收时按[动画过程检查](references/motion-verification.md)回看中间帧和原速效果。
+
 ## 什么时候先定稿
 
 其余界面改动，包括沿用现有风格做新的局部调整，都先把真实内容、关键状态和实现约束交给[美术](../art-direction-and-review/SKILL.md)。修改已有页面时附当前实屏。取得本次整页定稿后再实现。用户明确指定按现成稿还原时，以指定稿为准。
@@ -28,7 +35,7 @@ license: Complete terms in LICENSE.txt
 
 其他改动以及任何影响操作、含义或关键结果的修复，均从入口走到结果生效。请独立试用者按使用情境自行找路，再由独立评审对照实屏与定稿。修正后重走受影响的路径。用户明确指定单人时自审，并说明验证范围。
 
-按需查阅[表单流程](references/form-workflows.md)、[可访问交互](references/accessibility-interaction.md)、[工作区交互](references/workspace-interactions.md)、[设计资源库](references/design-resource-library.md)、[其他专题](references/)及[本地设计资料](LOCAL-DEPENDENCIES.md)。
+维护设计指导或核对引用许可时，查[设计指导来源](references/claude-design-sources.md)。
 
 ## 方法提词表
 

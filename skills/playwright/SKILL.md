@@ -11,6 +11,8 @@ description: 需要在真实浏览器中操作网页、提取信息或复现交�
 
 优先用项目已有的 `playwright-cli`。在有 Bash 和 npx 的环境里，也可用本 Skill 的 `scripts/playwright_cli.sh`。它通过 `npx --package @playwright/cli playwright-cli` 运行。PowerShell 可用 `Get-Command playwright-cli,npx -ErrorAction SilentlyContinue` 查看可用入口。若 CLI 不可用，普通浏览器操作可继续用宿主的 Playwright。任务确实依赖 CLI 时再处理安装。
 
+用 CLI 提交表单、提取数据、隔离会话或排查故障前，先查[对应工作流](references/workflows.md)。需要确认 wrapper 用法或命令参数时，查 [CLI 参考](references/cli.md)。
+
 ## 操作循环
 
 打开页面后取快照，用最新快照中的元素引用操作。导航、页面明显变化、切换标签页或引用失效时重新取快照。CLI 操作示例：
@@ -22,7 +24,7 @@ playwright-cli snapshot
 playwright-cli snapshot
 ```
 
-表单、会话和调试流程见[工作流](references/workflows.md)。wrapper 用法和完整命令见 [CLI 参考](references/cli.md)。优先用明确的页面操作。确需 `eval` 或 `run-code` 时保留快照定位，不用它们绕过元素引用。用 CLI 观察实际显示时可加 `--headed`。截图、PDF 和追踪沿用项目或宿主约定的产物目录。需要隔离多个流程时使用独立会话。
+优先用明确的页面操作。确需 `eval` 或 `run-code` 时保留快照定位，不用它们绕过元素引用。用 CLI 观察实际显示时可加 `--headed`。截图、PDF 和追踪沿用项目或宿主约定的产物目录。需要隔离多个流程时使用独立会话。
 
 ## 方法提词表
 

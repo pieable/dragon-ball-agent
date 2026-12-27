@@ -7,6 +7,8 @@ description: 想法尚未成形、需要选择产品方向，或功能做完了�
 
 先弄清谁在什么处境下想办成什么。使用者、付款人和受影响的人可能各有不同的要求。优先查明这次取舍会改变谁的结果。
 
+准备访谈、观察、构思或评估已有方案时，先说清最想弄懂什么，再从[产品方法索引](references/toolbox.md)打开相应方法，按能取得的证据选择做法。
+
 ## 还说不清想要什么
 
 可以从一个画面、一项新技术或一件麻烦事谈起。带着具体构想和用户[共同推敲](references/invent/idea-development-dialogue.md)。难以描述的体验，拿两种做法明显不同的小样让用户试。分清用户已经决定的事和仍在探讨的想法。反馈与理解相反时先查有没有听错，未经新决定沿用原要求。
@@ -17,11 +19,11 @@ description: 想法尚未成形、需要选择产品方向，或功能做完了�
 
 沿一次完整经历找出现有做法在哪一步让人付出代价，说明候选方案怎样改变这一步。先定比较条件，再比较同一层面上的不同做法。局部操作方便了，还要看整件事是否更容易办成。把复杂工作交给团队时，检查是否引入新的依赖。缩小试验时保留最吸引人的部分。
 
-方法见[产品方法索引](references/toolbox.md)。需要扩大搜索范围时用 [deep-research](../deep-research/SKILL.md)，追查差距时用 `trace-causes-and-compare`。判断交易能否持续时用 `company-research`。投入会改变决定时再[估算成本](references/refine/investment-cost-estimate.md)。
+需要扩大搜索范围时用 [deep-research](../deep-research/SKILL.md)，追查差距时用 `trace-causes-and-compare`。判断交易能否持续时用 `company-research`。准备大笔投入或有疑问足以推翻方案时，先查[产品风险](references/refine/risk-review.md)。投入会改变决定时再[估算成本](references/refine/investment-cost-estimate.md)。
 
 ## 怎样知道做对了
 
-先选一个会改变决定的疑问，说清看到什么结果会让你改主意。让客户拿实际内容从头用到结果生效。喜欢样片和独立完成任务是两种证据。少数人的试用可以揭示具体障碍，不能据此估算市场。
+先选一个会改变决定的疑问，说清看到什么结果会让你改主意。决定做多完整的样品前，按[实验方式选择](references/test/experiment-selection.md)选能回答问题的试法。例如，客户愿不愿意用和能不能独立用完，需要不同的证据。试用前先读[测试与迭代判断](references/test/test-and-iteration.md)，明确找谁、在什么环境下观察什么行为、结果能说明什么。让客户拿实际内容从头用到结果生效。拿到反馈后，按事先约定的依据决定保留什么、重试什么。喜欢样片和独立完成任务是两种证据。少数人的试用可以揭示具体障碍，不能据此估算市场。
 
 重要体验有多种解释时，用实例与用户[核对理解](references/refine/shared-understanding.md)。获准实现后，把当前定义和双方核对过的实例交给实现者，写清已确认的边界和成功条件，另标仍待验证的假设。软件实现用 `code-development`。
 
