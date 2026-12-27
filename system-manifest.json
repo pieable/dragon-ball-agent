@@ -110,7 +110,7 @@
     {
       "source": "skills/code-development/SKILL.md",
       "target": "skills/code-development/SKILL.md",
-      "sha256": "6967c4609e0647f610f60aabfcde32258848717e2a7b3e06e15bbb091573dcae",
+      "sha256": "e815af1b34aa5ecd58319f2a98a828898c18ac063910507b6e1b0c34d7218907",
       "render_codex_home": false
     },
     {
@@ -122,7 +122,7 @@
     {
       "source": "skills/code-development/evals/acceptance-gates.json",
       "target": "skills/code-development/evals/acceptance-gates.json",
-      "sha256": "2a3f6b35911b9478c650c4c9ea3fc0576ae455e3ba9657a6beabddc0d1e8eff8",
+      "sha256": "921b545ceb28da219673825d5d15a5d5387648a085cf215610e05f4c0f9d62fe",
       "render_codex_home": false
     },
     {
@@ -212,13 +212,13 @@
     {
       "source": "skills/code-development/references/test-driven-work.md",
       "target": "skills/code-development/references/test-driven-work.md",
-      "sha256": "f5d03578f28970213fff0e313127b5e683b18b9da8156259298f1d6dcff51a3c",
+      "sha256": "9a10f68b7a951b1bba0289c4d59c33ccc2bcf000b86b84b940dc9e50a7c7f80c",
       "render_codex_home": false
     },
     {
       "source": "skills/code-development/references/testing-methods.md",
       "target": "skills/code-development/references/testing-methods.md",
-      "sha256": "28d8136a164330c485dd833fa34befd80ec2661549639cb8da2a74a05512cf77",
+      "sha256": "34e79021c09faf217facac0f315e88994f009f6d312c58b6ca0396aaa66a3b79",
       "render_codex_home": false
     },
     {
