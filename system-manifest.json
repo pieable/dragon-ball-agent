@@ -756,6 +756,18 @@
       "render_codex_home": false
     },
     {
+      "source": "skills/overview/SKILL.md",
+      "target": "skills/overview/SKILL.md",
+      "sha256": "eb9e22ac35656b0070b8b62600cc79cb271e522f69830594db1106b1edef66e7",
+      "render_codex_home": false
+    },
+    {
+      "source": "skills/overview/references/imports.md",
+      "target": "skills/overview/references/imports.md",
+      "sha256": "d0df42180739e4275b467ce3483beff9cfd524a054a65bc4063dda69fc92cad9",
+      "render_codex_home": false
+    },
+    {
       "source": "skills/playwright/LICENSE.txt",
       "target": "skills/playwright/LICENSE.txt",
       "sha256": "9a7110fc2d2f964038e5dc49128f908f29f47a574c961cba16085914e879cbda",
