@@ -1,4 +1,4 @@
 interface:
   display_name: "提示词与 Agent 规则编写"
-  short_description: "核实规则的原意与加载位置，改写指令并用真实任务验证效果"
-  default_prompt: "使用 $write-instructions-zh 按实际任务改写这份指令，保留有效约定，核对执行者能否读到并正确采用。"
+  short_description: "把真实工作中的判断写成模型在新情境里也能运用的提示词"
+  default_prompt: "使用 $write-instructions-zh 从实际任务提炼会改变判断的认识，保留关键约定，把操作流程与提示词分开。"

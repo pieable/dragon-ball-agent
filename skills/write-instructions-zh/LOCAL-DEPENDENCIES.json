@@ -10,6 +10,7 @@
     "skills/write-instructions-zh/LOCAL-DEPENDENCIES.md",
     "skills/write-instructions-zh/SKILL.md",
     "skills/write-instructions-zh/agents/openai.yaml",
+    "skills/write-instructions-zh/references/authoring.md",
     "skills/write-instructions-zh/references/behavior-validation.md",
     "skills/write-instructions-zh/references/chatgpt-project-instructions.md",
     "skills/write-instructions-zh/references/codex-prompt-assembly.md",
