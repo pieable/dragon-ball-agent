@@ -1130,7 +1130,7 @@
     {
       "source": "skills/write-instructions-zh/SKILL.md",
       "target": "skills/write-instructions-zh/SKILL.md",
-      "sha256": "d067bd9dc3cbb50d0682ecebbfca5eb6be6246437b47ab1f0a5825f4ca4af722",
+      "sha256": "4b3d460f29a224c038475af01186f7f6b8fec50f7af1a56ff16fe3fb91654415",
       "render_codex_home": false
     },
     {
@@ -1142,7 +1142,7 @@
     {
       "source": "skills/write-instructions-zh/references/authoring.md",
       "target": "skills/write-instructions-zh/references/authoring.md",
-      "sha256": "50c0af925367e59eed50470ef655b63a4199029522d71b9a55c97145c1e2fc30",
+      "sha256": "ad70fd8fedb9cfb255590c4f179d0084282d464876101326678487a1939754f7",
       "render_codex_home": false
     },
     {
