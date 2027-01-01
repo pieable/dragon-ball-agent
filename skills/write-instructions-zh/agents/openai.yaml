@@ -1,4 +1,4 @@
 interface:
   display_name: "提示词与 Agent 规则编写"
-  short_description: "把促成认识的问题和判断依据传给新接手的模型"
-  default_prompt: "使用 $write-instructions-zh 找出当初改变判断的问题，写清形成的认识、适用条件和关键行动，用新情境检验接手者会怎样做。"
+  short_description: "将实际工作中形成的认识传递给新接手的模型"
+  default_prompt: "使用 $write-instructions-zh 编写提示词，保留核心认识、关键问题和少量关键行动。"
