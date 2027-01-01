@@ -1130,19 +1130,19 @@
     {
       "source": "skills/write-instructions-zh/SKILL.md",
       "target": "skills/write-instructions-zh/SKILL.md",
-      "sha256": "7c99fc102a513d9de562ca8865c2e4465f10dfb6f3a1eec5c8d8519a0b130375",
+      "sha256": "f183d2020039cdaf8d98bdccaf7e6cce25d714024084d38ef61e5f678b9e7032",
       "render_codex_home": false
     },
     {
       "source": "skills/write-instructions-zh/agents/openai.yaml",
       "target": "skills/write-instructions-zh/agents/openai.yaml",
-      "sha256": "7555941f698ac4db75abd2cf3056681bab3cf6544a5e73c2cd3ea9939a11877d",
+      "sha256": "3a2ba140ee162bf904c15b3ca9ce5d135c5f42882638756f0990f8daae6347e4",
       "render_codex_home": false
     },
     {
       "source": "skills/write-instructions-zh/references/authoring.md",
       "target": "skills/write-instructions-zh/references/authoring.md",
-      "sha256": "28cfa8c08523ec8dde5e3944bebe826a071bedad0124355739968aaa3b10a60a",
+      "sha256": "785d4c43c1228a5f82342efcdb9c2e1b593787c457b9111963c52fc3e94cdbf0",
       "render_codex_home": false
     },
     {

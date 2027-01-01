@@ -1,4 +1,4 @@
 interface:
   display_name: "提示词与 Agent 规则编写"
   short_description: "将实际工作中形成的认识传递给新接手的模型"
-  default_prompt: "使用 $write-instructions-zh 编写提示词，写清实际遇到的问题、由此形成的认识和少量关键行动。"
+  default_prompt: "使用 $write-instructions-zh 编写提示词，从实际遇到的问题写清认识的来由、由此想到的新方法和实践检验的结果。"
