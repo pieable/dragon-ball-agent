@@ -62,9 +62,9 @@ description 概括整套方法的核心认识、适用情境和用途。模型�
 
 涉及以下工作，必须先读对应部分。
 
-- 研究、设计或调整专业方法前读[设计专业方法](references/authoring.md#设计专业方法)。
-- 修改、精简或恢复前读[改写与恢复](references/authoring.md#改写与恢复)。修改文件前读[保存与维护](references/authoring.md#保存与维护)。维护本 Skill 另读[本地材料说明](LOCAL-DEPENDENCIES.md)和[相关评测案例](references/eval-cases.md)。
+- 从一次经历提炼专业判断，或研究、设计、调整专业方法前，先读[设计专业方法](references/authoring.md#设计专业方法)。
+- 修改、精简或恢复前读[改写与恢复](references/authoring.md#改写与恢复)。修改文件前读[保存与维护](references/authoring.md#保存与维护)。维护本 Skill 另读[本地材料说明](LOCAL-DEPENDENCIES.md)和[相关评测案例](references/eval-cases.md#怎样选题)。
 - 安排指令位置和分工前读[放置与交接](references/authoring.md#放置与交接)。涉及 Codex 加载或分工，另读[装配与分工](references/codex-prompt-assembly.md)。编写 ChatGPT 网页端项目指令前读[网页端补充](references/chatgpt-project-instructions.md)。
-- 审稿前读[审读与试用](references/authoring.md#审读与试用)。改变做法、权限或交付要求时，先读[行为验证](references/behavior-validation.md)再定验收办法。
+- 校准手写语气或审稿前读[审读与试用](references/authoring.md#审读与试用)。改变做法、权限或交付要求时，先读[行为验证](references/behavior-validation.md)再定验收办法。
 
 让没参与讨论的模型从日常入口接手一件真实任务。看它注意到了什么、根据什么作出选择。改变一个足以影响判断的条件，再看它会不会相应地调整做法。

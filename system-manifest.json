@@ -1142,7 +1142,7 @@
     {
       "source": "skills/write-instructions-zh/SKILL.md",
       "target": "skills/write-instructions-zh/SKILL.md",
-      "sha256": "f183d2020039cdaf8d98bdccaf7e6cce25d714024084d38ef61e5f678b9e7032",
+      "sha256": "196c4ee93c41f284584fc0cd8a365eb6c18b6e451b13724092bd88b4b92803d6",
       "render_codex_home": false
     },
     {
@@ -1154,19 +1154,19 @@
     {
       "source": "skills/write-instructions-zh/references/authoring.md",
       "target": "skills/write-instructions-zh/references/authoring.md",
-      "sha256": "785d4c43c1228a5f82342efcdb9c2e1b593787c457b9111963c52fc3e94cdbf0",
+      "sha256": "f5ab0326098b0b48162c37664a5e80fcec07e2fc300929a20641bf867df04537",
       "render_codex_home": false
     },
     {
       "source": "skills/write-instructions-zh/references/behavior-validation.md",
       "target": "skills/write-instructions-zh/references/behavior-validation.md",
-      "sha256": "70268a84d10fd2556f539cdb7f92f68bda1590393fee22331e8420853d002e84",
+      "sha256": "8cce16c36273d3602bb508912b20fcbbe0952af581e99523b9d723bfbf5d6a2e",
       "render_codex_home": false
     },
     {
       "source": "skills/write-instructions-zh/references/chatgpt-project-instructions.md",
       "target": "skills/write-instructions-zh/references/chatgpt-project-instructions.md",
-      "sha256": "3cdb4d250a60e2fa9102f766b5ba20d456679a3e466230d174caa366fbe384e8",
+      "sha256": "3b72bf0fa31755c1229eda6431e859388813b65a7e37ee4be745e165fe9dcc5d",
       "render_codex_home": false
     },
     {
@@ -1178,7 +1178,7 @@
     {
       "source": "skills/write-instructions-zh/references/eval-cases.md",
       "target": "skills/write-instructions-zh/references/eval-cases.md",
-      "sha256": "d49c47fc6df63e750dd4cb088c57185f679c493f942f52f640eff5a11417b0e2",
+      "sha256": "835f297e2d1d16926dea9ac1c3f53f7e82514c392215e630163c3c37bbe146b9",
       "render_codex_home": false
     },
     {
