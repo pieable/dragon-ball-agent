@@ -494,7 +494,7 @@
     {
       "source": "skills/product-discovery-and-validation/SKILL.md",
       "target": "skills/product-discovery-and-validation/SKILL.md",
-      "sha256": "4ba73656150bb775e966061c953a9188d0ec4915ad4ce805a4227e88353c6f2e",
+      "sha256": "2deff9832ccf4889609b22c4cdd613cf5b812fd92490d4fee752f95b24a44276",
       "render_codex_home": false
     },
     {
@@ -860,7 +860,7 @@
     {
       "source": "skills/deep-research/SKILL.md",
       "target": "skills/deep-research/SKILL.md",
-      "sha256": "df5449ff060ea4dcf02dfa638c829d244493445badc46e087db8985a2f67a380",
+      "sha256": "cf1a0e90c471b8c46ea84a72505c37be6488a6addff0a8f5540a18e665f0453d",
       "render_codex_home": false
     },
     {
