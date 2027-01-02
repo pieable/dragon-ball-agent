@@ -54,6 +54,12 @@ description 概括整套方法的核心认识、适用情境和用途。模型�
 
 正文保留判断依据、关键工作流和双方的具体约定。详细操作写入 references，在作决定前写明遇到什么情况必须先读哪一节，并附链接。可以程序化的工作优先复用现成工具，需要自己实现的写成程序放在 scripts，说明何时调用、怎样使用结果。
 
+## 独立使用与相互配合
+
+每个 Skill 都是一套可以单独使用的专业方法。把它单独交给模型，模型凭这份 Skill 和手头的材料，就应当知道怎样完成它负责的工作。
+
+同一个问题可以从不同的专业角度入手。需要借助其他 Skill 时，说清还有什么问题没解决，已有的认识和材料能用到哪里，得到什么结果会改变原来的判断。已有成果直接接着用。
+
 ## 维护与验收
 
 长期目标、职责、边界和必要行动构成提示词的骨架。模型或工具变化时，先复查针对它们的补充。原来的需要已经消失，或已有可靠办法接替，再删去相应提醒。
@@ -64,7 +70,7 @@ description 概括整套方法的核心认识、适用情境和用途。模型�
 
 - 从一次经历提炼专业判断，或研究、设计、调整专业方法前，先读[设计专业方法](references/authoring.md#设计专业方法)。
 - 修改、精简或恢复前读[改写与恢复](references/authoring.md#改写与恢复)。修改文件前读[保存与维护](references/authoring.md#保存与维护)。维护本 Skill 另读[本地材料说明](LOCAL-DEPENDENCIES.md)和[相关评测案例](references/eval-cases.md#怎样选题)。
-- 安排指令位置和分工前读[放置与交接](references/authoring.md#放置与交接)。涉及 Codex 加载或分工，另读[装配与分工](references/codex-prompt-assembly.md)。编写 ChatGPT 网页端项目指令前读[网页端补充](references/chatgpt-project-instructions.md)。
+- 设计 Skill 之间的配合前读[独立使用与协作](references/authoring.md#独立使用与协作)。安排指令位置和分工前读[放置与交接](references/authoring.md#放置与交接)。涉及 Codex 加载或分工，另读[装配与分工](references/codex-prompt-assembly.md)。编写 ChatGPT 网页端项目指令前读[网页端补充](references/chatgpt-project-instructions.md)。
 - 校准手写语气或审稿前读[审读与试用](references/authoring.md#审读与试用)。改变做法、权限或交付要求时，先读[行为验证](references/behavior-validation.md)再定验收办法。
 
 让没参与讨论的模型从日常入口接手一件真实任务。看它注意到了什么、根据什么作出选择。改变一个足以影响判断的条件，再看它会不会相应地调整做法。
