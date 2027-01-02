@@ -450,6 +450,24 @@
       "render_codex_home": false
     },
     {
+      "source": "skills/innovation/agents/openai.yaml",
+      "target": "skills/innovation/agents/openai.yaml",
+      "sha256": "d3ffd34777d652cfd6367f53a500e1f1479f69325af46871e369e7ff58c3abaf",
+      "render_codex_home": false
+    },
+    {
+      "source": "skills/innovation/references/collaboration.md",
+      "target": "skills/innovation/references/collaboration.md",
+      "sha256": "055d19c6ea23b1166498831046922c56b4b0c9b7e420114adac825abaa61524b",
+      "render_codex_home": false
+    },
+    {
+      "source": "skills/innovation/SKILL.md",
+      "target": "skills/innovation/SKILL.md",
+      "sha256": "ca03f34e37e9eb2eb8386ada79117be788a1523f0e9702411c66f217e4464dc7",
+      "render_codex_home": false
+    },
+    {
       "source": "skills/livestream-video-editing/SKILL.md",
       "target": "skills/livestream-video-editing/SKILL.md",
       "sha256": "e4e64abe89e40f17f3177868c0c0f5a2ede7a67e5780d5627030ae17a15c83d4",

@@ -1,0 +1,4 @@
+interface:
+  display_name: "创新"
+  short_description: "从现代虚构世界和日常感受中发现联系，构想新的作品、产品与体验"
+  default_prompt: "用 $innovation 陪我发展这个想法。沿着最打动人的细节自由联想，把你最想让我亲自体验的一幕讲给我听。"
