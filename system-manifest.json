@@ -494,13 +494,25 @@
     {
       "source": "skills/product-discovery-and-validation/SKILL.md",
       "target": "skills/product-discovery-and-validation/SKILL.md",
-      "sha256": "2deff9832ccf4889609b22c4cdd613cf5b812fd92490d4fee752f95b24a44276",
+      "sha256": "a2e316cb8897ab73bb8015d6567666fabe5c0b3b61b81062caa906de8e8f931a",
       "render_codex_home": false
     },
     {
       "source": "skills/product-discovery-and-validation/agents/openai.yaml",
       "target": "skills/product-discovery-and-validation/agents/openai.yaml",
-      "sha256": "56c47a2ce0dedf868ce4f20dabb6d72f4f6a865e12d3331ed6ce8e66ee26609a",
+      "sha256": "09966e6bf8c0d4199c7caaf2698b39629e1fcf0a841f8f67cf88f8bd8fefab11",
+      "render_codex_home": false
+    },
+    {
+      "source": "skills/product-discovery-and-validation/references/cooperation.md",
+      "target": "skills/product-discovery-and-validation/references/cooperation.md",
+      "sha256": "bea4b70f59ba27155d667fdc5d88e61b6d72264d3fb5c622a56068ccdd34b0c6",
+      "render_codex_home": false
+    },
+    {
+      "source": "skills/product-discovery-and-validation/references/eval-cases.md",
+      "target": "skills/product-discovery-and-validation/references/eval-cases.md",
+      "sha256": "4e0cc5788e1b04266cfed6697d215e6becc20fc5e5f03ad951ad6616983c8715",
       "render_codex_home": false
     },
     {
