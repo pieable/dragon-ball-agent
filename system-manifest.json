@@ -668,7 +668,7 @@
     {
       "source": "skills/project-decision-map/SKILL.md",
       "target": "skills/project-decision-map/SKILL.md",
-      "sha256": "948623f7c17f53ef96e7e0a6680a41c474878c8860487462dd520ec1c9782455",
+      "sha256": "3fa1281464a1d8bc915b2e7c89bc3e98ae326f0b0276b5f48119d70055d35d16",
       "render_codex_home": false
     },
     {
@@ -704,7 +704,7 @@
     {
       "source": "skills/project-decision-map/references/work-record.md",
       "target": "skills/project-decision-map/references/work-record.md",
-      "sha256": "a4a81d3cf74ebb088892a8f33cc6ba1794d831e993a66a47fbe266a4972660e0",
+      "sha256": "ac8d78e4004b9bbf659a6cc641b517e0bab26b0c67748dec5567fd92d98919bc",
       "render_codex_home": false
     },
     {
@@ -714,21 +714,21 @@
       "render_codex_home": false
     },
     {
-      "source": "skills/reassess-goals-and-assumptions/SKILL.md",
-      "target": "skills/reassess-goals-and-assumptions/SKILL.md",
-      "sha256": "ee138b82efcf6b5f052a00b646171b445459e3cba526e47869c730d0735d0018",
+      "source": "skills/reassess-goals-and-assumptions/agents/openai.yaml",
+      "target": "skills/reassess-goals-and-assumptions/agents/openai.yaml",
+      "sha256": "f1bac7bfbeb1d470059ed6e424e13e490438601dba5873c8e76e0754d09adb0f",
       "render_codex_home": false
     },
     {
-      "source": "skills/reassess-goals-and-assumptions/agents/openai.yaml",
-      "target": "skills/reassess-goals-and-assumptions/agents/openai.yaml",
-      "sha256": "51375756f848f403cb5c8b9cfe8f7dd89db96cecfd1b05700659596c2578fded",
+      "source": "skills/reassess-goals-and-assumptions/references/continuity.md",
+      "target": "skills/reassess-goals-and-assumptions/references/continuity.md",
+      "sha256": "e9cfa32cbe9ec3c2dd05ee53747d275ccc484bbd80511d6ac6166cc89aa923e7",
       "render_codex_home": false
     },
     {
       "source": "skills/reassess-goals-and-assumptions/references/eval-cases.md",
       "target": "skills/reassess-goals-and-assumptions/references/eval-cases.md",
-      "sha256": "7e8263af09c4a7f7038be070127d109c9b6d21ce3a0007fadf2b175fa4b6dfc3",
+      "sha256": "9f40db7bbae541df3cfd17dceb2c79ee9507a2dd20f981cb061705cf3756fea5",
       "render_codex_home": false
     },
     {
@@ -738,9 +738,27 @@
       "render_codex_home": false
     },
     {
-      "source": "skills/reassess-goals-and-assumptions/references/project-context-and-understanding.md",
-      "target": "skills/reassess-goals-and-assumptions/references/project-context-and-understanding.md",
-      "sha256": "32e16975ad09d03a5fbecdeb21afe224acf3eb67dee89a8852f1be9004b87180",
+      "source": "skills/reassess-goals-and-assumptions/references/legacy-cases.md",
+      "target": "skills/reassess-goals-and-assumptions/references/legacy-cases.md",
+      "sha256": "6a46bbf2921c4fce0c897bc90a06955c4c5de18ae39ba5013410c547fd3517b0",
+      "render_codex_home": false
+    },
+    {
+      "source": "skills/reassess-goals-and-assumptions/references/mathematics.md",
+      "target": "skills/reassess-goals-and-assumptions/references/mathematics.md",
+      "sha256": "c378ecf6399a03124ac2aad3b3aad3d85ca9bb495ecc84d01a9fcc36cbe667f9",
+      "render_codex_home": false
+    },
+    {
+      "source": "skills/reassess-goals-and-assumptions/references/philosophy.md",
+      "target": "skills/reassess-goals-and-assumptions/references/philosophy.md",
+      "sha256": "5c225088c445544da26277cea69c2b9e64a38c181619e1d2b5b96e2779c5e6a8",
+      "render_codex_home": false
+    },
+    {
+      "source": "skills/reassess-goals-and-assumptions/SKILL.md",
+      "target": "skills/reassess-goals-and-assumptions/SKILL.md",
+      "sha256": "00c3ef73ac57113cbf41c4dc744d9aac65976d051a7374215d40f15165df9e45",
       "render_codex_home": false
     },
     {

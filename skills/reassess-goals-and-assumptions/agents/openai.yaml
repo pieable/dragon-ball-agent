@@ -1,4 +1,4 @@
 interface:
-  display_name: "任务理解蒸馏与前提复查"
-  short_description: "从原话与实际结果中提炼有效决定，复查关键前提，选定下一步"
-  default_prompt: "使用 $reassess-goals-and-assumptions 梳理我们真正想办成什么，哪些判断有依据，哪些还要验证，然后给出下一步。"
+  display_name: "梳理认识"
+  short_description: "回看实践怎样改变了原有认识，审视前提、检验推理，重新判断下一步"
+  default_prompt: "用 $reassess-goals-and-assumptions 把我们到目前为止做过的事和得到的认识梳理一遍。带着今天知道的事重新看，哪些判断还成立，接下来值得做什么？"
